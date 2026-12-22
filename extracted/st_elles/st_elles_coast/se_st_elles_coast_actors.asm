@@ -129,7 +129,7 @@ code_0FA50F {
     BRL se_npc_fairy_return_prompt_0FA46D
 }
 
-asciistring_0FA516 |[10]The monuments on this [N]island are lightning [N]pyramids- [FIN]If you wear the [N]Thunder Ring and touch[N]them, [FIN]the Master will send [N]down lightning to [N]destroy the monsters- [FIN][END]|
+asciistring_0FA516 |[10]The monuments on this [N]island are lightning [N]pyramids. [FIN]If you wear the [N]Thunder Ring and touch[N]them, [FIN]the Master will send [N]down lightning to [N]destroy the monsters. [FIN][END]|
 ---------------------------------------------
 
 ; The hot coals of Durean (meta type $55).
@@ -225,7 +225,7 @@ code_0FA60D {
     RTL 
 }
 
-asciistring_0FA626 |[10][02:2] poured [N]out the mermaid s [N]tears- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0FA626 |[10][02:2] poured [N]out the mermaid's [N]tears. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The BG2 scroller (meta type $2F).

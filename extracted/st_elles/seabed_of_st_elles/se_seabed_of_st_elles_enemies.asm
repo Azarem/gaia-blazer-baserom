@@ -181,8 +181,9 @@ se_enemy_hermit_crab_0FBC22 {
     LDA $001A, X
     ORA #$0400            ; $1A bit $0400 = metal immunity class (only the Zantetsu Sword hurts): set while the crab hides in its shell, cleared while it walks
     STA $001A, X
+}
 
-  code_0FBC2B:
+code_0FBC2B {
     LDA $0016, X
     BIT #$8000
     BEQ loc_0FBC39
@@ -200,8 +201,9 @@ se_enemy_hermit_crab_0FBC22 {
     DEC 
     BEQ code_0FBCAE
     BRL code_0FBCE0
+}
 
-  code_0FBC4C:
+code_0FBC4C {
     COP [23] ( &code_0FBC7D ) ; COP 23 / 24 / 21 / 22 test the tile left / right / above / below; a blocked side falls through to the next direction
     LDA $001A, X
     AND #$FBFF

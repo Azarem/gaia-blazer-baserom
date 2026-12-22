@@ -63,9 +63,9 @@ code_01A3E1 {
     RTL 
 }
 
-asciistring_01A3E6 |[10]In my dreams I can [N]do anything I like-[N]For example---- [FIN]HA! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A3E6 |[10]In my dreams I can [N]do anything I like.[N]For example.... [FIN]HA! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01A420 |[10]Why don t you try and [N]talk to the jewelry? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A420 |[10]Why don't you try and [N]talk to the jewelry? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The fairy of the tulip's dream: it explains the metal monsters.
@@ -94,7 +94,7 @@ code_01AD56 {
     BRL gv_underground_castle_actors.ReturnToGrassValleyPrompt
 }
 
-asciistring_01AD5D |[10]The monsters running [N]all over in Dr-Leo s [N]paintings [FIN]cannot be defeated [N]unless you have a [N]special sword- [FIN]You must find the [N]special sword that can[N]destroy metal- [FIN]Return here once you [N]have found the sword- [FIN][END]|
+asciistring_01AD5D |[10]The monsters running [N]all over in Dr.Leo's [N]paintings [FIN]cannot be defeated [N]unless you have a [N]special sword. [FIN]You must find the [N]special sword that can[N]destroy metal. [FIN]Return here once you [N]have found the sword. [FIN][END]|
 ---------------------------------------------
 
 ; Drifts the second background layer by (-8, -8) per frame.

@@ -126,15 +126,15 @@ code_01A4E4 {
 
 asciistring_01A50A |[10]Daddy, where are you?![JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01A521 |[10]A voice, full of [N]sadness, came from [N]somewhere- [FIN]"Lisa, you must tell [N]everything that you [N]know to the person in [N]front of you- [FIN]They will also need my[N]paintbrush to continue[N]on-ˮ [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A521 |[10]A voice, full of [N]sadness, came from [N]somewhere. [FIN]"Lisa, you must tell [N]everything that you [N]know to the person in [N]front of you. [FIN]They will also need my[N]paintbrush to continue[N]on.ˮ [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01A59F |[10]Daddy! Is that you? [FIN]Where are you daddy?! [N]I miss you so [N]much----- [FIN][0F]There was no answer- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A59F |[10]Daddy! Is that you? [FIN]Where are you daddy?! [N]I miss you so [N]much..... [FIN][0F]There was no answer. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_01A5E9 |[10]Who are you? [N]Why am I here? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01A604 |[10][0F][02:2], [N][0E:3C]I thought I would meet[N]you here- [N][0E:78]I am all alone- [N][0E:1E]I know that as time [N]passes I will stop [N]feeling lonely- [N][0E:5A]My father used to tell[N]me the key to [N]happiness lies in [N]patience not in haste-[N][0E:5A]I don t know whether [N]you are an angel or [N]human, but I must ask [N]you to do me a favor- [N][0E:5A]I will not ask you to [N]stay with me, [N][0E:5A]only promise me you [N]will return someday- [N][0E:5A]You could tell me a [N]lie, [0E:1E]but I feel our [N]promise will give me [N]hope for the future- [N][0E:5A]Please! [0E:28]Please promise[N]me that you will one [N]day return- [END]|
+asciistring_01A604 |[10][0F][02:2], [N][0E:3C]I thought I would meet[N]you here. [N][0E:78]I am all alone. [N][0E:1E]I know that as time [N]passes I will stop [N]feeling lonely. [N][0E:5A]My father used to tell[N]me the key to [N]happiness lies in [N]patience not in haste.[N][0E:5A]I don't know whether [N]you are an angel or [N]human, but I must ask [N]you to do me a favor. [N][0E:5A]I will not ask you to [N]stay with me, [N][0E:5A]only promise me you [N]will return someday. [N][0E:5A]You could tell me a [N]lie, [0E:1E]but I feel our [N]promise will give me [N]hope for the future. [N][0E:5A]Please! [0E:28]Please promise[N]me that you will one [N]day return. [END]|
 
-asciistring_01A77E |[0F]Thank you- [N][0E:5A]I wish this dream [N]would never end- [0E:78][JMP:&shared_actor_helpers_bank3.asciistring_01B988+M]|
+asciistring_01A77E |[0F]Thank you. [N][0E:5A]I wish this dream [N]would never end. [0E:78][JMP:&shared_actor_helpers_bank3.asciistring_01B988+M]|
 ---------------------------------------------
 
 ; The fairy of Underground Castle west: 30 EXP and the way home.
@@ -179,9 +179,9 @@ code_01AC5E {
     RTL 
 }
 
-asciistring_01AC73 |[10][02:2] heard a [N]faint voice coming [N]from the jewel in the [N]< corner- [FIN]Allright, come over [N]here- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01AC73 |[10][02:2] heard a [N]faint voice coming [N]from the jewel in the [N]< corner. [FIN]Allright, come over [N]here. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01ACBA |[10]I will give you some [N]advice- [FIN]Don t forget to equip [N]the things that you [N]wish to use or they [N]will not work- [FIN][JMP:&gv_watching_over_world_texts.asciistring_01ABB9+M]|
+asciistring_01ACBA |[10]I will give you some [N]advice. [FIN]Don't forget to equip [N]the things that you [N]wish to use or they [N]will not work. [FIN][JMP:&gv_watching_over_world_texts.asciistring_01ABB9+M]|
 
 ---------------------------------------------
 ; Talk handler of the first Underground Castle fairy: advice, 30 EXP once, then the return prompt.
@@ -253,7 +253,7 @@ code_01AE0C {
     BRL ReturnToGrassValleyPrompt
 }
 
-asciistring_01AE13 |[10]This is the heart [N]of the Underground [N]Castle- [FIN]You may meet many [N]monsters that cannot [N]be defeated with that [N]sword- [FIN]You will be able to [N]save those creatures [N]once you return with [N]the correct sword- [FIN][END]|
+asciistring_01AE13 |[10]This is the heart [N]of the Underground [N]Castle. [FIN]You may meet many [N]monsters that cannot [N]be defeated with that [N]sword. [FIN]You will be able to [N]save those creatures [N]once you return with [N]the correct sword. [FIN][END]|
 ---------------------------------------------
 
 ; The elevator of Underground Castle west (first sprite): it speaks and moves up and down when the water mill turns.
@@ -282,8 +282,9 @@ code_01AEAD {
     BCC code_01AEC0
     COP [A0] ( #$FFB0 )
     COP [27] ( &code_01AEDD )
+}
 
-  code_01AEC0:
+code_01AEC0 {
     COP [91]
     COP [0D] ( #00, #47, #38, &code_01AECA )
     RTL 
@@ -330,7 +331,7 @@ code_01AF09 {
     RTL 
 }
 
-asciistring_01AF0A |[10]I am an elevator [N]invented by Dr-Leo- [FIN]I cannot move unless [N]the water mill is [N]turning- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01AF0A |[10]I am an elevator [N]invented by Dr.Leo. [FIN]I cannot move unless [N]the water mill is [N]turning. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The elevator of Underground Castle west (second sprite, drawn behind the hero): the part that carries him.
@@ -351,8 +352,9 @@ gv_obj_elevator_platform_01AF5C {
     BCC code_01AF75
     COP [A0] ( #$FFB0 )
     COP [27] ( &code_01AF97 )
+}
 
-  code_01AF75:
+code_01AF75 {
     COP [91]
     COP [0D] ( #00, #47, #38, &code_01AF7F )
     RTL 
@@ -468,10 +470,10 @@ gv_fx_hdma_gradient_01B23D {
 gv_hdma_gradient_table_01B24E #7FE020E004E104E204E304E404E504E604E704E804E904EA04EB04EC04ED04EE04EF04F000
 ---------------------------------------------
 
-asciistring_01B2AB |[10]I am watching over the[N]world- [N]Please take this- [FIN][02:2]  received [N]EXP! [FIN][END]|
+asciistring_01B2AB |[10]I am watching over the[N]world. [N]Please take this. [FIN][02:2]' received [N]EXP! [FIN][END]|
 
 asciistring_01B2D2 |[10]Would you like to [N]return to Grass [N]Valley? [END]|
 
-asciistring_01B2F5 |Allright, please [N]continue- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01B2F5 |Allright, please [N]continue. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01B30E |Come back [N]whenever you feel like[N]returning [N]to Grass Valley- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01B30E |Come back [N]whenever you feel like[N]returning [N]to Grass Valley. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|

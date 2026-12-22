@@ -4,6 +4,7 @@
   "sfxCount": 33,
   "sfxType": "Sequential",
   "uncompress": false,
+  "pinnedLayout": true,
   "memoryMode": "Lo",
   "cpuMode": "Slow",
   "chipset": 2,

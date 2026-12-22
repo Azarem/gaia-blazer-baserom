@@ -394,7 +394,7 @@ we_boss_deathtoll_mage_orb_c_finish_004EEA {
     RTL 
 }
 
-asciistring_004EF8 |[10]The poor creature that[N]repeats transmigration[N]of the soul and cannot[N]die- [FIN]I will put you in [N]a deep sleep- [12][08:408][END]|
+asciistring_004EF8 |[10]The poor creature that[N]repeats transmigration[N]of the soul and cannot[N]die. [FIN]I will put you in [N]a deep sleep. [12][08:408][END]|
 ---------------------------------------------
 
 ; The hand-over actor between the two forms: waits for the Mage's death.
@@ -493,7 +493,7 @@ we_fx_deathtoll_mage_warp_effect_004FA9 {
     RTL 
 }
 
-asciistring_004FB6 |[10]Some people believe [N]being constantly [N]reincarnated means [N]everlasting suffering-[FIN]Being alive is [N]suffering for some [N]creatures- [FIN]You will find out what[N]I mean- [12][08:408][END]|
+asciistring_004FB6 |[10]Some people believe [N]being constantly [N]reincarnated means [N]everlasting suffering.[FIN]Being alive is [N]suffering for some [N]creatures. [FIN]You will find out what[N]I mean. [12][08:408][END]|
 ---------------------------------------------
 
 ; Deathtoll the Demon: set-up and the pillar-and-flame loop.

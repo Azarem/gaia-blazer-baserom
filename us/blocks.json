@@ -329,7 +329,7 @@
                 "gv_npc_old_man_crab_walk_018000": { "start": 98304, "end": 98551, "type": "Code" },
                 "gv_npc_old_woman_0180F7": { "start": 98551, "end": 99155, "type": "Code" },
                 "gv_npc_tool_shop_owner_018353": { "start": 99155, "end": 99456, "type": "Code" },
-                "asciistring_018480": { "start": 99456, "end": 99466, "type": "ASCIIString" },
+                "asciistring_018480": { "start": 99456, "end": 99466, "type": "Code" },
                 "gv_npc_tulip_water_mill_01848A": { "start": 99466, "end": 99769, "type": "Code" },
                 "gv_npc_bridge_guard_0185B9": { "start": 99769, "end": 100002, "type": "Code" },
                 "gv_npc_water_mill_keeper_0186A2": { "start": 100002, "end": 100634, "type": "Code" },

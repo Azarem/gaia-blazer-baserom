@@ -928,7 +928,7 @@ asciistring_015376 |The bridge guard|
 
 asciistring_015384 |an architect|
 
-asciistring_01538F |tool shop owner s son|
+asciistring_01538F |tool shop owner's son|
 
 asciistring_0153A4 |tool shop owner|
 
@@ -950,7 +950,7 @@ asciistring_0153F4 |a crocodile|
 
 asciistring_0153FF |a dog, "Turboˮ|
 
-asciistring_01540D |Wood s guardian|
+asciistring_01540D |Wood's guardian|
 
 asciistring_01541C |a mole|
 
@@ -972,7 +972,7 @@ asciistring_015457 |the Queen|
 
 asciistring_01545E |the dolphin, Lue|
 
-asciistring_01546C |a mermaid s statue|
+asciistring_01546C |a mermaid's statue|
 
 asciistring_01547D |a boy|
 
@@ -1016,7 +1016,7 @@ asciistring_015520 |a singer|
 
 asciistring_015528 |King Magridd|
 
-asciistring_015531 |Dr-Leo|
+asciistring_015531 |Dr.Leo|
 
 asciistring_015538 |Queen|
 ---------------------------------------------
@@ -1042,7 +1042,7 @@ LairNpcNotRecalledText |[10][03:24][TBL:&NpcNameStrings,03C8][03:20][N]cannot be
 ; Out: n/a. Ends through [JMP:&ChestGemsFoundText+M].
 ; Clobbers: n/a.
 
-LairNpcReleasedText |[10][02:2] released [N][03:24][TBL:&NpcNameStrings,03C8][03:20]-[JMP:&ChestGemsFoundText+M]|
+LairNpcReleasedText |[10][02:2] released [N][03:24][TBL:&NpcNameStrings,03C8][03:20].[JMP:&ChestGemsFoundText+M]|
 ---------------------------------------------
 
 ; '<hero> recieved <item>-' chest message (the ROM spells it 'recieved').
@@ -1054,7 +1054,7 @@ LairNpcReleasedText |[10][02:2] released [N][03:24][TBL:&NpcNameStrings,03C8][03
 ; Out: n/a. Ends through [JMP:&ChestGemsFoundText+M].
 ; Clobbers: n/a.
 
-ChestItemReceivedText |[10] [02:2] recieved[N] [03:24][TBL:&lib_menus.ItemNameList,03C8][03:20]-[JMP:&ChestGemsFoundText+M]|
+ChestItemReceivedText |[10] [02:2] recieved[N] [03:24][TBL:&lib_menus.ItemNameList,03C8][03:20].[JMP:&ChestGemsFoundText+M]|
 
 ---------------------------------------------
 ; ' Nothing inside-' chest message.
@@ -1066,7 +1066,7 @@ ChestItemReceivedText |[10] [02:2] recieved[N] [03:24][TBL:&lib_menus.ItemNameLi
 ; Out: n/a. Ends through [JMP:&ChestGemsFoundText+M].
 ; Clobbers: n/a.
 
-ChestEmptyText |[10] Nothing inside-[JMP:&ChestGemsFoundText+M]|
+ChestEmptyText |[10] Nothing inside.[JMP:&ChestGemsFoundText+M]|
 ---------------------------------------------
 
 ; '<hero> found <n> GEMs-' chest message and the shared tail of the five chest and lair messages.
@@ -1078,7 +1078,7 @@ ChestEmptyText |[10] Nothing inside-[JMP:&ChestGemsFoundText+M]|
 ; Out: n/a. [12] waits for a key, [08:408] erases the dialogue box window, [END].
 ; Clobbers: n/a.
 
-ChestGemsFoundText |[10] [02:2] found[N][03:24][06:3,03C8] GEMs-[03:20][::][12][08:408][END]|
+ChestGemsFoundText |[10] [02:2] found[N][03:24][06:3,03C8] GEMs.[03:20][::][12][08:408][END]|
 ---------------------------------------------
 
 ; Table of the (area, scene) pair of every location id.

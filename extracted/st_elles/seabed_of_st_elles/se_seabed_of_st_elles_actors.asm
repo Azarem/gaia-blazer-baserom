@@ -94,9 +94,9 @@ code_0F9B38 {
 
 asciistring_0F9B3D |[10]Zzzzz [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F9B47 |[10][02:2] touches [N]the dolphin with the [N]Dream Rod- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9B47 |[10][02:2] touches [N]the dolphin with the [N]Dream Rod. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F9B69 |[10]Hey, didn t I meet you[N]in my dream? [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9B69 |[10]Hey, didn't I meet you[N]in my dream? [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; Lue the dolphin (switch $8F).
@@ -190,9 +190,9 @@ code_0F9BF7 {
 
 asciistring_0F9BFA |[10][0E:3C]Hey, somebody help me![JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F9C12 |[10]My name is Lue- [N]I used to live with [N]the inventor, Dr-Leo-[FIN]The Blue Stone I [N]received from him is [N]a strange jewel- [FIN]It attracts anyone who[N]looks at it and then [N]changes their [N]personality- [FIN]If that person has a [N]good mind, they will [N]become a great person-[FIN]If they have a evil [N]mind, they will become[N]a bad person- [FIN]One day, the Queen [N]found the jewel and [N]took it- Then she [N]placed me in prison- [FIN]Please save the Queen [N]and get the Blue Stone[N]back- [FIN]I know this ring will [N]help please take it- [FIN][02:2] received [N][03:24]the Thunder Ring- [03:20][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9C12 |[10]My name is Lue. [N]I used to live with [N]the inventor, Dr.Leo.[FIN]The Blue Stone I [N]received from him is [N]a strange jewel. [FIN]It attracts anyone who[N]looks at it and then [N]changes their [N]personality. [FIN]If that person has a [N]good mind, they will [N]become a great person.[FIN]If they have a evil [N]mind, they will become[N]a bad person. [FIN]One day, the Queen [N]found the jewel and [N]took it. Then she [N]placed me in prison. [FIN]Please save the Queen [N]and get the Blue Stone[N]back. [FIN]I know this ring will [N]help please take it. [FIN][02:2] received [N][03:24]the Thunder Ring. [03:20][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F9D86 |[10]I heard that Dr-Leo [N]was taken to the [N]Magridd Castle- [N]I wonder how he is- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9D86 |[10]I heard that Dr.Leo [N]was taken to the [N]Magridd Castle. [N]I wonder how he is. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The dolphin who tried to rescue Lue (switch $8C).
@@ -291,11 +291,11 @@ code_0F9E32 {
     RTL 
 }
 
-asciistring_0F9E3D |[10][0E:1E]Lue! I m coming! [0E:28][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44+M]|
+asciistring_0F9E3D |[10][0E:1E]Lue! I'm coming! [0E:28][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44+M]|
 
-asciistring_0F9E55 |[10]I tried hard to save [N]Lue but he is not [N]here- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9E55 |[10]I tried hard to save [N]Lue but he is not [N]here. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F9E7D |[10]Lue told me many [N]things about the [N]Queen- [FIN]I don t think she was [N]a bad person- She was [N]just attracted to the [N]jewel- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9E7D |[10]Lue told me many [N]things about the [N]Queen. [FIN]I don't think she was [N]a bad person. She was [N]just attracted to the [N]jewel. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The gate at the Rockbird end of the seabed.
@@ -560,9 +560,9 @@ code_0FA17F {
     RTL 
 }
 
-asciistring_0FA184 |[10]I used to live [N]here- [FIN]I am trying to [N]remember something but[N]I cannot- [FIN]When I close my eyes, [N]I see something like [N]a ball, shiny and [N]black---- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0FA184 |[10]I used to live [N]here. [FIN]I am trying to [N]remember something but[N]I cannot. [FIN]When I close my eyes, [N]I see something like [N]a ball, shiny and [N]black.... [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0FA1E9 |[10]That Pearl! [FIN]Yes, I was going to [N]present that Pearl- [FIN][::]This is the Coral [N]Reef- I have missed [N]this place- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0FA1E9 |[10]That Pearl! [FIN]Yes, I was going to [N]present that Pearl. [FIN][::]This is the Coral [N]Reef. I have missed [N]this place. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
 asciistring_0FA237 |[10][JMP:&asciistring_0FA1E9+M]|
 ---------------------------------------------

@@ -57,7 +57,7 @@ Solid arrows are the run order (`RunActors`, `KillAllOtherActors`); dashed arrow
 
 The actors' drawing (`BuildOamFromActors`, `BuildActorSprites`, `SetActorAnimFrame`) and their hit rules (`engine_combat_hits`) are separate subjects ([sprites-oam-animation.md](sprites-oam-animation.md) for the drawing); this document stops where the sorted draw list is finished.
 
-Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`rebuilt/layout.json`). WRAM addresses are the game's own.
+Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`artifacts/file-layout.json`). WRAM addresses are the game's own.
 
 **Related:** [boot-nmi-main-loop.md](boot-nmi-main-loop.md) · [wram-memory-map.md](../wram-memory-map.md) · [areas-and-scenes.md](../areas-and-scenes.md) · [cop/index.md](../cop/index.md)
 

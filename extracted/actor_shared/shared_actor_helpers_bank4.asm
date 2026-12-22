@@ -74,11 +74,11 @@ cm_npc_captive_plea_02229E {
     RTL 
 }
 
-asciistring_0222BA |[10]Ouch---- it hurts! [N]Somebody please help [N]me! [JMP:&asciistring_02251E]|
+asciistring_0222BA |[10]Ouch.... it hurts! [N]Somebody please help [N]me! [JMP:&asciistring_02251E]|
 
-asciistring_0222E2 |[10]I want to return to my[N]real form- [JMP:&asciistring_02251E]|
+asciistring_0222E2 |[10]I want to return to my[N]real form. [JMP:&asciistring_02251E]|
 
-asciistring_0222FF |[10]Ow---- [JMP:&asciistring_02251E]|
+asciistring_0222FF |[10]Ow.... [JMP:&asciistring_02251E]|
 ---------------------------------------------
 
 ; The gem texts of the Mountain of Souls and the common tail (file offsets 140442-140578).
@@ -89,13 +89,13 @@ asciistring_0222FF |[10]Ow---- [JMP:&asciistring_02251E]|
 ; In: n/a (data). Out: n/a.
 ; Clobbers: n/a.
 
-asciistring_02249A |[10]I am watching the [N]world- Here, take [N]this- [FIN][02:2] received [N]EXP! [FIN][END]|
+asciistring_02249A |[10]I am watching the [N]world. Here, take [N]this. [FIN][02:2] received [N]EXP! [FIN][END]|
 
 asciistring_0224C2 |[10]Would you like to [N]return to the location[N]of the Mountain of [N]Souls? [END]|
 
-asciistring_0224F4 |Good luck then- [JMP:&asciistring_02251E]|
+asciistring_0224F4 |Good luck then. [JMP:&asciistring_02251E]|
 
-asciistring_022507 |Return to me when you [N]are ready- [JMP:&asciistring_02251E]|
+asciistring_022507 |Return to me when you [N]are ready. [JMP:&asciistring_02251E]|
 
 ---------------------------------------------
 ; The common tail of the texts of the Mountain of Souls: the box waits for a key ([12]) and is erased ([08:408]); many strings of the dungeon and of the Soul of the Mountain house end by a [JMP] to it.

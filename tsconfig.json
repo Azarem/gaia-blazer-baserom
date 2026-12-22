@@ -1,9 +1,9 @@
 {
   "compilerOptions": {
-    "target": "ES2022",
+    "target": "ES2024",
     "module": "ESNext",
     "moduleResolution": "bundler",
-    "lib": ["ES2022"],
+    "lib": ["ES2024"],
     "resolveJsonModule": true,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
@@ -15,12 +15,14 @@
     "sourceMap": true,
     "outDir": "./dist",
     "rootDir": "./src",
-    "allowImportingTsExtensions": false,
+    "types": ["node"],
+    "rewriteRelativeImportExtensions": true,
     "noEmit": false
   },
   "include": [
     "src/**/*",
     "us/**/*.json",
+    "jp/**/*.json",
     "notes/**/*.json"
   ],
   "exclude": [

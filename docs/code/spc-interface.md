@@ -56,7 +56,7 @@ flowchart TD
 
 Scene music takes a shorter road (`UploadSceneMusic`: `$F0`, `$FF`, upload, start command) because the scene loader already owns the frame; the scene side of it is in [scene-area-warp-loading.md](scene-area-warp-loading.md) (§"Music: `LoadSceneMusic` and `UploadSceneMusic`") and only the SPC side is described here.
 
-Code addresses below are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`rebuilt/layout.json`). WRAM addresses are the game's own. ARAM addresses are written `ARAM $xxxx`.
+Code addresses below are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`artifacts/file-layout.json`). WRAM addresses are the game's own. ARAM addresses are written `ARAM $xxxx`.
 
 **Related:** [audio/spc-engine.md](../audio/spc-engine.md) · [audio/spc-disassembly.md](../audio/spc-disassembly.md) · [boot-nmi-main-loop.md](boot-nmi-main-loop.md) · [cop-dispatch.md](cop-dispatch.md) · [wram-memory-map.md](../wram-memory-map.md)
 

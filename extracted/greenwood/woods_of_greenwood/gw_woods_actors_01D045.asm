@@ -176,15 +176,15 @@ code_01D12F {
     RTL 
 }
 
-asciistring_01D134 |[10]I am Billy, leader of [N]the "Woodstin+Trioˮ, -[N]Our show is really [N]exciting! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D134 |[10]I am Billy, leader of [N]the "Woodstin+Trioˮ, .[N]Our show is really [N]exciting! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D174 |[10]The band is back [N]together, so let s [N]start the show! [FIN]Even though you are [N]our only audience we [N]will try our best- [FIN]Please watch the two [N]other guys- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D174 |[10]The band is back [N]together, so let's [N]start the show! [FIN]Even though you are [N]our only audience we [N]will try our best. [FIN]Please watch the two [N]other guys. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D1E5 |[10]How did you like it? [FIN]For our next number [N]you must try and guess[N]the real squirrel, me-[FIN]We will move around [N]and if you choose [N]correctly, you will [N]win a prize- [FIN]Please talk with whom [N]you think the real [N]squirrel is- [FIN]Here we go! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D1E5 |[10]How did you like it? [FIN]For our next number [N]you must try and guess[N]the real squirrel, me.[FIN]We will move around [N]and if you choose [N]correctly, you will [N]win a prize. [FIN]Please talk with whom [N]you think the real [N]squirrel is. [FIN]Here we go! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D291 |[10]You re right!! [N]Okay, I will give you [N]a present- [FIN][02:2] received [N][03:24]the Medical Herb- [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D291 |[10]You're right!! [N]Okay, I will give you [N]a present. [FIN][02:2] received [N][03:24]the Medical Herb. [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D2D3 |[10]Too bad, but please [N]try again soon- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D2D3 |[10]Too bad, but please [N]try again soon. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The dog of the Woodstin-Trio; caged like Billy until his lair is cleared.
@@ -319,16 +319,16 @@ code_01D40B {
     RTL 
 }
 
-asciistring_01D410 |[10]I am a member of the [N]"Woodstin+Trio-ˮ [N]We put on a variety [N]show in this theater- [FIN]I need my other two [N]band members to start [N]the show- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D410 |[10]I am a member of the [N]"Woodstin+Trio.ˮ [N]We put on a variety [N]show in this theater. [FIN]I need my other two [N]band members to start [N]the show. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D481 |[10]Hey, don t walk around[N]here- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D481 |[10]Hey, don't walk around[N]here. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
-asciistring_01D49D |[10]Okay, let s see if [N]I really am Billy- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D49D |[10]Okay, let's see if [N]I really am Billy. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D4BB |[10]Too bad, almost- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D4BB |[10]Too bad, almost. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D4D0 |[10]I hope you liked [N]our show- [N]See you later- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D4D0 |[10]I hope you liked [N]our show. [N]See you later. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The Guardian of the Woods: an invisible actor with a tile trigger that gives the Green Stone once the boss lair of the three statues is cleared.
@@ -377,9 +377,9 @@ code_01D531 {
     RTL 
 }
 
-asciistring_01D53A |[10]I am the [N]Guardian of the Woods-[FIN]I have been watching [N]the world for a long [N]time- [FIN][02:2], a dog named [N]Turbo has buried [N]something near my [N]roots- [FIN]You will need this [N]Green Stone someday, [N]so please take it- [FIN][02:2] received [N][03:24]the Green Stone- [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D53A |[10]I am the [N]Guardian of the Woods.[FIN]I have been watching [N]the world for a long [N]time. [FIN][02:2], a dog named [N]Turbo has buried [N]something near my [N]roots. [FIN]You will need this [N]Green Stone someday, [N]so please take it. [FIN][02:2] received [N][03:24]the Green Stone. [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D5CE |[10][0E:3C]I am the Guardian of [N]the Woods- Thank you [N]for releasing me- [FIN]I will give you the [N]Green Stone upon your [N]return- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D5CE |[10][0E:3C]I am the Guardian of [N]the Woods. Thank you [N]for releasing me. [FIN]I will give you the [N]Green Stone upon your [N]return. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; An actor that only returns.
@@ -430,7 +430,7 @@ code_01D635 {
     RTL 
 }
 
-asciistring_01D63A |[10]I heard of the [N]Phoenix s magic when I[N]visited the Soul of [N]the Mountain- [FIN]If you collect the [N]three symbols, you [N]should visit the [N]Mountain King- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D63A |[10]I heard of the [N]Phoenix's magic when I[N]visited the Soul of [N]the Mountain. [FIN]If you collect the [N]three symbols, you [N]should visit the [N]Mountain King. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The first mole of the mole hole: he joins the hero as the Soul of Light and spawns the leaves under the dog bones.
@@ -487,9 +487,9 @@ code_01D6F8 {
     RTL 
 }
 
-asciistring_01D6F9 |[10]Even though I [N]don t look like it, [N]I am from the sky [N]just like you- [FIN]I light up the [N]darkness- [N]You cheer up everyone-[FIN]Let s work together to[N]revive the world- [FIN]The creature who [N]lights up darkness [N]joined [02:2]! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D6F9 |[10]Even though I [N]don't look like it, [N]I am from the sky [N]just like you. [FIN]I light up the [N]darkness. [N]You cheer up everyone.[FIN]Let's work together to[N]revive the world. [FIN]The creature who [N]lights up darkness [N]joined [02:2]! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D7A2 |[10][0E:3C]By the way why don t [N]we go to the second [N]basement of the Water [N]Shrine? [FIN]You will now be able [N]to see monsters which [N]you could not see [N]without me- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D7A2 |[10][0E:3C]By the way why don't [N]we go to the second [N]basement of the Water [N]Shrine? [FIN]You will now be able [N]to see monsters which [N]you could not see [N]without me. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 code_01D803 {
     COP [07] ( #$0304, &code_01D80C )
@@ -540,7 +540,7 @@ code_01D868 {
     RTL 
 }
 
-asciistring_01D86F |[10][0E:3C]A voice is calling [N][02:2] from [N]the hole- [FIN]I am the creature who [N]brings light to [N]darkness- I will help [N]you upon your return- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D86F |[10][0E:3C]A voice is calling [N][02:2] from [N]the hole. [FIN]I am the creature who [N]brings light to [N]darkness. I will help [N]you upon your return. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The ghost of a mole who loved Monmo; he blocks the way until he gets the Mole's Ribbon.
@@ -600,9 +600,9 @@ code_01D91C {
     RTL 
 }
 
-asciistring_01D921 |[10]You must bring [N]me something that once[N]belonged to Monmo- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D921 |[10]You must bring [N]me something that once[N]belonged to Monmo. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D94B |[10]Th-- that s Monmo s [N]ribbon! [FIN]Al-- allright, I will [N]move if you give that [N]to me- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D94B |[10]Th.. that's Monmo's [N]ribbon! [FIN]Al.. allright, I will [N]move if you give that [N]to me. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The digger mole, who tells the story of the female mole and of the dog bones.
@@ -668,13 +668,13 @@ code_01D9D9 {
     RTL 
 }
 
-asciistring_01D9DE |[10]I am always digging in[N]the ground, sometimes [N]I dig up strange [N]things- [FIN]I just dug up some dog[N]bones to #- [FIN]I got scared and re+ [N]buried them- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D9DE |[10]I am always digging in[N]the ground, sometimes [N]I dig up strange [N]things. [FIN]I just dug up some dog[N]bones to #. [FIN]I got scared and re+ [N]buried them. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01DA4D |[10]What? Did a female [N]mole come by here? [FIN]No, I am living down [N]here alone- [FIN]Oh, I think I have [N]heard this story----- [FIN]There once was a cute [N]female mole living [N]around here- [FIN]But she was taken away[N]by evil creatures- [FIN][::]I am scared----- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DA4D |[10]What? Did a female [N]mole come by here? [FIN]No, I am living down [N]here alone. [FIN]Oh, I think I have [N]heard this story..... [FIN]There once was a cute [N]female mole living [N]around here. [FIN]But she was taken away[N]by evil creatures. [FIN][::]I am scared..... [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01DB09 |[10][JMP:&asciistring_01DA4D+M]|
 
-asciistring_01DB0D |[10]I became so scared I [N]dug a tunnel to the [N]house next door- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DB0D |[10]I became so scared I [N]dug a tunnel to the [N]house next door. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The prankster mole who jumps out at two tiles of the mole hole and cries 'BOO!'.
@@ -740,7 +740,7 @@ code_01DBA8 {
     RTL 
 }
 
-asciistring_01DBAD |[10]BOO! [FIN]----------- [FIN]Come on! Aren t you [N]suprised? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DBAD |[10]BOO! [FIN]........... [FIN]Come on! Aren't you [N]suprised? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01DBDB |[10]Phew! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
@@ -786,11 +786,11 @@ code_01DC0F {
     RTL 
 }
 
-asciistring_01DC19 |[10]I didn t know that he [N]was a ghost- [FIN]Both of us fell in [N]love with Monmo- [FIN]One day, Monmo was [N]captured by evil- He [N]tried to rescue her [N]but never came back- [FIN]Suddenly he appeared, [N]I had no idea what [N]happened to him- [FIN]Anyways, take this [N]bracelet and revive [N]GreenWood- [FIN]I know those two moles[N]would have liked to [N]live here in peace- [FIN][02:2] received [N][03:24]Shield Bracelet! [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DC19 |[10]I didn't know that he [N]was a ghost. [FIN]Both of us fell in [N]love with Monmo. [FIN]One day, Monmo was [N]captured by evil. He [N]tried to rescue her [N]but never came back. [FIN]Suddenly he appeared, [N]I had no idea what [N]happened to him. [FIN]Anyways, take this [N]bracelet and revive [N]GreenWood. [FIN]I know those two moles[N]would have liked to [N]live here in peace. [FIN][02:2] received [N][03:24]Shield Bracelet! [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01DD41 |[10]My roommate has [N]disappeared- Will you [N]look for him? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DD41 |[10]My roommate has [N]disappeared. Will you [N]look for him? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01DD72 |[10]I am a bit jealous [N]that he won Monmo s [N]heart- [FIN]But I hope they are [N]happy now- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DD72 |[10]I am a bit jealous [N]that he won Monmo's [N]heart. [FIN]But I hope they are [N]happy now. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; Monmo the mole, who has to be led to her hole in the Woods and then goes home.
@@ -819,8 +819,9 @@ code_01DDBE {
 code_01DDD2 {
     COP [17] ( &code_01DE68 )
     COP [16]
+}
 
-  code_01DDD8:
+code_01DDD8 {
     COP [27] ( &code_01DDDC )
 }
 
@@ -917,11 +918,11 @@ code_01DE6D {
     COP [27] ( &code_01DE57 )
 }
 
-asciistring_01DE75 |[10]My name is Monmo the [N]mole- [FIN]This place is so [N]bright I cannot see- [FIN]Would you please lead [N]me to my house? I will[N]follow you- [FIN]Please take to the [N]hole that leads to my [N]home- [FIN]Allright, talk to me [N]when I am standing in [N]the right place- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DE75 |[10]My name is Monmo the [N]mole. [FIN]This place is so [N]bright I cannot see. [FIN]Would you please lead [N]me to my house? I will[N]follow you. [FIN]Please take to the [N]hole that leads to my [N]home. [FIN]Allright, talk to me [N]when I am standing in [N]the right place. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01DF22 |[10]Please don t walk so [N]fast, I can t keep up [N]with you- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DF22 |[10]Please don't walk so [N]fast, I can't keep up [N]with you. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01DF4C |[10]I ll give you [N]a present- [N]Could you wait here? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DF4C |[10]I'll give you [N]a present. [N]Could you wait here? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The squirrel in the tree hollow who tells of Turbo, Dr. Leo and the raft.
@@ -950,7 +951,7 @@ code_01DF88 {
     RTL 
 }
 
-asciistring_01DF8D |[10]Turbo, the dog, [N]used to live with a [N]human named Dr-Leo- [FIN]Turbo learned a great [N]many things from him- [FIN]He used branches from [N]the trees to make a [N]tool called a raft- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01DF8D |[10]Turbo, the dog, [N]used to live with a [N]human named Dr.Leo. [FIN]Turbo learned a great [N]many things from him. [FIN]He used branches from [N]the trees to make a [N]tool called a raft. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The squirrel of the exchange store: the Psycho Sword for the Delicious Seeds.
@@ -1001,11 +1002,11 @@ code_01E040 {
     RTL 
 }
 
-asciistring_01E045 |[10]Welcome to the [N]squirrel s exchange [N]store- [FIN]I am hungry, if [N]you can bring me [N]something to eat, [FIN]I will trade you [N]something- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E045 |[10]Welcome to the [N]squirrel's exchange [N]store. [FIN]I am hungry, if [N]you can bring me [N]something to eat, [FIN]I will trade you [N]something. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01E0A5 |[10]Ah, I smell some [N]delicious seeds- You [N]have some don t you? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E0A5 |[10]Ah, I smell some [N]delicious seeds. You [N]have some don't you? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01E0DD |[10]I will exchange this [N]sword with you for the[N]seeds- [FIN][02:2] received [N][03:24]the Psycho Sword- [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E0DD |[10]I will exchange this [N]sword with you for the[N]seeds. [FIN][02:2] received [N][03:24]the Psycho Sword. [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01E11B |[10]Those seeds were very [N]good! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
@@ -1035,7 +1036,7 @@ code_01E145 {
     RTL 
 }
 
-asciistring_01E14C |[10][0E:3C]A small voice is [N]coming from a hole- [FIN]Oh, I am starving----[FIN]If someone can bring [N]me something to eat [FIN]I will exchange this [N]powerful sword with [N]them----- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E14C |[10][0E:3C]A small voice is [N]coming from a hole. [FIN]Oh, I am starving....[FIN]If someone can bring [N]me something to eat [FIN]I will exchange this [N]powerful sword with [N]them..... [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The squirrel in the northeast hollow who gives the Master's Emblem C.
@@ -1073,9 +1074,9 @@ code_01E1E9 {
     RTL 
 }
 
-asciistring_01E1EE |[10]Thank you for [N]releasing me- I will [N]give you this- [FIN][02:2] received [N][03:24]the Master s Emblem C-[03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E1EE |[10]Thank you for [N]releasing me. I will [N]give you this. [FIN][02:2] received [N][03:24]the Master's Emblem C.[03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01E22B |[10]Thank you for [N]releasing me- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E22B |[10]Thank you for [N]releasing me. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The bird of the Bird's Dream: tells how Turbo died and lets the hero out after Turbo's ghost has spoken.
@@ -1106,7 +1107,7 @@ code_01E255 {
     RTL 
 }
 
-asciistring_01E266 |[10]Turbo refused to give [N]his life to the evil [N]one, Deathtoll- [FIN]He fought Deathtoll [N]trying to save [N]GreenWood and all [N]it s animals, [FIN]but he was defeated- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E266 |[10]Turbo refused to give [N]his life to the evil [N]one, Deathtoll. [FIN]He fought Deathtoll [N]trying to save [N]GreenWood and all [N]it's animals, [FIN]but he was defeated. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01E2EA |[10]Turbo, wait! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
@@ -1159,7 +1160,7 @@ code_01E337 {
     COP [27] ( &code_01E317 )
 }
 
-asciistring_01E343 |[10][02:2], go to [N]the Light Shrine and [N]release the Guardian [N]of the Woods- [FIN]You will find what you[N]are looking for- [FIN]There is a bird, Tiki,[N]that may tell you how [N]to use the raft- [FIN]You must protect [N]GreenWood now that [N]I am gone- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E343 |[10][02:2], go to [N]the Light Shrine and [N]release the Guardian [N]of the Woods. [FIN]You will find what you[N]are looking for. [FIN]There is a bird, Tiki,[N]that may tell you how [N]to use the raft. [FIN]You must protect [N]GreenWood now that [N]I am gone. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The bird of the Stump's Dream: the stump dreams of being a bird.
@@ -1201,7 +1202,7 @@ code_01E412 {
     RTL 
 }
 
-asciistring_01E426 |[10]Even though I am only [N]a stump in real life, [N]I often dream [FIN]that I am a bird and [N]can fly wherever I [N]wish- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E426 |[10]Even though I am only [N]a stump in real life, [N]I often dream [FIN]that I am a bird and [N]can fly wherever I [N]wish. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The wave effect of the Woods: a ripple of four pixels across the lines of the screen.

@@ -110,7 +110,7 @@ code_023FD1 {
 
 asciistring_023FD7 |[10][0E:3C][JMP:&asciistring_023FDD+M]|
 
-asciistring_023FDD |[10][::]There are many [N]ghosts in the torture [N]room of the basement- [FIN]First, [N]look for the Spirit [N]Sword- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_023FDD |[10][::]There are many [N]ghosts in the torture [N]room of the basement. [FIN]First, [N]look for the Spirit [N]Sword. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The soldier who is the nephew of the architect Gaudi (switch $15A).
@@ -154,9 +154,9 @@ code_024054 {
     RTL 
 }
 
-asciistring_024059 |[10]My uncle is [N]the famous architect [N]Gaudi- [FIN]I know a bit about [N]architecture- [N]I will show you [N]something later- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024059 |[10]My uncle is [N]the famous architect [N]Gaudi. [FIN]I know a bit about [N]architecture. [N]I will show you [N]something later. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0240AC |[10]What do you think [N]about the wall? [N]I am known as a [N]"speedˮ architect- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0240AC |[10]What do you think [N]about the wall? [N]I am known as a [N]"speedˮ architect. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; A placed actor that does nothing.
@@ -223,11 +223,11 @@ mc_npc_soldier_elemental_hint_arrival_024111 {
     RTL 
 }
 
-asciistring_024118 |[10][0E:3C]Thank you very much- [FIN]There are many thorns [N]in the basement- [FIN]If you free the [N]soldier right in front[N]of where I have been [N]captured, [FIN]you will receive [N]the Elemental Mail- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024118 |[10][0E:3C]Thank you very much. [FIN]There are many thorns [N]in the basement. [FIN]If you free the [N]soldier right in front[N]of where I have been [N]captured, [FIN]you will receive [N]the Elemental Mail. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024194 |[10]This is King Magridd s[N]Castle- [FIN]The King is the [N]greatest man in the [N]world- [FIN][0A]I█must█say█that█or[N]I█will█be█punished-[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024194 |[10]This is King Magridd's[N]Castle. [FIN]The King is the [N]greatest man in the [N]world. [FIN][0A]I█must█say█that█or[N]I█will█be█punished.[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0241F2 |[10]This is the Castle of [N]King Magridd- [FIN]The King is the [N]greatest man in the [N]world- [FIN]I don t have to say [N]that anymore, because [N]the King really did [N]become a good man- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0241F2 |[10]This is the Castle of [N]King Magridd. [FIN]The King is the [N]greatest man in the [N]world. [FIN]I don't have to say [N]that anymore, because [N]the King really did [N]become a good man. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The sleeping soldier who gives the Elemental Mail (switch $161).
@@ -305,11 +305,11 @@ code_0242DD {
 
 asciistring_0242E2 |[10]Zzzz [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0242EB |[10][02:2] placed the [N]Dream Rod upon the [N]soldier s head- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0242EB |[10][02:2] placed the [N]Dream Rod upon the [N]soldier's head. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024316 |[10]Oops! I was sleeping- [FIN]Lately I have been [N]having the same dream [N]as Dr-Leo- [FIN]If I would have [N]released Dr-Leo, [N]the world would not be[N]like this- [FIN]I don t know who to [N]obey anymore! [FIN]There are many thorns [N]in the basement of [N]Magridd Castle- [FIN]You must take this [N]armor with you- [FIN][02:2] received [N][03:24]the Elemental Mail- [03:20][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024316 |[10]Oops! I was sleeping. [FIN]Lately I have been [N]having the same dream [N]as Dr.Leo. [FIN]If I would have [N]released Dr.Leo, [N]the world would not be[N]like this. [FIN]I don't know who to [N]obey anymore! [FIN]There are many thorns [N]in the basement of [N]Magridd Castle. [FIN]You must take this [N]armor with you. [FIN][02:2] received [N][03:24]the Elemental Mail. [03:20][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0243E7 |[10]I have a feeling that [N]you will change the [N]world- [N]Good luck! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0243E7 |[10]I have a feeling that [N]you will change the [N]world. [N]Good luck! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The castle guard who paces back and forth (switch $162).
@@ -400,7 +400,7 @@ code_0244C5 {
     RTL 
 }
 
-asciistring_0244CA |[10]I am guarding [N]the castle- [N]Don t talk to me- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0244CA |[10]I am guarding [N]the castle. [N]Don't talk to me. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; A soldier whose speech depends on the King (switch $166).
@@ -435,9 +435,9 @@ code_02450F {
     RTL 
 }
 
-asciistring_024514 |[10]This is King [N]Magridd s Castle- [FIN]Our King is the [N]greatest man in the [N]world- [FIN][0A]I█must█say█this█or[N]I█will█be█punished-[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024514 |[10]This is King [N]Magridd's Castle. [FIN]Our King is the [N]greatest man in the [N]world. [FIN][0A]I█must█say█this█or[N]I█will█be█punished.[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024575 |[10]I think he is in shock[N]after losing the [N]Queen- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024575 |[10]I think he is in shock[N]after losing the [N]Queen. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The singer of the theater: she needs a harp string, then plays (switch $167).
@@ -539,19 +539,19 @@ mc_npc_singer_theater_arrival_024615 {
     RTL 
 }
 
-asciistring_02461C |[10][0E:3C]A sad sounding voice [N]is coming from the [N]theater- [FIN]Oh, what can I do? [N]I can t play a harp [N]without strings- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_02461C |[10][0E:3C]A sad sounding voice [N]is coming from the [N]theater. [FIN]Oh, what can I do? [N]I can't play a harp [N]without strings. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024676 |[10][::]Thank you very [N]much for coming- [FIN]Before I play some [N]music let me tell you [N]my story- [FIN]I fell in love just [N]once in my 24 years- [FIN]It was when I visited [N]a mine town, [N]Grass Valley- [FIN]When I was injured, [N]there was a girl who [N]took care of me- [FIN]I couldn t tell her [N]my true feelings [N]though-------- [FIN]The girl s name was [N]something like Lisa- [FIN]The music I am going [N]to play now is a song [N]that I wrote for her- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024676 |[10][::]Thank you very [N]much for coming. [FIN]Before I play some [N]music let me tell you [N]my story. [FIN]I fell in love just [N]once in my 24 years. [FIN]It was when I visited [N]a mine town, [N]Grass Valley. [FIN]When I was injured, [N]there was a girl who [N]took care of me. [FIN]I couldn't tell her [N]my true feelings [N]though........ [FIN]The girl's name was [N]something like Lisa. [FIN]The music I am going [N]to play now is a song [N]that I wrote for her. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_02479E |[10]There are no words- [FIN]I hope someday someone[N]will be able to put [N]words to my music- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_02479E |[10]There are no words. [FIN]I hope someday someone[N]will be able to put [N]words to my music. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0247DE |[10]I want to play music, [N]but the harp string [N]is broken- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0247DE |[10]I want to play music, [N]but the harp string [N]is broken. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_02480A |[10]Oh! [N]That is a harp string-[FIN]I promise to use it [N]carefully if you give [N]it to me- [END]|
+asciistring_02480A |[10]Oh! [N]That is a harp string.[FIN]I promise to use it [N]carefully if you give [N]it to me. [END]|
 
-asciistring_02484C |Thank you very much- [N]Please sit and [N]listen to my music- [FIN][JMP:&asciistring_024676+M]|
+asciistring_02484C |Thank you very much. [N]Please sit and [N]listen to my music. [FIN][JMP:&asciistring_024676+M]|
 
-asciistring_024871 |It seems important [N]to you- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024871 |It seems important [N]to you. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; A soldier who warns about a traitor (switch $168).
@@ -593,9 +593,9 @@ code_0248BD {
     RTL 
 }
 
-asciistring_0248C2 |[10]One of the soldiers [N]betrayed the King! [N]He is trying to [N]escape with Dr-Leo- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0248C2 |[10]One of the soldiers [N]betrayed the King! [N]He is trying to [N]escape with Dr.Leo. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024904 |[10]The Queen passed away?[FIN]King Magridd must be [N]in shock! [FIN]He did everything he [N]could to save the [N]Queen- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024904 |[10]The Queen passed away?[FIN]King Magridd must be [N]in shock! [FIN]He did everything he [N]could to save the [N]Queen. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; Queen Magridd: the VIP Card, later the Super Bracelet (switch $17F).
@@ -703,17 +703,17 @@ mc_npc_queen_arrival_0249D1 {
     RTL 
 }
 
-asciistring_0249D8 |[10][0E:3C]I do not know who you [N]are, but thank you [N]very much for [N]releasing me- [FIN]I will give you a gift[N]if you come back- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0249D8 |[10][0E:3C]I do not know who you [N]are, but thank you [N]very much for [N]releasing me. [FIN]I will give you a gift[N]if you come back. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024A21 |[10]I am the wife of King [N]Magridd- Do you think [N]I am pretty? [END]|
+asciistring_024A21 |[10]I am the wife of King [N]Magridd. Do you think [N]I am pretty? [END]|
 
-asciistring_024A47 |This is my present to [N]you- [FIN]The Queen put [N]something in [N][02:2] S pocket- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024A47 |This is my present to [N]you. [FIN]The Queen put [N]something in [N][02:2]'S pocket. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024A76 |[10]Do you like it? [N]You may go wherever [N]you want within the [N]Magridd Castle- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024A76 |[10]Do you like it? [N]You may go wherever [N]you want within the [N]Magridd Castle. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024AA8 |[10]--------- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024AA8 |[10]......... [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024AB6 |[10][02:2] found [03:24]the [N]Invulnerable Bracelet [N][03:20]where the Queen was [N]standing- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024AB6 |[10][02:2] found [03:24]the [N]Invulnerable Bracelet [N][03:20]where the Queen was [N]standing. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The guard of the Left Tower prison floor (switch $16D).
@@ -771,11 +771,11 @@ code_024B3F {
     RTL 
 }
 
-asciistring_024B44 |[10]The top floor of this [N]tower is a prison- [FIN]Anyone who does not [N]have the Platinum Card[N]cannot enter- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024B44 |[10]The top floor of this [N]tower is a prison. [FIN]Anyone who does not [N]have the Platinum Card[N]cannot enter. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
 asciistring_024B94 |[10][JMP:&asciistring_024B98+M]|
 
-asciistring_024B98 |[10]Oh, that is the [N]Platinum Card, I am [N]sorry- [FIN][::]Please go inside- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024B98 |[10]Oh, that is the [N]Platinum Card, I am [N]sorry. [FIN][::]Please go inside. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The guard who stands on the Platinum Card (switch $170).
@@ -869,13 +869,13 @@ code_024C3C {
     RTL 
 }
 
-asciistring_024C48 |[10]I am a guard- [N]But I am tired of my [N]job- [N]I came here to relax- [FIN][0F]While listening to the[N]guard, [02:2] sees a[N]card under the guard s[N]feet- [FIN]But [02:2] can t [N]get it because the [N]guard is standing on [N]it- [0F][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024C48 |[10]I am a guard. [N]But I am tired of my [N]job. [N]I came here to relax. [FIN][0F]While listening to the[N]guard, [02:2] sees a[N]card under the guard's[N]feet. [FIN]But [02:2] can't [N]get it because the [N]guard is standing on [N]it. [0F][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024CDF |[10]I love listening to [N]music from the front [N]row- [FIN]Please do not bother [N]me- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024CDF |[10]I love listening to [N]music from the front [N]row. [FIN]Please do not bother [N]me. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024D1B |[10]I am a guard, [N]I am tired of my job- [N]I came here to relax- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024D1B |[10]I am a guard, [N]I am tired of my job. [N]I came here to relax. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024D45 |[10][02:2] found [N][03:24]a card- [03:20][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024D45 |[10][02:2] found [N][03:24]a card. [03:20][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The singer who tells about her friend (switch $172).
@@ -905,7 +905,7 @@ code_024D6E {
     RTL 
 }
 
-asciistring_024D73 |[10]I have a friend who [N]once disobeyed King [N]Magridd- He wanted to [N]save Dr-Leo- [FIN]He was taken to the [N]torture room in the [N]first basement and [N]never came back- [FIN]"This harp string is a[N]birthday present from [N]my friend- [FIN]I am able to play [N]great music with this [N]string-ˮ [FIN]He always told me I [N]could- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024D73 |[10]I have a friend who [N]once disobeyed King [N]Magridd. He wanted to [N]save Dr.Leo. [FIN]He was taken to the [N]torture room in the [N]first basement and [N]never came back. [FIN]"This harp string is a[N]birthday present from [N]my friend. [FIN]I am able to play [N]great music with this [N]string.ˮ [FIN]He always told me I [N]could. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The maid who reads minds and gives a Medical Herb (switch $187).
@@ -960,13 +960,13 @@ code_024E97 {
     BRA code_024E64
 }
 
-asciistring_024E9D |[10]You want Medical Herbs[N]don t you? [END]|
+asciistring_024E9D |[10]You want Medical Herbs[N]don't you? [END]|
 
-asciistring_024EB9 |[10]See? [N]I have the ability to [N]read peoples  minds- [FIN]Here I will give you [N]one- [FIN][02:2] received [N][03:24]a Medical Herb- [03:20][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024EB9 |[10]See? [N]I have the ability to [N]read peoples' minds. [FIN]Here I will give you [N]one. [FIN][02:2] received [N][03:24]a Medical Herb. [03:20][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024F0E |[10]Hey, you already have [N]one- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024F0E |[10]Hey, you already have [N]one. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_024F27 |[10]Oh, I guess my ability[N]is not perfect- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024F27 |[10]Oh, I guess my ability[N]is not perfect. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; A maid who thinks about music (switch $17E).
@@ -1003,7 +1003,7 @@ code_024F6E {
     RTL 
 }
 
-asciistring_024F73 |[10]Music is really [N]strange- [FIN]The same music [N]sometimes sounds very [N]wonderful when I am [N]happy [FIN]and sad when I am [N]depressed- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_024F73 |[10]Music is really [N]strange. [FIN]The same music [N]sometimes sounds very [N]wonderful when I am [N]happy [FIN]and sad when I am [N]depressed. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The maid of the soldiers' dormitory (switch $16B).
@@ -1060,9 +1060,9 @@ code_02501A {
     RTL 
 }
 
-asciistring_02501F |[10]This is the [N]soldiers  dormitory- [FIN]I am taking care of [N]them- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_02501F |[10]This is the [N]soldiers' dormitory. [FIN]I am taking care of [N]them. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025053 |[10]Oh, I was just [N]removing a speck of [N]dust from his eye- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025053 |[10]Oh, I was just [N]removing a speck of [N]dust from his eye. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The guard of the Right Tower (switch $182).
@@ -1120,11 +1120,11 @@ code_0250CB {
     RTL 
 }
 
-asciistring_0250D0 |[10]This tower is [N]connected to the [N]airship s dock at the [N]top floor- [FIN]Anyone without a VIP [N]card cannot get in- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0250D0 |[10]This tower is [N]connected to the [N]airship's dock at the [N]top floor. [FIN]Anyone without a VIP [N]card cannot get in. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
 asciistring_02512F |[10][JMP:&asciistring_025133+M]|
 
-asciistring_025133 |[10]Oh, that is the VIP [N]card- [N]I am very sorry- [N][::]Please come in- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025133 |[10]Oh, that is the VIP [N]card. [N]I am very sorry. [N][::]Please come in. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; A soldier who saw something shiny (switch $186).
@@ -1161,7 +1161,7 @@ code_02517F {
     RTL 
 }
 
-asciistring_025184 |[10]I find a great [N]many things wandering [N]around- [FIN]I have seen something [N]shiny around the [N]castle- [FIN]But I did not pick up-[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025184 |[10]I find a great [N]many things wandering [N]around. [FIN]I have seen something [N]shiny around the [N]castle. [FIN]But I did not pick up.[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The soldier who is the Soul of Reality (switch $179).
@@ -1221,9 +1221,9 @@ mc_npc_soldier_soul_of_reality_arrival_02521A {
     RTL 
 }
 
-asciistring_025221 |[10][0E:3C]Someone is calling [N][02:2] from the [N]house- [FIN]I know everything [N]about the Magridd [N]Castle- [FIN]I will help you when [N]you come back- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025221 |[10][0E:3C]Someone is calling [N][02:2] from the [N]house. [FIN]I know everything [N]about the Magridd [N]Castle. [FIN]I will help you when [N]you come back. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025266 |[10]Even though I don t [N]look like it, [N]I am from the sky just[N]like you- [FIN]I know all of the [N]invisible passages in [N]the Magridd Castle- [FIN]Would you like to walk[N]the basement with me? [FIN]The soul that [N]knows the castle s [N]secret passages joins [N]you! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025266 |[10]Even though I don't [N]look like it, [N]I am from the sky just[N]like you. [FIN]I know all of the [N]invisible passages in [N]the Magridd Castle. [FIN]Would you like to walk[N]the basement with me? [FIN]The soul that [N]knows the castle's [N]secret passages joins [N]you! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The soldier who wants to be king and drops Emblem H (switch $18C).
@@ -1285,11 +1285,11 @@ code_025352 {
     RTL 
 }
 
-asciistring_025357 |[10]If King Magridd [N]doesn t come back, [N]then I will be crowned[N]the next King- [FIN]He, he, he- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025357 |[10]If King Magridd [N]doesn't come back, [N]then I will be crowned[N]the next King. [FIN]He, he, he. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025397 |[10]King Magridd is back- [N]Please do not tell [N]anybody what I have [N]said to you- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025397 |[10]King Magridd is back. [N]Please do not tell [N]anybody what I have [N]said to you. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0253C3 |[10][02:2] found [N][03:24]the Master s Emblem H-[03:20][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0253C3 |[10][02:2] found [N][03:24]the Master's Emblem H.[03:20][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; A soldier who knows about the stolen airship key (switch $18D).
@@ -1324,9 +1324,9 @@ code_0253FD {
     RTL 
 }
 
-asciistring_025402 |[10]The key to the airship[N]has been stolen! [N]I don t know what is [N]going to happen- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025402 |[10]The key to the airship[N]has been stolen! [N]I don't know what is [N]going to happen. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025438 |[10]There appears to be a [N]fight on the airship s[N]dock- [FIN]It seems some of my [N]friends have passed [N]away- [FIN]I hate being a [N]soldier- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025438 |[10]There appears to be a [N]fight on the airship's[N]dock. [FIN]It seems some of my [N]friends have passed [N]away. [FIN]I hate being a [N]soldier. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; A soldier who admires the Medical Herb maid (switch $18F).
@@ -1362,7 +1362,7 @@ code_0254C6 {
     RTL 
 }
 
-asciistring_0254CB |[10]Don t you think that [N]she s a nice girl- [N]She seems to know what[N]people want- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0254CB |[10]Don't you think that [N]she's a nice girl. [N]She seems to know what[N]people want. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; A soldier who almost fell into the river (switch $192).
@@ -1391,7 +1391,7 @@ code_025517 {
     RTL 
 }
 
-asciistring_02551C |[10]Phew! You scared me! [FIN]Don t sneak up behind [N]me- I almost fell into[N]the river- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_02551C |[10]Phew! You scared me! [FIN]Don't sneak up behind [N]me. I almost fell into[N]the river. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; King Magridd: the Black Stone and the ending (switch $195).
@@ -1476,13 +1476,13 @@ mc_npc_king_magridd_arrival_0255E4 {
     RTL 
 }
 
-asciistring_0255ED |[10][0E:3C]I knew what was [N]happening- [FIN]I could do nothing to [N]prevent the Queen from[N]passing away- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0255ED |[10][0E:3C]I knew what was [N]happening. [FIN]I could do nothing to [N]prevent the Queen from[N]passing away. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025639 |[10]I have failed as [N]a King- [FIN]I ordered people to be[N]loyal to me- [FIN]And killed whomever [N]would not follow me- [FIN]Once you reach the top[N]the only way is down- [FIN]I was just a coward- [N]I made a promise with [N]the evil King [N]Deathtoll- [FIN]Simply because I [N]thought it would [N]impress the Queen- [FIN]But the Queen was [N]captured by her own [N]desire and passed [N]away- [FIN]I must apologize to [N]Dr-Leo- [FIN]I have [03:24]the Black Stone[N][03:20]with me- You must have[N]all 6 of these now- [FIN]Please go to the world[N]of evil and defeat [N]Deathtoll- [FIN]This is all I can do [N]for Dr-Leo- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025639 |[10]I have failed as [N]a King. [FIN]I ordered people to be[N]loyal to me. [FIN]And killed whomever [N]would not follow me. [FIN]Once you reach the top[N]the only way is down. [FIN]I was just a coward. [N]I made a promise with [N]the evil King [N]Deathtoll. [FIN]Simply because I [N]thought it would [N]impress the Queen. [FIN]But the Queen was [N]captured by her own [N]desire and passed [N]away. [FIN]I must apologize to [N]Dr.Leo. [FIN]I have [03:24]the Black Stone[N][03:20]with me. You must have[N]all 6 of these now. [FIN]Please go to the world[N]of evil and defeat [N]Deathtoll. [FIN]This is all I can do [N]for Dr.Leo. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0257CA |[10]I finally realized [N]what was happening [N]when the situation was[N]at its worst- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0257CA |[10]I finally realized [N]what was happening [N]when the situation was[N]at its worst. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_02580C |[10][0F]You finally made it! [N][0E:1E]First of all, let me [N]say thank you- [N][0E:5A]I started to think of [N]many things- [N][0E:5A]I know this may sound [N]strange but in the [N]human world, [N][0E:3C]if a person kills one [N]man he is a murderer- [N][0E:28]However, if a person [N]kills 100, [N]then he is praised as [N]a hero- [N][0E:5A]I became a king by [N]this theory, [N]but I always felt [N]lonely- [N][0E:5A]Even if I had many men[N][0E:2D]and beautiful women [N]around me, I felt [N]alone- [N][0E:5A]Now I realize no man [N]can live by himself- [N][0E:8C]I am going to spend [N]all the money I [N]received from [N]Deathtoll to construct[N]and build a great [N]town- [N][0E:5A]This is my way of [N]compensating the [N]people I helped [N]defeat- [N][0E:3C]But, I also want to [N]build a town where [N]people won t have [N]anything to fear- [N][0E:28]and they can begin to [N]believe in themselves-[N][0E:5A][02:2], [N]thank you very much- [N][0E:46]I will build statues [N]of you and Dr-Leo [N]in the center of town-[N][0E:28]I promise to tell [N]every generation about[N]your accomplishments- [0E:78][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF+M]|
+asciistring_02580C |[10][0F]You finally made it! [N][0E:1E]First of all, let me [N]say thank you. [N][0E:5A]I started to think of [N]many things. [N][0E:5A]I know this may sound [N]strange but in the [N]human world, [N][0E:3C]if a person kills one [N]man he is a murderer. [N][0E:28]However, if a person [N]kills 100, [N]then he is praised as [N]a hero. [N][0E:5A]I became a king by [N]this theory, [N]but I always felt [N]lonely. [N][0E:5A]Even if I had many men[N][0E:2D]and beautiful women [N]around me, I felt [N]alone. [N][0E:5A]Now I realize no man [N]can live by himself. [N][0E:8C]I am going to spend [N]all the money I [N]received from [N]Deathtoll to construct[N]and build a great [N]town. [N][0E:5A]This is my way of [N]compensating the [N]people I helped [N]defeat. [N][0E:3C]But, I also want to [N]build a town where [N]people won't have [N]anything to fear. [N][0E:28]and they can begin to [N]believe in themselves.[N][0E:5A][02:2], [N]thank you very much. [N][0E:46]I will build statues [N]of you and Dr.Leo [N]in the center of town.[N][0E:28]I promise to tell [N]every generation about[N]your accomplishments. [0E:78][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF+M]|
 ---------------------------------------------
 
 ; The soldier with a speck of dust in his eye (switch $185).
@@ -1534,4 +1534,4 @@ code_025AF1 {
     RTL 
 }
 
-asciistring_025AF6 |[10]She was removing some [N]dust from my eye- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025AF6 |[10]She was removing some [N]dust from my eye. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|

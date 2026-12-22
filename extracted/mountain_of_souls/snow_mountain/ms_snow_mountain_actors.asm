@@ -303,8 +303,9 @@ ms_obj_ice_slide_step_02209B {
 
   loc_0220B0:
     BRL loc_022152
+}
 
-  code_0220B3:
+code_0220B3 {
     PLX 
 }
 

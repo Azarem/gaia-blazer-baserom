@@ -90,9 +90,9 @@ code_01803F {
     RTL 
 }
 
-asciistring_018044 |[10]Hey, you look like you[N]would be good at crab+[N]walking- [N]Try it- [FIN]You don t know how? [N]Just walk while [N]pressing either [N]the L or R button- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018044 |[10]Hey, you look like you[N]would be good at crab+[N]walking. [N]Try it. [FIN]You don't know how? [N]Just walk while [N]pressing either [N]the L or R button. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_0180B7 |[10]See, I knew you could[N]do it! [FIN]This will help you [N]when you are fighting [N]or using magic- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0180B7 |[10]See, I knew you could[N]do it! [FIN]This will help you [N]when you are fighting [N]or using magic. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The old woman whose house heals the hero: she offers to adopt him.
@@ -173,19 +173,19 @@ code_01816A {
     RTL 
 }
 
-asciistring_01816F |[10]My husband used to be [N]the village Chief- [FIN]One day he suddenly [N]disappeared along with[N]the other villagers- [FIN]I feel so lonely---- [N]How about being one of[N]my children? [END]|
+asciistring_01816F |[10]My husband used to be [N]the village Chief. [FIN]One day he suddenly [N]disappeared along with[N]the other villagers. [FIN]I feel so lonely.... [N]How about being one of[N]my children? [END]|
 
-asciistring_0181F8 |Well, [N]that s too bad- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0181F8 |Well, [N]that's too bad. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018211 |Really?! [N]I will call you [N][02:2] from now on- [FIN]Use the second floor [N]as your own room- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018211 |Really?! [N]I will call you [N][02:2] from now on. [FIN]Use the second floor [N]as your own room. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018255 |[10][02:2], [N]you are just walking [N]around doing nothing- [FIN]I am beginning to [N]worry about you- [N]Please, stay here and [N]rest- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018255 |[10][02:2], [N]you are just walking [N]around doing nothing. [FIN]I am beginning to [N]worry about you. [N]Please, stay here and [N]rest. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_0182AC |[10]I feel bad for Lisa, [N]having been separated [N]from her parents- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0182AC |[10]I feel bad for Lisa, [N]having been separated [N]from her parents. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_0182E7 |[10][02:2]! [FIN]Soldiers from Magridd [N]were just here! [N]They kidnapped Lisa! [N]You must rescue her! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01832D |[10]You hear a sigh coming[N]from inside the house-[JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01832D |[10]You hear a sigh coming[N]from inside the house.[JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The tool shop owner (the woman on the left): gives a free Medical Herb.
@@ -253,12 +253,17 @@ code_0183A3 {
     RTL 
 }
 
-asciistring_0183AD |[10]Hello, may I help you?[FIN]Oh, you are the one [N]who released me! [N]Take whatever you need[N]from my store- [FIN]I only have Medical [N]Herbs though- [FIN][02:2] received [N][03:24]a Medical Herb- [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0183AD |[10]Hello, may I help you?[FIN]Oh, you are the one [N]who released me! [N]Take whatever you need[N]from my store. [FIN]I only have Medical [N]Herbs though. [FIN][02:2] received [N][03:24]a Medical Herb. [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018428 |[10]Hello, may I help you?[FIN]Oh, you are the one [N]who released me! [FIN]Whenever you use your [N]Medical Herb please [N]come back, and I will [N]give you another- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018428 |[10]Hello, may I help you?[FIN]Oh, you are the one [N]who released me! [FIN]Whenever you use your [N]Medical Herb please [N]come back, and I will [N]give you another. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
-asciistring_018480 |[02:96][02:80][08:8202]And world your |
+asciistring_018480 {
+    COP [96]
+    COP [80] ( #08 )
+    COP [82]
+    BRL asciistring_018480
+}
 ---------------------------------------------
 
 ; A tulip near the water mill that tells of the mill and, later, of the Chief.
@@ -302,11 +307,11 @@ code_0184B9 {
     RTL 
 }
 
-asciistring_0184BE |[10][::]There once was [N]a water mill here [N]before the village was[N]destroyed- [FIN]I hear there is a man [N]in the mill who runs [N]the elevator in the [N]Underground Castle- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0184BE |[10][::]There once was [N]a water mill here [N]before the village was[N]destroyed. [FIN]I hear there is a man [N]in the mill who runs [N]the elevator in the [N]Underground Castle. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01852E |[10][0E:3C][02:2] began [N]to hear a small voice-[FIN][JMP:&asciistring_0184BE+M]|
+asciistring_01852E |[10][0E:3C][02:2] began [N]to hear a small voice.[FIN][JMP:&asciistring_0184BE+M]|
 
-asciistring_018552 |[10]The village Chief [N]speaks with me every [N]morning- [FIN]Even though I cannot [N]speak, I communicate [N]with him through our [N]thoughts- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018552 |[10]The village Chief [N]speaks with me every [N]morning. [FIN]Even though I cannot [N]speak, I communicate [N]with him through our [N]thoughts. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The bridge guard, who steps aside when the hero comes close.
@@ -401,9 +406,9 @@ code_01863E {
     RTL 
 }
 
-asciistring_018643 |[10]I am the guard of [N]the bridge- [FIN]I guess it is not [N]really necessary to [N]guard such a small [N]bridge, please pass- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018643 |[10]I am the guard of [N]the bridge. [FIN]I guess it is not [N]really necessary to [N]guard such a small [N]bridge, please pass. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018698 |[10]Please pass-[JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018698 |[10]Please pass.[JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The keeper of the water mill: he asks the hero to turn the wheel that powers the Underground Castle elevator.
@@ -526,17 +531,17 @@ code_018774 {
     RTL 
 }
 
-asciistring_01877B |[10]Rotating this wheel [N]will move the elevator[N]in the Underground [N]Castle- [FIN]I am too weak to turn [N]this wheel, will you [N]do it for me? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01877B |[10]Rotating this wheel [N]will move the elevator[N]in the Underground [N]Castle. [FIN]I am too weak to turn [N]this wheel, will you [N]do it for me? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_0187E0 |[10]Oh, no wonder! I was [N]turning it the wrong [N]way! [FIN]By the way, don t you [N]think this water mill [N]is great?! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0187E0 |[10]Oh, no wonder! I was [N]turning it the wrong [N]way! [FIN]By the way, don't you [N]think this water mill [N]is great?! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018836 |[10][0E:3C]A man s voice came [N]from inside the water [N]mill- [FIN]DARN IT! [FIN]This stupid wheel! [N]It s so hard to turn! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018836 |[10][0E:3C]A man's voice came [N]from inside the water [N]mill. [FIN]DARN IT! [FIN]This stupid wheel! [N]It's so hard to turn! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_018889 |[10]This is the wheel, [N]will you try to turn [N]it? [END]|
 
-asciistring_0188A7 |[02:2] [N]turned the wheel- [FIN]As the wheel started [N]to turn, power was [N]transmitted to the [N]Underground Castle- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0188A7 |[02:2] [N]turned the wheel. [FIN]As the wheel started [N]to turn, power was [N]transmitted to the [N]Underground Castle. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_0188FC |[10]This is [03:24]the Master s [N]Emblem A- [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0188FC |[10]This is [03:24]the Master's [N]Emblem A. [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The goat of the goat pen; its pen holds a hidden Medical Herb.
@@ -602,7 +607,7 @@ asciistring_018978 |[10]I wonder why people [N]live in such small [N]houses? [FI
 
 asciistring_0189E0 |[10]I wonder why people [N]are living in such [N]small houses? [FIN]Can you believe that [N]the village Chief has [N]come back to life? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018A2B |[10]There is [03:24]a Medical [N]Herb [03:20]at the corner of [N]the fence- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018A2B |[10]There is [03:24]a Medical [N]Herb [03:20]at the corner of [N]the fence. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; Lisa, the girl who sleeps in her house, and the end of the game.
@@ -632,8 +637,9 @@ code_018A75 {
     COP [A0] ( #$FFF8 )
     COP [14] ( #$0009, &code_018B1C )
     COP [17] ( &code_018B7C )
+}
 
-  code_018A83:
+code_018A83 {
     COP [07] ( #$8302, &code_018B0F )
     COP [07] ( #$8301, &code_018AF5 )
     COP [07] ( #$8207, &code_018AE8 )
@@ -787,29 +793,29 @@ code_018BC3 {
     RTL 
 }
 
-asciistring_018BCA |[10][0E:3C]You hear some light [N]snoring coming from [N]inside the house- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018BCA |[10][0E:3C]You hear some light [N]snoring coming from [N]inside the house. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018C02 |[10][02:2] placed [N]the Dream Rod on the [N]girl s head- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018C02 |[10][02:2] placed [N]the Dream Rod on the [N]girl's head. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018C26 |[10]Zzzz----- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018C26 |[10]Zzzz..... [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_018C34 |[10]Oh, my! Who are you? [N]Get out of my house! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018C5C |[10]Wait! [N]I m sorry for yelling [N]at you- [FIN]Please come back and [N]listen to my story- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018C5C |[10]Wait! [N]I'm sorry for yelling [N]at you. [FIN]Please come back and [N]listen to my story. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018C98 |[10]I had a very strange [N]dream- It was about my[N]father and someone who[N]looked just like you- [FIN]My father told me to [N]give his paintbrush to[N]you and tell you all I[N]know- [FIN][::]The brush is all [N]I have left from my [N]father- [N]I hid it somewhere- [FIN]When you come back to [N]me with that brush, I [N]will tell you all I [N]know- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018C98 |[10]I had a very strange [N]dream. It was about my[N]father and someone who[N]looked just like you. [FIN]My father told me to [N]give his paintbrush to[N]you and tell you all I[N]know. [FIN][::]The brush is all [N]I have left from my [N]father. [N]I hid it somewhere. [FIN]When you come back to [N]me with that brush, I [N]will tell you all I [N]know. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_018D5D |[10][JMP:&asciistring_018C98+M]|
 
-asciistring_018D61 |[10]Oh! You have found my [N]father s paintbrush- I[N]will now tell you what[N]I know- [FIN]One day, as I returned[N]from shopping I [N]found a note- [FIN]Lisa pulled out the [N]note and began to [N]read- [FIN]"Lisa, I won t be able[N]to see you for a [N]while- [FIN]If you have any [N]problems, please see [N]the village Chief- [FIN]Take care of your [N]friends, [N]Turbo, the dog, [FIN]Lue, the dolphin, [FIN]Nome, the snail, [FIN]and Marie, the doll-ˮ [FIN]The animals mentioned [N]in the letter were [N]once my father s pets-[FIN]I don t understand [N]what he is trying to [N]say though- [FIN][::]I know you re a [N]complete stranger, but[N]will you please search[N]for my father? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018D61 |[10]Oh! You have found my [N]father's paintbrush. I[N]will now tell you what[N]I know. [FIN]One day, as I returned[N]from shopping I [N]found a note. [FIN]Lisa pulled out the [N]note and began to [N]read. [FIN]"Lisa, I won't be able[N]to see you for a [N]while. [FIN]If you have any [N]problems, please see [N]the village Chief. [FIN]Take care of your [N]friends, [N]Turbo, the dog, [FIN]Lue, the dolphin, [FIN]Nome, the snail, [FIN]and Marie, the doll.ˮ [FIN]The animals mentioned [N]in the letter were [N]once my father's pets.[FIN]I don't understand [N]what he is trying to [N]say though. [FIN][::]I know you're a [N]complete stranger, but[N]will you please search[N]for my father? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_018F15 |[10][JMP:&asciistring_018D61+M]|
 
-asciistring_018F19 |[10]Some believe after a [N]person dies, they will[N]return in the form of [N]a different creature- [FIN]If this is true, I [N]wonder what my mother [N]is doing now? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_018F19 |[10]Some believe after a [N]person dies, they will[N]return in the form of [N]a different creature. [FIN]If this is true, I [N]wonder what my mother [N]is doing now? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_018F85 |[10][0F]Lisa appears to be [N]sleeping- [N][0E:5A][02:2], placed [N]the Dream Rod upon [N]Lisa s head- [0E:78][JMP:&shared_actor_helpers_bank3.asciistring_01B988+M]|
+asciistring_018F85 |[10][0F]Lisa appears to be [N]sleeping. [N][0E:5A][02:2], placed [N]the Dream Rod upon [N]Lisa's head. [0E:78][JMP:&shared_actor_helpers_bank3.asciistring_01B988+M]|
 
-asciistring_018FCD |[10][02:2], [N]promise me you will [N]return someday- [0E:B4][JMP:&shared_actor_helpers_bank3.asciistring_01B988+M]|
+asciistring_018FCD |[10][02:2], [N]promise me you will [N]return someday. [0E:B4][JMP:&shared_actor_helpers_bank3.asciistring_01B988+M]|
 ---------------------------------------------
 
 ; A tulip in the village that explains the Dream Rod.
@@ -848,9 +854,9 @@ code_019017 {
     RTL 
 }
 
-asciistring_01901C |[10]The Dream Rod you [N]possess is a magical [N]stick that enables you[N]to look into dreams- [FIN]Equip this stick when [N]you wish to speak with[N]someone who is [N]sleeping- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01901C |[10]The Dream Rod you [N]possess is a magical [N]stick that enables you[N]to look into dreams. [FIN]Equip this stick when [N]you wish to speak with[N]someone who is [N]sleeping. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_019098 |[10]I have heard of a [N]strange stick that [N]enables anyone who [N]possesses it [FIN]to speak with those [N]that are asleep- It is[N]hidden in the [N]Underground Castle- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019098 |[10]I have heard of a [N]strange stick that [N]enables anyone who [N]possesses it [FIN]to speak with those [N]that are asleep. It is[N]hidden in the [N]Underground Castle. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; Gaudi, the architect who built the houses of the village.
@@ -892,7 +898,7 @@ code_01913A {
     RTL 
 }
 
-asciistring_01913F |[10]My name is Gaudi, I am[N]an architect- [FIN]I built all the houses[N]in this town- Come [N]back later, I will [N]show you something- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01913F |[10]My name is Gaudi, I am[N]an architect. [FIN]I built all the houses[N]in this town. Come [N]back later, I will [N]show you something. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_01919A |[10]What do you think of [N]these walls? [N]I am known to be a [N]fast builder! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
@@ -977,11 +983,11 @@ code_019241 {
     RTL 
 }
 
-asciistring_019255 |[10]I am helping my [N]mother-Would you like [N]to buy some goat s [N]food? [FIN]Do you want to know [N]how much it costs? [FIN]Well-------- [N][0E:1E]How about one billion [N]dollars plus tax?! [END]|
+asciistring_019255 |[10]I am helping my [N]mother.Would you like [N]to buy some goat's [N]food? [FIN]Do you want to know [N]how much it costs? [FIN]Well........ [N][0E:1E]How about one billion [N]dollars plus tax?! [END]|
 
-asciistring_0192D9 |[10]TEDDY!! [N]I m sorry, I will give[N]it to you for free- [FIN][02:2] received [N][03:24]a bag of goat s food[03:20]!![JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0192D9 |[10]TEDDY!! [N]I'm sorry, I will give[N]it to you for free. [FIN][02:2] received [N][03:24]a bag of goat's food[03:20]!![JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01931F |[10]Oh, you don t need [N]many bags of goat s [N]food, [FIN]return here after you [N]have used the one [N]I have given you- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01931F |[10]Oh, you don't need [N]many bags of goat's [N]food, [FIN]return here after you [N]have used the one [N]I have given you. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; A tulip that muses on the boundary between dreams and reality.
@@ -1020,6 +1026,6 @@ code_019389 {
     RTL 
 }
 
-asciistring_01938E |[10]I wonder who placed [N]the boundary between [N]dreams and reality? [FIN]Sometimes things that [N]happen in dreams come [N]true in reality- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01938E |[10]I wonder who placed [N]the boundary between [N]dreams and reality? [FIN]Sometimes things that [N]happen in dreams come [N]true in reality. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_0193FB |[10]You remember Lisa s, [N]dream right? Have you [N]returned to the place [N]you saw in her dream? [FIN]Things may be [N]different from when [N]you saw her before- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0193FB |[10]You remember Lisa's, [N]dream right? Have you [N]returned to the place [N]you saw in her dream? [FIN]Things may be [N]different from when [N]you saw her before. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|

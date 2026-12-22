@@ -49,7 +49,7 @@ flowchart TD
 
 This document covers the slot format, the two routines that write and read it, the file select screen and the new-game case. The shrine scenes and the warp that follows a load are in [scene-area-warp-loading.md](scene-area-warp-loading.md); the text renderer and the choice windows (`Cop1A_ChoiceMenu`, `RunChoiceMenu`) are in [text-and-dialogue.md](text-and-dialogue.md); the Mode 7 title and the palette buffer are in [vram-dma-hdma-palettes.md](vram-dma-hdma-palettes.md); the death and the items that soften it are in [player.md](player.md); the row cursor shared with the equipment menu is in [menus-inventory-status-hud.md](menus-inventory-status-hud.md).
 
-Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`rebuilt/layout.json`). WRAM addresses are the game's own. Strings are quoted the way the extractor prints them: the apostrophe appears as a blank and the period as `-` (OQ-I008-15).
+Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`artifacts/file-layout.json`). WRAM addresses are the game's own. Strings are quoted the way the extractor prints them: the apostrophe appears as a blank and the period as `-` (OQ-I008-15).
 
 **Related:** [scene-area-warp-loading.md](scene-area-warp-loading.md) · [text-and-dialogue.md](text-and-dialogue.md) · [menus-inventory-status-hud.md](menus-inventory-status-hud.md) · [player.md](player.md) · [wram-memory-map.md](../wram-memory-map.md) · [cop/index.md](../cop/index.md)
 

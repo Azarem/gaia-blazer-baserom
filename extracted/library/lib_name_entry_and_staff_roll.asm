@@ -529,14 +529,14 @@ ScrollStaffRollText {
 ; 
 ; [CUR:184][07:1A,13] draws a window (26 wide, 19 high interior) at BG3 offset $184; [CUR:24A] prints 'Please enter your name-'; [CUR:318][02:2] prints the current name (list entry 2 = $1B92); [09] switches to the one-row font and [CUR:358] prints eight + placeholders. Printed by DrawNameEntryScreen.
 
-NameEntryFrameText |[CUR:184][07:1A,13][CUR:24A]Please enter your name-[CUR:318][02:2][09][CUR:358]++++++++|
+NameEntryFrameText |[CUR:184][07:1A,13][CUR:24A]Please enter your name.[CUR:318][02:2][09][CUR:358]++++++++|
 
 ---------------------------------------------
 ; Text of the letter grid: [CUR:3C6] and then five rows of 13 columns, each column a blank followed by the letter (4 bytes per column).
 ; 
 ; Rows: A-M, N-Z, a-m, n-z, then 0-9, '-', the tile $24 (backspace) and the tile $23 (accept). [N][N] steps two tile rows ($80) between rows; after the second and fourth row [N][N][N] steps three ($C0). Printed by DrawNameEntryScreen; the cursor handlers rely on this spacing.
 
-NameEntryGridText |[CUR:3C6] A B C D E F G H I J K L M[N][N] N O P Q R S T U V W X Y Z[N][N][N] a b c d e f g h i j k l m[N][N] n o p q r s t u v w x y z[N][N][N] 0 1 2 3 4 5 6 7 8 9 - ← Æ[N][N]|
+NameEntryGridText |[CUR:3C6] A B C D E F G H I J K L M[N][N] N O P Q R S T U V W X Y Z[N][N][N] a b c d e f g h i j k l m[N][N] n o p q r s t u v w x y z[N][N][N] 0 1 2 3 4 5 6 7 8 9 . ← Æ[N][N]|
 
 ---------------------------------------------
 ; Text that closes the name entry screen: [08:184] erases the window drawn at BG3 offset $184 (EraseWindowFrame). Printed by FinishNameEntry.

@@ -65,7 +65,7 @@ code_01E48E {
     RTL 
 }
 
-asciistring_01E49E |[10][02:2] found [N][03:24]a Strange Bottle[03:20]-[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E49E |[10][02:2] found [N][03:24]a Strange Bottle[03:20].[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The first fairy gem of the marsh: 150 EXP.
@@ -190,7 +190,7 @@ code_01E55B {
     BRL gw_fairy_gem_return_prompt_01E4E9
 }
 
-asciistring_01E571 |[10]Here, take this [N][03:24]Light Arrow Magic- [03:20][FIN][END]|
+asciistring_01E571 |[10]Here, take this [N][03:24]Light Arrow Magic. [03:20][FIN][END]|
 ---------------------------------------------
 
 ; The fairy gem of the first Fire Shrine scene that only offers the way home.
@@ -324,9 +324,9 @@ code_01E686 {
     RTL 
 }
 
-asciistring_01E68D |[10][02:2] began to [N]hear a small voice- [FIN]We are rafts made from[N]the branches of trees [N]in GreenWood- [FIN]If you cannot prove [N]that you are from [N]GreenWood, we will not[N]let you ride- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E68D |[10][02:2] began to [N]hear a small voice. [FIN]We are rafts made from[N]the branches of trees [N]in GreenWood. [FIN]If you cannot prove [N]that you are from [N]GreenWood, we will not[N]let you ride. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01E712 |[10]Those are leaves from [N]GreenWood! [N]Turbo s symbol! [FIN]We will take you to [N]the Light Shrine- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01E712 |[10]Those are leaves from [N]GreenWood! [N]Turbo's symbol! [FIN]We will take you to [N]the Light Shrine. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; Entry of the north raft: wait until the raft is on screen.

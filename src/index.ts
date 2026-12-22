@@ -2,14 +2,14 @@ import { fileURLToPath } from 'url';
 import { dirname, join, resolve } from 'path';
 import { existsSync, readdirSync, readFileSync } from 'fs';
 import { createHash } from 'crypto';
-import { DbBlock, DbFile, DbGroup, DbStringType, DbStruct, CopDef, DbFileType, saveFileAsText } from '@gaialabs/core';
+import { DbBlock, DbFile, DbGroup, DbStringType, DbStruct, CopDef, DbFileType, saveFileAsText, RomProcessingConstants, crc32_buffer } from '@gaialabs/core';
 import { DbRootUtils } from '@gaialabs/core';
 import type { DbAddressingMode, DbConfig, DbGameRomModule } from '@gaialabs/core';
 import { snes } from '@gaialabs/core';
 import { merge } from './merge.ts';
 import { mergeCheckCli, pruneNotes } from './merge-check.ts';
 import { applyNames, checkNames } from './names-merge.ts';
-import { assertExtractComplete, extractWithSweep } from './extract-state.ts';
+import { assertExtractComplete, extractWithSweep, readExtractState } from './extract-state.ts';
 import { runAudit } from './audit.ts';
 import { applyBlocks } from './blocks-edit.ts';
 
@@ -128,29 +128,64 @@ export async function extractJP(romPath: string, outPath: string) {
     await extractWithSweep(outPath, 'plain', () => DbRootUtils.extractAllContent(dbRoot, romPath, outPath));
 }
 
-export async function rebuild(inPath: string, outPath: string, baseRomPath: string) {
+export interface RebuildSettings {
+    /** Folder for file-layout.json / master-lookup.json / crc.json (default `./artifacts`). */
+    artifactsDir?: string;
+    /** Build mode written to crc.json: `tagged` (extract:lt) or `plain` (extract). Read from `.extract-state.json` when omitted. */
+    mode?: string;
+}
+
+/** `tagged` or `plain` from the tree's `.extract-state.json` (written by `extract` / `extract:lt`), `unknown` when there is no marker. */
+export function detectBuildMode(extractedPath: string): string {
+    return readExtractState(extractedPath)?.mode ?? 'unknown';
+}
+
+export async function rebuild(inPath: string, outPath: string, baseRomPath: string, modulePaths?: string[], options?: string[], settings?: RebuildSettings) {
     if (!inPath) inPath = './extracted';
-    if (!outPath) outPath = './rebuilt';
+    if (!outPath) outPath = `./rebuilt/${process.env.ROM_NAME ?? 'GaiaLabs-Blazer'}.smc`;
     if (!baseRomPath) baseRomPath = join(__pkgRoot, 'baserom');
 
     assertExtractComplete(inPath, 'npm run extract');
 
+    const moduleNames = modulePaths?.map(path => path.split('/').pop()!);
+
     const dbRoot = DbRootUtils.fromGameModule(db);
 
-    const romPath = `${outPath}/GaiaLabs-Blazer.smc`;
-    const outData = await DbRootUtils.rebuildAllContent(dbRoot, [inPath, baseRomPath], romPath);
+    const outData = await DbRootUtils.rebuildAllContent(dbRoot, [inPath, baseRomPath, ...(modulePaths || [])], outPath, moduleNames);
 
-    console.log(`ROM: ${resolve(romPath)}`);
-    console.log(`SHA-1: ${createHash('sha1').update(outData.romData).digest('hex')}`);
-    console.log(`Size: ${outData.romData.length} bytes, checksum: ${outData.header.checksum}`);
+    const romSha1 = createHash('sha1').update(outData.romData).digest('hex');
+    const mode = settings?.mode ?? detectBuildMode(inPath);
+    console.log(`ROM: ${resolve(outPath)}`);
+    console.log(`SHA-1: ${romSha1}`);
+    console.log(`Size: ${outData.romData.length} bytes, mode: ${mode}, checksum: ${outData.header.checksum}`);
 
-    const layoutJson = JSON.stringify(outData.files
-        .sort((a, b) => a.location - b.location)
-        .map(file => (
-            { name: file.name, type: file.type.name, compressed: file.compressed, location: file.location, size: file.size }
-        ))
-    , null, 2);
-    await saveFileAsText(join(outPath, 'layout.json'), layoutJson);
+    if (options?.includes('artifacts')) {
+        console.log('Generating artifacts...');
+        const artifactPath = settings?.artifactsDir ?? './artifacts';
+        let totalSize = 0;
+
+        const fileLayoutArtifact = outData.files.filter((file) => file.size > 0).sort((a, b) => a.location - b.location).map((file) => {
+            totalSize += file.size;
+            return `  "${file.location.toString(16).toUpperCase().padStart(6, '0')}" : "${file.name}"`;
+        });
+
+        const fileLayoutArtifactText = `{${RomProcessingConstants.NEWLINE}${fileLayoutArtifact.join(',' + RomProcessingConstants.NEWLINE)}${RomProcessingConstants.NEWLINE}}`;
+        await saveFileAsText(join(artifactPath, 'file-layout.json'), fileLayoutArtifactText);
+
+        const masterArtifact = Object.entries(outData.masterLookup)
+            .filter((entry) => !entry[0].match(/[!+-]$/))
+            .sort((a, b) => a[1].location - b[1].location)
+            .map((entry) => {
+                return `  "${entry[0]}": "${entry[1].location.toString(16).toUpperCase().padStart(6, '0')}"`;
+            });
+
+        const masterArtifactText = `{${RomProcessingConstants.NEWLINE}${masterArtifact.join(',' + RomProcessingConstants.NEWLINE)}${RomProcessingConstants.NEWLINE}}`;
+        await saveFileAsText(join(artifactPath, 'master-lookup.json'), masterArtifactText);
+
+        const crc = crc32_buffer(outData.romData);
+        const crcText = JSON.stringify({ checksum: outData.header.checksum, crc, totalSize, mode, sha1: romSha1 }, null, 2);
+        await saveFileAsText(join(artifactPath, 'crc.json'), crcText);
+    }
 }
 
 // CLI handler - only execute when run directly (not when imported as a module)
@@ -198,7 +233,10 @@ if (isMainModule) {
                     break;
                 case 'rebuild':
                     console.log('Starting ROM rebuild...');
-                    await rebuild(args[0], args[1], args[2]);
+                    await rebuild(args[0], values['out'] ?? args[1], args[2], undefined, flags, {
+                        artifactsDir: values['artifacts-dir'],
+                        mode: values['mode'],
+                    });
                     console.log('ROM rebuild completed successfully!');
                     break;
                 case 'merge': {

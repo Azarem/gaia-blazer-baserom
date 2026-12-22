@@ -1871,22 +1871,22 @@ RunEnding {
 ---------------------------------------------
 ; First ending text: the hero ([02:2], presumably the name from the name-entry strings) defeated Deathtoll and hears a small voice. Ends with [END].
 
-EndingTextDefeated |[10]Finally, [02:2] [N]defeated Deathtoll! [FIN]Suddenly [02:2][N]heard a small voice- [FIN][END]|
+EndingTextDefeated |[10]Finally, [02:2] [N]defeated Deathtoll! [FIN]Suddenly [02:2][N]heard a small voice. [FIN][END]|
 
 ---------------------------------------------
 ; Ending text when only one soul remains (the Magician): 'I decided to stay here and seal the World of Evil'. [JMP] continues in EndingTextStayPlural after its first sentence.
 
-EndingTextStaySingular |[10][02:2],I decided to [N]stay here and seal the[N]World of Evil- [FIN][JMP:&EndingTextStayPlural+M]|
+EndingTextStaySingular |[10][02:2],I decided to [N]stay here and seal the[N]World of Evil. [FIN][JMP:&EndingTextStayPlural+M]|
 
 ---------------------------------------------
 ; Ending text for several souls: 'we decided to stay here and seal the World of Evil', then the Master's message about the World of Evil, ending with [12][08:408][END] (OQ-I006-14).
 
-EndingTextStayPlural |[10][02:2], we decided [N]to stay here and seal [N]the World of Evil-----[FIN][::]The World of Evil is [N]a dark world that [N]exists in the back of [N]creatures  minds- [FIN]As long as there are [N]inventions in this [N]world the same thing [N]will happen- [FIN]I will stay and try to[N]stop as much as [N]possible- [FIN]You are still young, [N]you should experience [N]more- [FIN]And if you figure out [N]reasons for, [N]all feelings, [FIN]all connections [FIN]and existences, [N]you will be wise like [N]the Master- [FIN][02:2], get going- [12][08:408][END]|
+EndingTextStayPlural |[10][02:2], we decided [N]to stay here and seal [N]the World of Evil.....[FIN][::]The World of Evil is [N]a dark world that [N]exists in the back of [N]creatures' minds. [FIN]As long as there are [N]inventions in this [N]world the same thing [N]will happen. [FIN]I will stay and try to[N]stop as much as [N]possible. [FIN]You are still young, [N]you should experience [N]more. [FIN]And if you figure out [N]reasons for, [N]all feelings, [FIN]all connections [FIN]and existences, [N]you will be wise like [N]the Master. [FIN][02:2], get going. [12][08:408][END]|
 
 ---------------------------------------------
 ; Last ending text: 'The World of Evil began to disappear', then [12][08:408][END].
 
-EndingTextWorldFades |[10]The World of Evil [N]began to disappear- [12][08:408][END]|
+EndingTextWorldFades |[10]The World of Evil [N]began to disappear. [12][08:408][END]|
 
 ---------------------------------------------
 ; Visual effect of the ending.

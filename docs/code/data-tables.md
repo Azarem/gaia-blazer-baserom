@@ -52,7 +52,7 @@ Three conventions hold for almost every table here, and misreading one of them i
 - **Pointer words are 16 bits.** The tables of bank `$01` hold `&` words, so a table and the lists it points to stay together in one bank. Readers reach the data in both forms: the short `$&` form (`WatchForLevelUp`, `RunSoulOrbController`) and the long `$@` form (`TestBitInArray`, `DrawGaugeBar`, `BuildRotationMatrix`).
 - **A table ends in one of four ways** (section "Keys, terminators and bank rules").
 
-Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`rebuilt/layout.json`). Counts below come from the extracted `.asm`.
+Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`artifacts/file-layout.json`). Counts below come from the extracted `.asm`.
 
 **Related:** [wram-memory-map.md](../wram-memory-map.md) · [areas-and-scenes.md](../areas-and-scenes.md) · [flags-switches-and-inventory-bytes.md](flags-switches-and-inventory-bytes.md)
 

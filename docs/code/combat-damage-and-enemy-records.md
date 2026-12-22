@@ -41,7 +41,7 @@ flowchart TD
     H["COP 39 hazards"] --> A2["Cop39_DamagePlayer"]
 ```
 
-The hero's blade is a separate actor (`RunWeaponLayer`, [player.md](player.md)): it is the hit source, not the hero, because the hero's own `$16` (`$1180`) contains `$0100`, which keeps an actor out of the source role. Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`rebuilt/layout.json`). Game names (Gems, the eight swords and armors, the bracelets, the seven spells, the bosses) are the walkthrough's; the ROM names nothing, so every enemy name here is the walkthrough's name for a row matched by HP and EXP (`MetaGrassValley` and its six siblings carry the same note).
+The hero's blade is a separate actor (`RunWeaponLayer`, [player.md](player.md)): it is the hit source, not the hero, because the hero's own `$16` (`$1180`) contains `$0100`, which keeps an actor out of the source role. Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`artifacts/file-layout.json`). Game names (Gems, the eight swords and armors, the bracelets, the seven spells, the bosses) are the walkthrough's; the ROM names nothing, so every enemy name here is the walkthrough's name for a row matched by HP and EXP (`MetaGrassValley` and its six siblings carry the same note).
 
 **Related:** [wram-memory-map.md](../wram-memory-map.md) · [cop/index.md](../cop/index.md) · [actor-system.md](actor-system.md) · [player.md](player.md) · [collision-and-physics.md](collision-and-physics.md) · [boot-nmi-main-loop.md](boot-nmi-main-loop.md)
 

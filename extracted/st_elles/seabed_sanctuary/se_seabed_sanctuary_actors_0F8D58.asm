@@ -97,11 +97,11 @@ code_0F8D96 {
     RTL 
 }
 
-asciistring_0F8D9B |[10]The teardrops from a [N]mermaid have the power[N]to turn Magma to [N]stone- [FIN]Use them at the top of[N]the volcanic island- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8D9B |[10]The teardrops from a [N]mermaid have the power[N]to turn Magma to [N]stone. [FIN]Use them at the top of[N]the volcanic island. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F8DF9 |[10]Open the treasure [N]chest- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8DF9 |[10]Open the treasure [N]chest. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F8E14 |[10]These teardrops were [N]left by a mermaid when[N]evil invaded this [N]place- [FIN]Icy teardrops, filled [N]with sorrow, will turn[N]even the hottest Magma[N]to stone- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8E14 |[10]These teardrops were [N]left by a mermaid when[N]evil invaded this [N]place. [FIN]Icy teardrops, filled [N]with sorrow, will turn[N]even the hottest Magma[N]to stone. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The mermaid statue of the passage to Durean (switch $AB).
@@ -162,7 +162,7 @@ code_0F8EE9 {
     RTL 
 }
 
-asciistring_0F8EF0 |[10]I will open the [N]passage for you- [FIN]Walk downward under [N]the sea and go to the [N]volcanic island, [N]Durean- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8EF0 |[10]I will open the [N]passage for you. [FIN]Walk downward under [N]the sea and go to the [N]volcanic island, [N]Durean. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The dolphin of the Big Pearl ride (switch $C1).
@@ -319,7 +319,7 @@ code_0F9041 {
     RTL 
 }
 
-asciistring_0F904A |[10]Stand on my nose- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F904A |[10]Stand on my nose. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The Magic Flair mermaid (switch $B5).
@@ -373,9 +373,9 @@ code_0F908F {
     RTL 
 }
 
-asciistring_0F9099 |[10]I will give you [N][03:24]the Magic Flair- [FIN][03:20][JMP:&asciistring_0F90B5+M]|
+asciistring_0F9099 |[10]I will give you [N][03:24]the Magic Flair. [FIN][03:20][JMP:&asciistring_0F90B5+M]|
 
-asciistring_0F90B5 |[10][::]Magic Flair is useful [N]against monsters that [N]fly and have a large [N]amount of hit points- [FIN]You know which [N]monsters I am [N]referring to, right? [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F90B5 |[10][::]Magic Flair is useful [N]against monsters that [N]fly and have a large [N]amount of hit points. [FIN]You know which [N]monsters I am [N]referring to, right? [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The Mermaid Queen (switch $B6).
@@ -552,19 +552,19 @@ code_0F9242 {
     RTL 
 }
 
-asciistring_0F9252 |[10]I have heard about you[N]from Lue- [FIN]You are the one who [N]saved me- [FIN]Everything started [N]when I saw the jewel [N]that Lue had- [FIN]One glance at the Blue[N]Stone caused desire [N]and hatred to [N]overwhelm me- [FIN]Right after that the [N]creatures disappeared [N]and the monsters took [N]over- [FIN]Maybe because we let [N]bad feeling dominate [N]us we created the [N]monsters ourselves- [FIN]I will give you [03:24]the [N]Blue Stone- [FIN][03:20][::]Please travel to other[N]regions and release [N]all creatures- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9252 |[10]I have heard about you[N]from Lue. [FIN]You are the one who [N]saved me. [FIN]Everything started [N]when I saw the jewel [N]that Lue had. [FIN]One glance at the Blue[N]Stone caused desire [N]and hatred to [N]overwhelm me. [FIN]Right after that the [N]creatures disappeared [N]and the monsters took [N]over. [FIN]Maybe because we let [N]bad feeling dominate [N]us we created the [N]monsters ourselves. [FIN]I will give you [03:24]the [N]Blue Stone. [FIN][03:20][::]Please travel to other[N]regions and release [N]all creatures. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
 asciistring_0F938C |[10][JMP:&asciistring_0F9252+M]|
 
 asciistring_0F9390 |[10][0E:1E]Queen! [0E:3C][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44+M]|
 
-asciistring_0F939F |[10][0E:3C]A beautiful voice came[N]from inside the [N]palace- [FIN]I am the Mermaid [N]Queen- [FIN]I know not who you [N]are, but thank you for[N]releasing me- [FIN]Please return to the [N]palace- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F939F |[10][0E:3C]A beautiful voice came[N]from inside the [N]palace. [FIN]I am the Mermaid [N]Queen. [FIN]I know not who you [N]are, but thank you for[N]releasing me. [FIN]Please return to the [N]palace. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F9416 |[10][0F][02:2], [N]thank you very much! [N][0E:3C]Peace has returned [N]here, to St-Elles- [N][0E:5A]The dolphin, Lue, used[N]to live with Dr-Leo- [N][0E:5A]It s strange, whenever[N]he tells me about Dr- [N]Leo and his daughter [N]Lisa- [N][0E:2D]I miss them and [N]sometimes find myself [N]crying- [N][0E:5A]Now Dr-Leo is gone, [N][0E:1E]Lisa must be very [N]lonely- [N][0E:5A]Oh, here comes Lue- He[N]must have heard your [N]voice- [N][0E:78][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44+M]|
+asciistring_0F9416 |[10][0F][02:2], [N]thank you very much! [N][0E:3C]Peace has returned [N]here, to St.Elles. [N][0E:5A]The dolphin, Lue, used[N]to live with Dr.Leo. [N][0E:5A]It's strange, whenever[N]he tells me about Dr. [N]Leo and his daughter [N]Lisa. [N][0E:2D]I miss them and [N]sometimes find myself [N]crying. [N][0E:5A]Now Dr.Leo is gone, [N][0E:1E]Lisa must be very [N]lonely. [N][0E:5A]Oh, here comes Lue. He[N]must have heard your [N]voice. [N][0E:78][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44+M]|
 
-asciistring_0F953B |[10][0F]Phew! [N][0E:5A][02:2], [N]why did you not visit [N]me? [N][0E:5A]I decided to return to[N]my home town along [N]with my friends- [N][0E:5A]To tell you the truth,[N][0E:28]I am to be married- [N][0E:50]Hey Lala, come in [N]here! [0E:78][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44+M]|
+asciistring_0F953B |[10][0F]Phew! [N][0E:5A][02:2], [N]why did you not visit [N]me? [N][0E:5A]I decided to return to[N]my home town along [N]with my friends. [N][0E:5A]To tell you the truth,[N][0E:28]I am to be married. [N][0E:50]Hey Lala, come in [N]here! [0E:78][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44+M]|
 
-asciistring_0F95CE |[10][0F]Don t you think she is[N]beautiful- [N][0E:5A]We will be happy [N]together- [N][0E:5A][02:2], [N]I wish you luck- [0E:78][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44+M]|
+asciistring_0F95CE |[10][0F]Don't you think she is[N]beautiful. [N][0E:5A]We will be happy [N]together. [N][0E:5A][02:2], [N]I wish you luck. [0E:78][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44+M]|
 ---------------------------------------------
 
 ; The mermaid statue of the passage to the ghost ship (switch $B9).
@@ -618,7 +618,7 @@ code_0F966C {
     RTL 
 }
 
-asciistring_0F9673 |[10]I will open the [N]passage for you- [FIN]Go ¦ along the [N]seabed and you will [N]find a ghost ship- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9673 |[10]I will open the [N]passage for you. [FIN]Go ¦ along the [N]seabed and you will [N]find a ghost ship. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The mermaid who dreamt of the Queen (switch $BD).
@@ -679,7 +679,7 @@ code_0F970C {
     RTL 
 }
 
-asciistring_0F9711 |[10]I saw the Queen when [N]I was dreaming- [N]She looked very sad- [FIN]It was somewhere near [N]a sunken ship- [N]Please save the [N]Queen!! [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9711 |[10]I saw the Queen when [N]I was dreaming. [N]She looked very sad. [FIN]It was somewhere near [N]a sunken ship. [N]Please save the [N]Queen!! [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
 asciistring_0F976C |[10]Thank you very much! [N]I can hardly believe [N]that she is really [N]back! [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
@@ -732,7 +732,7 @@ code_0F97E2 {
     RTL 
 }
 
-asciistring_0F97E7 |[10]The coral reef is home[N]to the dolphins- [FIN]The pearls made in the[N]reef are their [N]treasure- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F97E7 |[10]The coral reef is home[N]to the dolphins. [FIN]The pearls made in the[N]reef are their [N]treasure. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The Red-Hot Stick mermaid (switch $8E).
@@ -795,9 +795,9 @@ code_0F9869 {
     RTL 
 }
 
-asciistring_0F9873 |[10]Thank you very [N]much for releasing me![FIN]I will give you [03:24]the [N]Red+Hot Stick- [N][03:20]The Phoenix resides on[N]the Stick- [FIN][JMP:&asciistring_0F98C6+M]|
+asciistring_0F9873 |[10]Thank you very [N]much for releasing me![FIN]I will give you [03:24]the [N]Red+Hot Stick. [N][03:20]The Phoenix resides on[N]the Stick. [FIN][JMP:&asciistring_0F98C6+M]|
 
-asciistring_0F98C6 |[10][::]Take the Red+Hot Stick[N]and visit the Mountain[N]King- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F98C6 |[10][::]Take the Red+Hot Stick[N]and visit the Mountain[N]King. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The west guard (switch $8A).
@@ -927,17 +927,17 @@ code_0F99DB {
 
 asciistring_0F99E0 |[10]Have you seen the [N]Queen of the Mermaids?[END]|
 
-asciistring_0F9A00 |Okay, wait- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9A00 |Okay, wait. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F9A0F |[10][0A]This█is█a█secret,█the[N]Queen█looks█like█this-[FIN][END]|
+asciistring_0F9A0F |[10][0A]This█is█a█secret,█the[N]Queen█looks█like█this.[FIN][END]|
 
-asciistring_0F9A3F |[0A]She█always█sits█like[N]this-[N]She█looks█so█mean-[FIN][END]|
+asciistring_0F9A3F |[0A]She█always█sits█like[N]this.[N]She█looks█so█mean.[FIN][END]|
 
 asciistring_0F9A6F |[0A]Lue,█the█dolphin█has[N]been█captured![N]Please█save█him![JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
 asciistring_0F9AA7 |[10][JMP:&asciistring_0F9A6F]|
 
-asciistring_0F9AAB |[10]Lue can leave whenever[N]he wishes, but he [N]never comes out- [FIN]Maybe he likes that [N]place- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F9AAB |[10]Lue can leave whenever[N]he wishes, but he [N]never comes out. [FIN]Maybe he likes that [N]place. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The statue of the arrival in the Sanctuary (switches $B6 and $9D).
@@ -979,9 +979,9 @@ code_0FA03A {
     RTL 
 }
 
-asciistring_0FA03F |[10][02:2] heard [N]a small voice- [FIN]This is St-Elles [N]Palace in the ocean- [FIN]No human can live [N]under the sea- [FIN]Go to the island, [N]Southerta, through the[N]shrine and look for [N]the Bubble Clothing- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0FA03F |[10][02:2] heard [N]a small voice. [FIN]This is St.Elles [N]Palace in the ocean. [FIN]No human can live [N]under the sea. [FIN]Go to the island, [N]Southerta, through the[N]shrine and look for [N]the Bubble Clothing. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0FA0D3 |[10]Listen closely to the [N]advice of the 4 [N]mermaid statues- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0FA0D3 |[10]Listen closely to the [N]advice of the 4 [N]mermaid statues. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The water shimmer of the Sanctuary: an HDMA wave on PPU register $0F (BG2HOFS; which layer it moves depends on bg_scroll_swap, OQ-I051-7).

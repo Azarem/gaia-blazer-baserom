@@ -19,4 +19,4 @@
 ; Out: n/a. Ends with [N] and [JMP] to asciistring_01B988.
 ; Clobbers: n/a.
 
-asciistring_01A4F9 |[10]I am dreaming- [N][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A4F9 |[10]I am dreaming. [N][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|

@@ -1460,7 +1460,7 @@ SoulOfRealityText |[CUR:60E]Soul█of█Reality██|
 ; Out: n/a.
 ; Clobbers: n/a.
 
-EquipMenuFrameText |[CUR:88][07:6,C]Weapon[CUR:98][07:6,C]Armor[CUR:A8][07:6,C]Magic[::][CUR:408][07:16,8][CUR:48A] Wep-: [TBL:&ItemNameList,1B5E][N][N] Arm-: [TBL:&ItemNameList,1B60][N][N] Mag-: [TBL:&ItemNameList,1B62][N][N] Item: [TBL:&ItemNameList,1B64]|
+EquipMenuFrameText |[CUR:88][07:6,C]Weapon[CUR:98][07:6,C]Armor[CUR:A8][07:6,C]Magic[::][CUR:408][07:16,8][CUR:48A] Wep.: [TBL:&ItemNameList,1B5E][N][N] Arm.: [TBL:&ItemNameList,1B60][N][N] Mag.: [TBL:&ItemNameList,1B62][N][N] Item: [TBL:&ItemNameList,1B64]|
 
 ---------------------------------------------
 ; The frame of the item page.
@@ -1612,7 +1612,7 @@ ItemName17 |Tornado|
 
 ItemName18 |Phoenix|
 
-ItemName19 |Goat s Food|
+ItemName19 |Goat's Food|
 
 ItemName1A |Harp string|
 
@@ -1620,15 +1620,15 @@ ItemName1B |a pass|
 
 ItemName1C |Dream Rod|
 
-ItemName1D |Leo s brush|
+ItemName1D |Leo's brush|
 
 ItemName1E |Leaves|
 
-ItemName1F |Mole s Ribbon|
+ItemName1F |Mole's Ribbon|
 
 ItemName20 |the Big Pearl|
 
-ItemName21 |Mermaid s Tears|
+ItemName21 |Mermaid's Tears|
 
 ItemName22 |Mushroom Shoes|
 
@@ -1828,7 +1828,7 @@ DescriptionTextList [
 
 DescEmpty |[CUR:408][07:16,8]|
 
-DescSwordOfLife |[CUR:48A][TBL:&ItemNameList,&NameIndexCells][CUR:4B2][06:2,&WeaponMinLevelBcd][CUR:51E][0B:26,&GearStatTable+1][CUR:58A]A sword from the [N][N]Master- |
+DescSwordOfLife |[CUR:48A][TBL:&ItemNameList,&NameIndexCells][CUR:4B2][06:2,&WeaponMinLevelBcd][CUR:51E][0B:26,&GearStatTable+1][CUR:58A]A sword from the [N][N]Master. |
 
 ---------------------------------------------
 ; Description of the Psycho Sword (id $02).
@@ -1840,31 +1840,31 @@ DescSwordOfLife |[CUR:48A][TBL:&ItemNameList,&NameIndexCells][CUR:4B2][06:2,&Wea
 ; Out: n/a.
 ; Clobbers: n/a.
 
-DescPsychoSword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+2][CUR:4B2][06:2,&WeaponMinLevelBcd+2][CUR:51E][0B:26,&GearStatTable+2][CUR:58A]Invincible monsters [N][N]temporarily paralyzed-|
+DescPsychoSword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+2][CUR:4B2][06:2,&WeaponMinLevelBcd+2][CUR:51E][0B:26,&GearStatTable+2][CUR:58A]Invincible monsters [N][N]temporarily paralyzed.|
 
-DescCriticalSword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+4][CUR:4B2][06:2,&WeaponMinLevelBcd+4][CUR:51E][0B:26,&GearStatTable+3][CUR:58A]Defeats monsters [N][N]at once- |
+DescCriticalSword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+4][CUR:4B2][06:2,&WeaponMinLevelBcd+4][CUR:51E][0B:26,&GearStatTable+3][CUR:58A]Defeats monsters [N][N]at once. |
 
-DescLuckyBlade |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+6][CUR:4B2][06:2,&WeaponMinLevelBcd+6][CUR:51E][0B:26,&GearStatTable+4][CUR:58A]The chance of getting [N][N]larger GEMs increases-|
+DescLuckyBlade |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+6][CUR:4B2][06:2,&WeaponMinLevelBcd+6][CUR:51E][0B:26,&GearStatTable+4][CUR:58A]The chance of getting [N][N]larger GEMs increases.|
 
-DescZantetsuSword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+8][CUR:4B2][06:2,&WeaponMinLevelBcd+8][CUR:51E][0B:26,&GearStatTable+5][CUR:58A]Defeats monsters with [N][N]special armor- |
+DescZantetsuSword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+8][CUR:4B2][06:2,&WeaponMinLevelBcd+8][CUR:51E][0B:26,&GearStatTable+5][CUR:58A]Defeats monsters with [N][N]special armor. |
 
-DescSpiritSword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+A][CUR:4B2][06:2,&WeaponMinLevelBcd+A][CUR:51E][0B:26,&GearStatTable+6][CUR:58A]Defeats the "spiritˮ [N][N]type monsters- |
+DescSpiritSword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+A][CUR:4B2][06:2,&WeaponMinLevelBcd+A][CUR:51E][0B:26,&GearStatTable+6][CUR:58A]Defeats the "spiritˮ [N][N]type monsters. |
 
-DescRecoverySword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+C][CUR:4B2][06:2,&WeaponMinLevelBcd+C][CUR:51E][0B:26,&GearStatTable+7][CUR:58A]HP will be filled when[N][N]monster is defeated- |
+DescRecoverySword |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+C][CUR:4B2][06:2,&WeaponMinLevelBcd+C][CUR:51E][0B:26,&GearStatTable+7][CUR:58A]HP will be filled when[N][N]monster is defeated. |
 
-DescSoulBlade |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+E][CUR:4B2][06:2,&WeaponMinLevelBcd+E][CUR:51E][0B:26,&GearStatTable+8][CUR:58A]The strongest sword [N][N]you may use- |
+DescSoulBlade |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+E][CUR:4B2][06:2,&WeaponMinLevelBcd+E][CUR:51E][0B:26,&GearStatTable+8][CUR:58A]The strongest sword [N][N]you may use. |
 
-DescIronArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+10][CUR:51E][0B:27,&GearStatTable+1A][CUR:58A]Your defense power [N][N]becomes stronger- |
+DescIronArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+10][CUR:51E][0B:27,&GearStatTable+1A][CUR:58A]Your defense power [N][N]becomes stronger. |
 
-DescIceArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+12][CUR:51E][0B:27,&GearStatTable+1B][CUR:58A]you can cross [N][N]fire without damage- |
+DescIceArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+12][CUR:51E][0B:27,&GearStatTable+1B][CUR:58A]you can cross [N][N]fire without damage. |
 
-DescBubbleArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+14][CUR:51E][0B:27,&GearStatTable+1C][CUR:58A]Enables you to walk [N][N]under the sea- |
+DescBubbleArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+14][CUR:51E][0B:27,&GearStatTable+1C][CUR:58A]Enables you to walk [N][N]under the sea. |
 
-DescMagicArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+16][CUR:51E][0B:27,&GearStatTable+1D][CUR:58A]Cuts the necessary [N][N]GEMs in half- |
+DescMagicArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+16][CUR:51E][0B:27,&GearStatTable+1D][CUR:58A]Cuts the necessary [N][N]GEMs in half. |
 
-DescMysticArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+18][CUR:51E][0B:27,&GearStatTable+1E][CUR:58A]Invincible for longer[N][N]period of time- |
+DescMysticArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+18][CUR:51E][0B:27,&GearStatTable+1E][CUR:58A]Invincible for longer[N][N]period of time. |
 
-DescLightArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+1A][CUR:51E][0B:27,&GearStatTable+1F][CUR:58A]Receive no damage from[N][N]weaker monsters- |
+DescLightArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+1A][CUR:51E][0B:27,&GearStatTable+1F][CUR:58A]Receive no damage from[N][N]weaker monsters. |
 
 ---------------------------------------------
 ; Description of the Elemental Mail (id $0F).
@@ -1876,23 +1876,23 @@ DescLightArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+1A][CUR:51E][0B:27,&
 ; Out: n/a.
 ; Clobbers: n/a.
 
-DescElementalMail |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+1C][CUR:51E][0B:27,&GearStatTable+20][CUR:58A]Protects [02:2][N][N]from the damage zones-|
+DescElementalMail |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+1C][CUR:51E][0B:27,&GearStatTable+20][CUR:58A]Protects [02:2][N][N]from the damage zones.|
 
-DescSoulArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+1E][CUR:51E][0B:27,&GearStatTable+21][CUR:58A]Enables you to walk in[N][N]space- |
+DescSoulArmor |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+1E][CUR:51E][0B:27,&GearStatTable+21][CUR:58A]Enables you to walk in[N][N]space. |
 
-DescFlameBall |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+20][CUR:50A]Necessary GEM : 4[N][N]Shoots a fireball in [N][N]one direction- |
+DescFlameBall |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+20][CUR:50A]Necessary GEM : 4[N][N]Shoots a fireball in [N][N]one direction. |
 
-DescLightArrow |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+22][CUR:50A]Necessary GEM : 8[N][N]Shoots "lightˮ arrows [N][N]in all directions- |
+DescLightArrow |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+22][CUR:50A]Necessary GEM : 8[N][N]Shoots "lightˮ arrows [N][N]in all directions. |
 
-DescMagicFlair |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+24][CUR:50A]Necessary GEM : 8[N][N]Power is collected [N][N]while button pressed- |
+DescMagicFlair |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+24][CUR:50A]Necessary GEM : 8[N][N]Power is collected [N][N]while button pressed. |
 
-DescRotator |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+26][CUR:50A]Necessary GEM : 1[N][N]A light ring will [N][N]rotate around you- |
+DescRotator |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+26][CUR:50A]Necessary GEM : 1[N][N]A light ring will [N][N]rotate around you. |
 
-DescSparkBomb |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+28][CUR:50A]Necessary GEM : 8[N][N]Mines are laid, will [N][N]explode soon after- |
+DescSparkBomb |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+28][CUR:50A]Necessary GEM : 8[N][N]Mines are laid, will [N][N]explode soon after. |
 
-DescFlamePillar |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+2A][CUR:50A]Necessary GEM : 20[N][N]Pillars of fire will [N][N]rise around you- |
+DescFlamePillar |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+2A][CUR:50A]Necessary GEM : 20[N][N]Pillars of fire will [N][N]rise around you. |
 
-DescTornado |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+2C][CUR:50A]Necessary GEM : 8[N][N]Magical Tornado will [N][N]come- |
+DescTornado |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+2C][CUR:50A]Necessary GEM : 8[N][N]Magical Tornado will [N][N]come. |
 
 ---------------------------------------------
 ; Description of the Phoenix spell (id $18).
@@ -1904,39 +1904,39 @@ DescTornado |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+2C][CUR:50A]Necessary G
 ; Out: n/a.
 ; Clobbers: n/a.
 
-DescPhoenix |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+2E][CUR:50A]Necessary GEM : 2[N][N]Phoenix will join [N][N][02:2]-|
+DescPhoenix |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+2E][CUR:50A]Necessary GEM : 2[N][N]Phoenix will join [N][N][02:2].|
 
-DescGoatsFood |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+30][CUR:50A]Goat s food from the [N][N]tool shop- |
+DescGoatsFood |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+30][CUR:50A]Goat's food from the [N][N]tool shop. |
 
-DescHarpString |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+32][CUR:50A]Harp String of singer-|
+DescHarpString |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+32][CUR:50A]Harp String of singer.|
 
-DescAPass |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+34][CUR:50A]A pass made by the [N][N]children of Grass [N][N]Valley- |
+DescAPass |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+34][CUR:50A]A pass made by the [N][N]children of Grass [N][N]Valley. |
 
-DescDreamRod |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+36][CUR:50A]A strange stick that [N][N]enables you to look [N][N]into a dream- |
+DescDreamRod |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+36][CUR:50A]A strange stick that [N][N]enables you to look [N][N]into a dream. |
 
-DescLeosBrush |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+38][CUR:50A]The paintbrush used to[N][N]paint the picture: [N][N]"The World of Evilˮ- |
+DescLeosBrush |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+38][CUR:50A]The paintbrush used to[N][N]paint the picture: [N][N]"The World of Evilˮ. |
 
-DescLeaves |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+3A][CUR:50A]Turbo s symbol- Anyone[N][N]with this is accepted [N][N]as Turbo s messenger-|
+DescLeaves |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+3A][CUR:50A]Turbo's symbol. Anyone[N][N]with this is accepted [N][N]as Turbo's messenger.|
 
-DescMolesRibbon |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+3C][CUR:50A]A ribbon that Monmo, a[N][N]mole, used to be fond [N][N]of when she was alive-|
+DescMolesRibbon |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+3C][CUR:50A]A ribbon that Monmo, a[N][N]mole, used to be fond [N][N]of when she was alive.|
 
-DescBigPearl |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+3E][CUR:50A]A beautiful pearl [N][N]that can be found in [N][N]coral reef- |
+DescBigPearl |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+3E][CUR:50A]A beautiful pearl [N][N]that can be found in [N][N]coral reef. |
 
-DescMermaidsTears |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+40][CUR:50A]will turn magma into [N][N]stone- |
+DescMermaidsTears |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+40][CUR:50A]will turn magma into [N][N]stone. |
 
-DescMushroomShoes |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+42][CUR:50A]The snail goo enables [N][N]you to walk on ice [N][N]without slipping- |
+DescMushroomShoes |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+42][CUR:50A]The snail goo enables [N][N]you to walk on ice [N][N]without slipping. |
 
-DescMobileKey |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+44][CUR:50A]Key to Airship- Plug  [N][N]into a keyhole located[N][N]somewhere on the ship-|
+DescMobileKey |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+44][CUR:50A]Key to Airship. Plug  [N][N]into a keyhole located[N][N]somewhere on the ship.|
 
-DescThunderRing |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+46][CUR:50A]If you touch a [N][N]lightning pyramid, [N][N]lightning will strike-|
+DescThunderRing |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+46][CUR:50A]If you touch a [N][N]lightning pyramid, [N][N]lightning will strike.|
 
-DescDeliciousSeeds |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+48][CUR:50A]Favorite Seeds, [N][N]exchange for item [N][N]with the exchanger- |
+DescDeliciousSeeds |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+48][CUR:50A]Favorite Seeds, [N][N]exchange for item [N][N]with the exchanger. |
 
-DescActinidiaLeaves |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+4A][CUR:50A]Emits a peculiar scent[N][N]that attracts cats- |
+DescActinidiaLeaves |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+4A][CUR:50A]Emits a peculiar scent[N][N]that attracts cats. |
 
-DescDoorKey |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+4C][CUR:50A]This key will open the[N][N]door to the [N][N]laboratory- |
+DescDoorKey |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+4C][CUR:50A]This key will open the[N][N]door to the [N][N]laboratory. |
 
-DescPlatinumCard |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+4E][CUR:50A]You may enter the left[N][N]tower in the Magridd [N][N]Castle- |
+DescPlatinumCard |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+4E][CUR:50A]You may enter the left[N][N]tower in the Magridd [N][N]Castle. |
 
 ---------------------------------------------
 ; Description of the VIP Card (id $29).
@@ -1948,7 +1948,7 @@ DescPlatinumCard |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+4E][CUR:50A]You ma
 ; Out: n/a.
 ; Clobbers: n/a.
 
-DescVipCard |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+50][CUR:50A]You may go wherever [N][N]you wish within the [N][N]Magridd Castle- |
+DescVipCard |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+50][CUR:50A]You may go wherever [N][N]you wish within the [N][N]Magridd Castle. |
 
 ---------------------------------------------
 ; Description of Master's Emblem A (id $2A); it carries the [::] marker that the stubs for B-H jump to.
@@ -1960,7 +1960,7 @@ DescVipCard |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+50][CUR:50A]You may go 
 ; Out: n/a.
 ; Clobbers: n/a.
 
-DescMastersEmblemA |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+52][::][CUR:50A]If you collect 8 of [N][N]these, you will become[N][N]an expert at magic- |
+DescMastersEmblemA |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+52][::][CUR:50A]If you collect 8 of [N][N]these, you will become[N][N]an expert at magic. |
 
 ---------------------------------------------
 ; Description stub of Master's Emblem B (id $2B): prints the name and jumps into DescMastersEmblemA at its [::] marker.
@@ -1996,19 +1996,19 @@ DescMastersEmblemH |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+60][JMP:&DescMas
 ; Out: n/a.
 ; Clobbers: n/a.
 
-DescRedHotMirror |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+62][::][CUR:50A]If you obtain all [N][N]three symbols, the [N][N]Phoenix will join you-|
+DescRedHotMirror |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+62][::][CUR:50A]If you obtain all [N][N]three symbols, the [N][N]Phoenix will join you.|
 
 DescRedHotBall |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+64][JMP:&DescRedHotMirror+M]|
 
 DescRedHotStick |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+66][JMP:&DescRedHotMirror+M]|
 
-DescPowerBracelet |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+68][CUR:50A]If you equip this [N][N]item, your attack [N][N]power will double- |
+DescPowerBracelet |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+68][CUR:50A]If you equip this [N][N]item, your attack [N][N]power will double. |
 
-DescShieldBracelet |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+6A][CUR:50A]Will reduce the amount[N][N]of damage received [N][N]from enemies by 1/2- |
+DescShieldBracelet |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+6A][CUR:50A]Will reduce the amount[N][N]of damage received [N][N]from enemies by 1/2. |
 
-DescSuperBracelet |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+6C][CUR:50A]Your sword and armor [N][N]will increase in [N][N]strength by 2- |
+DescSuperBracelet |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+6C][CUR:50A]Your sword and armor [N][N]will increase in [N][N]strength by 2. |
 
-DescMedicalHerb |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+6E][CUR:50A]Your HP will be [N][N]refilled if your life [N][N]meter reaches 0- |
+DescMedicalHerb |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+6E][CUR:50A]Your HP will be [N][N]refilled if your life [N][N]meter reaches 0. |
 
 ---------------------------------------------
 ; Description of the Strange Bottle (id $39).
@@ -2032,7 +2032,7 @@ DescStrangeBottle |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+70][CUR:50A]You w
 ; Out: n/a.
 ; Clobbers: n/a.
 
-DescBrownStone |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+72][::][CUR:50A]World of Evil will [N][N]appear once you have [N][N]collected 6 of these- |
+DescBrownStone |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+72][::][CUR:50A]World of Evil will [N][N]appear once you have [N][N]collected 6 of these. |
 
 DescGreenStone |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+74][JMP:&DescBrownStone+M]|
 
@@ -2044,7 +2044,7 @@ DescPurpleStone |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+7A][JMP:&DescBrownS
 
 DescBlackStone |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+7C][JMP:&DescBrownStone+M]|
 
-DescMagicBell |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+7E][CUR:50A]You will be able to [N][N]cast magic without [N][N]using any GEMs- |
+DescMagicBell |[CUR:48A][TBL:&ItemNameList,&NameIndexCells+7E][CUR:50A]You will be able to [N][N]cast magic without [N][N]using any GEMs. |
 ---------------------------------------------
 
 ; 64 words holding 1 to $40: the index cells the description records pass to [TBL].

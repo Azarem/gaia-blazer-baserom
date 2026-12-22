@@ -71,7 +71,7 @@ code_02102F {
     RTL 
 }
 
-asciistring_021034 |[10]There is a house [N]in the desert to #- [FIN]Mechanical monsters [N]that cannot be [N]defeated by normal [N]swords exist there- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021034 |[10]There is a house [N]in the desert to #. [FIN]Mechanical monsters [N]that cannot be [N]defeated by normal [N]swords exist there. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Nome: gives the Silver Stone.
@@ -117,7 +117,7 @@ code_0210C7 {
     RTL 
 }
 
-asciistring_0210CC |[10]My name is Nome- [N]I used to live in [N]Dr-Leo s house- [FIN]Dr-Leo was asked by [N]King Magridd to build [N]a machine that would [N]call upon evil- [FIN]Because he refused, he[N]was taken to Magridd [N]Castle- [FIN]He secretly gave us 4 [N]stones and told us to [N]run away- [FIN]Those stones are keys [N]to the World of Evil- [FIN]The other stones are [N]in Dr-Leo s [N]Laboratory and in the [N]Castle of Magridd- [FIN]Here, take this [03:24]Silver[N]Stone [03:20]and hurry to the[N]Laboratory where [N]Dr-Leo was held- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0210CC |[10]My name is Nome. [N]I used to live in [N]Dr.Leo's house. [FIN]Dr.Leo was asked by [N]King Magridd to build [N]a machine that would [N]call upon evil. [FIN]Because he refused, he[N]was taken to Magridd [N]Castle. [FIN]He secretly gave us 4 [N]stones and told us to [N]run away. [FIN]Those stones are keys [N]to the World of Evil. [FIN]The other stones are [N]in Dr.Leo's [N]Laboratory and in the [N]Castle of Magridd. [FIN]Here, take this [03:24]Silver[N]Stone [03:20]and hurry to the[N]Laboratory where [N]Dr.Leo was held. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
 asciistring_021224 |[10]What is his daughters [N]name? Lisa? [N]I wonder how she is [N]doing? [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
@@ -162,9 +162,9 @@ code_02128E {
     RTL 
 }
 
-asciistring_021293 |[10]There is a sword [N]called Lucky Blade [N]somewhere in Laynole- [FIN]It is said that [N]monsters will leave [N]larger GEMs- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021293 |[10]There is a sword [N]called Lucky Blade [N]somewhere in Laynole. [FIN]It is said that [N]monsters will leave [N]larger GEMs. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_0212DC |[10]The King has spoken of[N]you- The snail over [N]there is Nome- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0212DC |[10]The King has spoken of[N]you. The snail over [N]there is Nome. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Snail jockey Legend (lair $D4): waits for the other jockeys, the boy $E9 and the starter, then races.
@@ -280,11 +280,11 @@ code_0213BA {
     RTL 
 }
 
-asciistring_0213BF |[10]I have no time to [N]talk- I think I am [N]going to lose the [N]race- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0213BF |[10]I have no time to [N]talk. I think I am [N]going to lose the [N]race. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_0213E9 |[10]We are snail jockeys- [N]This snail is called [N]Legend- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0213E9 |[10]We are snail jockeys. [N]This snail is called [N]Legend. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_021409 |[10]All the jockeys are [N]here, but the race [N]track is not completed[N]yet- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021409 |[10]All the jockeys are [N]here, but the race [N]track is not completed[N]yet. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
 asciistring_02143E |[10]I am going to win this[N]race! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
@@ -402,11 +402,11 @@ code_021511 {
     RTL 
 }
 
-asciistring_021516 |[10]I have no time to [N]talk- I am going to [N]lose the race- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021516 |[10]I have no time to [N]talk. I am going to [N]lose the race. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_02153D |[10]We are snail jockeys- [N]This snail is called [N]Flash- [N]I am the fastest! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_02153D |[10]We are snail jockeys. [N]This snail is called [N]Flash. [N]I am the fastest! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_021569 |[10]All the jockeys are [N]here but the race [N]track is not yet [N]completed- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021569 |[10]All the jockeys are [N]here but the race [N]track is not yet [N]completed. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
 asciistring_02159A |[10]I am going to win this[N]race! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
@@ -520,13 +520,13 @@ code_021661 {
     RTL 
 }
 
-asciistring_021666 |[10]I have no time to [N]talk- I am going to [N]lose the race- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021666 |[10]I have no time to [N]talk. I am going to [N]lose the race. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_02168D |[10]We are snail jockeys- [N]We are waiting for the[N]race to start- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_02168D |[10]We are snail jockeys. [N]We are waiting for the[N]race to start. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_0216BE |[10]All the jockeys are [N]here but the race [N]track is not yet [N]completed- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0216BE |[10]All the jockeys are [N]here but the race [N]track is not yet [N]completed. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_0216EF |[10]We are waiting for the[N]race to start- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0216EF |[10]We are waiting for the[N]race to start. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Mushroom $CB: talks about the short lives of the mushroom people.
@@ -560,7 +560,7 @@ code_02172D {
     RTL 
 }
 
-asciistring_021732 |[10]These creatures grow [N]very fast- They become[N]adults within half a [N]year, [FIN]get married, have [N]children and pass away[N]in a year- [FIN]They never feel their [N]lives are too short- [N]They enjoy each [N]moment! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021732 |[10]These creatures grow [N]very fast. They become[N]adults within half a [N]year, [FIN]get married, have [N]children and pass away[N]in a year. [FIN]They never feel their [N]lives are too short. [N]They enjoy each [N]moment! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Grandpa $FE: the guard of the way to Lune.
@@ -615,9 +615,9 @@ code_021824 {
     RTL 
 }
 
-asciistring_021829 |[10]This passage leads to [N]the underground lake, [N]Lune- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021829 |[10]This passage leads to [N]the underground lake, [N]Lune. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_021858 |[10]Hey, you re not going [N]to the lake with that [N]sword are you? [FIN]You are going to get [N]in trouble- [FIN]Talk to some of the [N]people in town, maybe [N]someone can help you- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021858 |[10]Hey, you're not going [N]to the lake with that [N]sword are you? [FIN]You are going to get [N]in trouble. [FIN]Talk to some of the [N]people in town, maybe [N]someone can help you. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Old man $FC: the dream of A0BS03.
@@ -663,9 +663,9 @@ code_0218F5 {
 
 asciistring_0218FA |[10]Zzzz [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_021903 |[10][02:2] placed [N]the Dream Rod on the [N]old man- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021903 |[10][02:2] placed [N]the Dream Rod on the [N]old man. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_021924 |[10]Oops! I must have [N]fallen asleep- [FIN]I was dreaming of my [N]childhood- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021924 |[10]Oops! I must have [N]fallen asleep. [FIN]I was dreaming of my [N]childhood. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Snail $FA: a captive that comments on the old man $FC.
@@ -702,7 +702,7 @@ code_021983 {
     RTL 
 }
 
-asciistring_021988 |[10]Can you believe this [N]old man used to be a [N]child just a half a [N]year ago? [FIN]Time is very [N]important- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021988 |[10]Can you believe this [N]old man used to be a [N]child just a half a [N]year ago? [FIN]Time is very [N]important. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Mushroom $EE: tells about the prison.
@@ -736,7 +736,7 @@ code_0219EA {
     RTL 
 }
 
-asciistring_0219EF |[10]There is a prison over[N]there- [FIN]Well--- there are no [N]actual bad people- [N]I guess it is just a [N]punishment room- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0219EF |[10]There is a prison over[N]there. [FIN]Well... there are no [N]actual bad people. [N]I guess it is just a [N]punishment room. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Snail $E8: gives the Master's Emblem E.
@@ -775,7 +775,7 @@ code_021A74 {
     RTL 
 }
 
-asciistring_021A79 |[10]How did you get in? [N]Here I will give you [N]this- [FIN][02:2] received [N][03:24]the Master s Emblem E-[03:20][JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021A79 |[10]How did you get in? [N]Here I will give you [N]this. [FIN][02:2] received [N][03:24]the Master's Emblem E.[03:20][JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
 asciistring_021AB8 |[10]How did you get in? [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
@@ -876,15 +876,15 @@ code_021B64 {
     RTL 
 }
 
-asciistring_021B73 |[10]All the jockeys [N]are here and the race [N]track is finally [N]finished- [FIN]We are going to start [N]the race- Why don t [N]you come along? [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021B73 |[10]All the jockeys [N]are here and the race [N]track is finally [N]finished. [FIN]We are going to start [N]the race. Why don't [N]you come along? [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_021BCE |[10]On your mark, [FIN]well everyone s on the[N]mark- [FIN]Okay, are you ready? [FIN]Get set, [N][0E:28]Go! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021BCE |[10]On your mark, [FIN]well everyone's on the[N]mark. [FIN]Okay, are you ready? [FIN]Get set, [N][0E:28]Go! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
 asciistring_021C18 |[10]All right! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_021C24 |[10]This is the race [N]track- [FIN]Not all the members [N]are ready, so I cannot[N]start the race- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021C24 |[10]This is the race [N]track. [FIN]Not all the members [N]are ready, so I cannot[N]start the race. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_021C68 |[10]This is the race [N]track- [FIN]But the track is not [N]yet completed, so I [N]cannot start the race- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021C68 |[10]This is the race [N]track. [FIN]But the track is not [N]yet completed, so I [N]cannot start the race. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Girl $CA: a comment about the mountain.
@@ -914,4 +914,4 @@ code_021CC5 {
     RTL 
 }
 
-asciistring_021CCA |[10]This is where the [N]Mountain of Souls [N]exists- [FIN]It is quite warm [N]inside the mountain- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021CCA |[10]This is where the [N]Mountain of Souls [N]exists. [FIN]It is quite warm [N]inside the mountain. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|

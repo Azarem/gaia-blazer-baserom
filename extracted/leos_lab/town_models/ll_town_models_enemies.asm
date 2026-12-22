@@ -29,8 +29,9 @@ ll_enemy_toy_soldier_0FD944 {
     LDA $0016, X
     BIT #$8000
     BEQ loc_0FD952
+}
 
-  code_0FD94C:
+code_0FD94C {
     COP [1B] ( &ll_enemy_toy_soldier_0FD944, #$0004 )
 
   loc_0FD952:
@@ -69,8 +70,9 @@ code_0FD98A {
     COP [81] ( #02, #02 )
     COP [83]
     BRA code_0FD994
+}
 
-  code_0FD994:
+code_0FD994 {
     LDA $0016, X
     BIT #$8000
     BEQ loc_0FD9A2
@@ -131,8 +133,9 @@ ll_enemy_toy_spear_0FD9E6 {
     LDA $0016, X
     BIT #$8000
     BEQ loc_0FD9F4
+}
 
-  code_0FD9EE:
+code_0FD9EE {
     COP [1B] ( &ll_enemy_toy_spear_0FD9E6, #$0004 )
 
   loc_0FD9F4:
@@ -177,8 +180,9 @@ code_0FDA3B {
     COP [80] ( #0E )
     COP [82]
     BRA code_0FDA54
+}
 
-  code_0FDA54:
+code_0FDA54 {
     LDA $0016, X
     BIT #$8000
     BEQ loc_0FDA62
@@ -316,8 +320,9 @@ ll_enemy_toy_lunge_0FDAED {
     LDA $0016, X
     BIT #$8000
     BEQ loc_0FDAFB
+}
 
-  code_0FDAF5:
+code_0FDAF5 {
     COP [1B] ( &ll_enemy_toy_lunge_0FDAED, #$0004 )
 
   loc_0FDAFB:
@@ -376,8 +381,9 @@ code_0FDB4E {
     AND #$EFFF
     STA $0016, X
     BRA code_0FDB73
+}
 
-  code_0FDB73:
+code_0FDB73 {
     LDA $0016, X
     BIT #$8000
     BEQ loc_0FDB81

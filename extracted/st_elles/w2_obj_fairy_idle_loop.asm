@@ -64,18 +64,18 @@ w2_npc_caged_plea_0FA95A {
     RTL 
 }
 
-asciistring_0FA976 |[10]Please somebody help [N]me--- [JMP:&asciistring_0FAA44]|
+asciistring_0FA976 |[10]Please somebody help [N]me... [JMP:&asciistring_0FAA44]|
 
 asciistring_0FA98C |[10]I want to return to [N]myself! [JMP:&asciistring_0FAA44]|
 
-asciistring_0FA9A4 |[10]Help! Somebody [N]please------ [JMP:&asciistring_0FAA44]|
+asciistring_0FA9A4 |[10]Help! Somebody [N]please...... [JMP:&asciistring_0FAA44]|
 
-asciistring_0FA9C5 |[10]I am watching over the[N]world- [N]Here, take this- [FIN][02:2] received [N]EXP! [FIN][END]|
+asciistring_0FA9C5 |[10]I am watching over the[N]world. [N]Here, take this. [FIN][02:2] received [N]EXP! [FIN][END]|
 
 asciistring_0FA9F0 |[10]Would you like to [N]return to the Seabed [N]Palace? [END]|
 
-asciistring_0FAA15 |Allright, good luck- [JMP:&asciistring_0FAA44]|
+asciistring_0FAA15 |Allright, good luck. [JMP:&asciistring_0FAA44]|
 
-asciistring_0FAA29 |Visit me again when [N]you are ready- [JMP:&asciistring_0FAA44]|
+asciistring_0FAA29 |Visit me again when [N]you are ready. [JMP:&asciistring_0FAA44]|
 
 asciistring_0FAA44 |[12][::][08:408][END]|

@@ -60,7 +60,7 @@ flowchart LR
 
 Three word encodings meet here, and mixing them up is the easiest way to misread a warp: the `Cop10` operand and `LocationAreaScene` hold `#$SSAA` (area in the low byte, scene in the high byte), `scene_next` holds `#$AASS` (scene in the low byte at `$0318`, area in the high byte at `$0319`), and an exit row stores area and scene as two separate bytes. `Cop10_SetNextScene` converts with an `XBA`; `ReleaseLairAtSwitch` copies the two bytes of `LocationAreaScene` one at a time.
 
-Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`rebuilt/layout.json`). `?BANK` in the extracted files and the keys of the notes files use the bank of the file offset, which can differ from the SNES bank printed here for blocks that start after `$8000` of a 64 KiB half. WRAM addresses are the game's own.
+Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`artifacts/file-layout.json`). `?BANK` in the extracted files and the keys of the notes files use the bank of the file offset, which can differ from the SNES bank printed here for blocks that start after `$8000` of a 64 KiB half. WRAM addresses are the game's own.
 
 **Related:** [wram-memory-map.md](../wram-memory-map.md) · [areas-and-scenes.md](../areas-and-scenes.md) · [cop/index.md](../cop/index.md) · [cop-dispatch.md](cop-dispatch.md)
 

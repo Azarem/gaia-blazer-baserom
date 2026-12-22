@@ -176,11 +176,11 @@ we_obj_master_shrine_farewell_01ECE7 {
     RTL 
 }
 
-asciistring_01ED13 |[10]The 6 stones started [N]to shine and were [N]swallowed into the [N]aurora- [JMP:&asciistring_01EEC5]|
+asciistring_01ED13 |[10]The 6 stones started [N]to shine and were [N]swallowed into the [N]aurora. [JMP:&asciistring_01EEC5]|
 
-asciistring_01ED46 |[10][02:2], the gate to [N]the World of Evil [N]finally opened- [FIN]But you need the [N]Phoenix s help to [N]defeat Deathtoll- [FIN]When the Phoenix joins[N]you, [N]the palace of [N]Deathtoll will appear [N]in the World of Evil- [FIN][02:2], [N]try to find the three [N]symbols- [JMP:&asciistring_01EEC5]|
+asciistring_01ED46 |[10][02:2], the gate to [N]the World of Evil [N]finally opened. [FIN]But you need the [N]Phoenix's help to [N]defeat Deathtoll. [FIN]When the Phoenix joins[N]you, [N]the palace of [N]Deathtoll will appear [N]in the World of Evil. [FIN][02:2], [N]try to find the three [N]symbols. [JMP:&asciistring_01EEC5]|
 
-asciistring_01EE04 |[10][0F][02:2], [N][0E:1E]you made it! [N][0E:5A]All the creatures have[N]been saved every last [N]one thanks to you! [N][0E:5A]Why don t you go and [N]see the world and all [N]it s creatures- [0E:78][JMP:&asciistring_01EEC5+M]|
+asciistring_01EE04 |[10][0F][02:2], [N][0E:1E]you made it! [N][0E:5A]All the creatures have[N]been saved every last [N]one thanks to you! [N][0E:5A]Why don't you go and [N]see the world and all [N]it's creatures. [0E:78][JMP:&asciistring_01EEC5+M]|
 ---------------------------------------------
 
 asciistring_01EEC5 |[12][::][08:408][END]|

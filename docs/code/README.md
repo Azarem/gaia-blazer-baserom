@@ -23,7 +23,7 @@ Soul Blazer (US) is a 1 MiB LoROM cartridge with 8 KB of battery RAM. The source
 | Names, notes, comments | 2,765 names, 135 block notes, 1,684 part notes, 1,401 inline comments |
 | SHA-1 of the rebuilt ROM | `040a408a1f2b5fd4e759c3bcd789321df0b8f18a` (1,081,344 bytes) |
 
-Addresses in these documents are **source-ROM addresses**: LoROM, bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank. The rebuilt ROM places the blocks elsewhere ([`rebuilt/layout.json`](../../rebuilt/layout.json)); the two are never compared.
+Addresses in these documents are **source-ROM addresses**: LoROM, bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank. The rebuilt ROM places the blocks elsewhere ([`artifacts/file-layout.json`](../../artifacts/file-layout.json)); the two are never compared.
 
 ---
 

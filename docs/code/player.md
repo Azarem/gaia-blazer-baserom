@@ -46,7 +46,7 @@ flowchart TD
 
 Direction codes are the game's own: 0 up, 1 down, 2 right, 3 left, for the facing (`PlayerFacingByAnim`) and for the direction of movement (`PlayerMoveDirByAnim`). The hero has 44 animation ids (`$00`-`$2B`); the idle poses `$00`-`$03` face down, up, left and right (`ApplyPlayerWeaponPose` gets them as `PlayerFacingByAnim xor 1`). The walkthrough never names the hero (you choose a name; chapter 1), so this document says "the hero".
 
-Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`rebuilt/layout.json`). The walkthrough is the source of truth for game names (Gems, Soul Blade, Medical Herb, Magic Bell, the seven spells); the ROM text is used for exact spelling.
+Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`artifacts/file-layout.json`). The walkthrough is the source of truth for game names (Gems, Soul Blade, Medical Herb, Magic Bell, the seven spells); the ROM text is used for exact spelling.
 
 **Related:** [wram-memory-map.md](../wram-memory-map.md) · [cop/index.md](../cop/index.md) · [actor-system.md](actor-system.md) · [collision-and-physics.md](collision-and-physics.md) · [boot-nmi-main-loop.md](boot-nmi-main-loop.md) · [cop-dispatch.md](cop-dispatch.md)
 

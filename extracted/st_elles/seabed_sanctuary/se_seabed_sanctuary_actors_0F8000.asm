@@ -109,9 +109,9 @@ code_0F804A {
 
 asciistring_0F804F |[10]Zzzzz [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F8059 |[10][02:2] placed [N]the Dream Rod on [N]the dolphin s nose- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8059 |[10][02:2] placed [N]the Dream Rod on [N]the dolphin's nose. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F8080 |[10]I always have the same[N]dream- Isn t that [N]strange! [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8080 |[10]I always have the same[N]dream. Isn't that [N]strange! [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The angelfish that is the Soul of Shield (switch $B1).
@@ -193,9 +193,9 @@ code_0F8108 {
     RTL 
 }
 
-asciistring_0F810F |[10][0E:3C]I have the power to [N]stop the Magma Rain- [N]I will help you if you[N]return to me- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F810F |[10][0E:3C]I have the power to [N]stop the Magma Rain. [N]I will help you if you[N]return to me. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F814A |[10]Even though I don t [N]look like it, I am [N]from the sky just like[N]you- [FIN]I will protect you [N]from the Magma- [FIN]Please try and protect[N]all creatures- [FIN]Let s work together so[N]we may revive the [N]world! [FIN]The creature that [N]enables you to avoid [N]Magma has joined you- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F814A |[10]Even though I don't [N]look like it, I am [N]from the sky just like[N]you. [FIN]I will protect you [N]from the Magma. [FIN]Please try and protect[N]all creatures. [FIN]Let's work together so[N]we may revive the [N]world! [FIN]The creature that [N]enables you to avoid [N]Magma has joined you. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The jumping angelfish (switch $83).
@@ -270,9 +270,9 @@ code_0F826B {
     RTL 
 }
 
-asciistring_0F8270 |[10]I didn t know the [N]world under water [N]looked different from [N]the world above- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8270 |[10]I didn't know the [N]world under water [N]looked different from [N]the world above. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F82A8 |[10]Please don t talk to [N]me while I m jumping, [N]I will not be able to [N]breathe- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F82A8 |[10]Please don't talk to [N]me while I'm jumping, [N]I will not be able to [N]breathe. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The herb mermaid (switch $84).
@@ -330,13 +330,13 @@ code_0F8317 {
     RTL 
 }
 
-asciistring_0F831C |[10]Hello, I have some [N]Medical Herbs made [N]from seaweed- [N]Would you like one? [END]|
+asciistring_0F831C |[10]Hello, I have some [N]Medical Herbs made [N]from seaweed. [N]Would you like one? [END]|
 
-asciistring_0F8355 |[10]Come back to me [N]when you don t have [N]one- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8355 |[10]Come back to me [N]when you don't have [N]one. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F836C |[10]Medical herbs are [N]really rare- [N]I can t give you many-[JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F836C |[10]Medical herbs are [N]really rare. [N]I can't give you many.[JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F8395 |[10]Come see me when you [N]need another- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8395 |[10]Come see me when you [N]need another. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The 'best jumper' angelfish (switch $86).
@@ -422,7 +422,7 @@ code_0F841B {
     RTL 
 }
 
-asciistring_0F8424 |[10]I am the best jumper! [N]I ll show you- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8424 |[10]I am the best jumper! [N]I'll show you. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The dance teacher (switch $99).
@@ -504,9 +504,9 @@ code_0F8493 {
     COP [27] ( &se_npc_mermaid_dance_teacher_dancing_0F8482 )
 }
 
-asciistring_0F849B |[10]Mermaids have to be [N]very good at dancing- [FIN]If three of my [N]students return, I [N]will show you our [N]great dance- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F849B |[10]Mermaids have to be [N]very good at dancing. [FIN]If three of my [N]students return, I [N]will show you our [N]great dance. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F84F1 |[10]Thank you very much- [N]Three of my students [N]came back- [FIN]I was going to show [N]you our dance-I think [N]it will be more fun if[N]you join us- [FIN]I will show you the [N]easiest dance, just [N]move like they do- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F84F1 |[10]Thank you very much. [N]Three of my students [N]came back. [FIN]I was going to show [N]you our dance.I think [N]it will be more fun if[N]you join us. [FIN]I will show you the [N]easiest dance, just [N]move like they do. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; Anna, one of the Queen's dancers (switch $C2).
@@ -554,7 +554,7 @@ code_0F85B2 {
     RTL 
 }
 
-asciistring_0F85B7 |[10]My name is Anna- [N]I am one of the [N]Queen s dancers- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F85B7 |[10]My name is Anna. [N]I am one of the [N]Queen's dancers. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; Kanna, one of the Queen's dancers (switch $A5).
@@ -607,9 +607,9 @@ code_0F8627 {
     RTL 
 }
 
-asciistring_0F862C |[10]My name is Kanna- [N]I am one of the [N]Queen s dancers- [FIN]As a reward for saving[N]us I will tell you a [N]secret- [FIN]No armor will protect [N]you against the Magma [N]off the volcanic [N]island, Durean- [FIN]You must find a way to[N]stop the volcano- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F862C |[10]My name is Kanna. [N]I am one of the [N]Queen's dancers. [FIN]As a reward for saving[N]us I will tell you a [N]secret. [FIN]No armor will protect [N]you against the Magma [N]off the volcanic [N]island, Durean. [FIN]You must find a way to[N]stop the volcano. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F86E3 |[10]My name is Kanna- [N]I am one of the [N]Queen s dancers- [FIN]You have seized the [N]volcano, right? [N]You are a very brave [N]person- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F86E3 |[10]My name is Kanna. [N]I am one of the [N]Queen's dancers. [FIN]You have seized the [N]volcano, right? [N]You are a very brave [N]person. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; Nanna, one of the Queen's dancers (switch $8B).
@@ -656,7 +656,7 @@ code_0F8779 {
     RTL 
 }
 
-asciistring_0F877E |[10]My name is Nanna- [N]I am one of the [N]Queen s dancers- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F877E |[10]My name is Nanna. [N]I am one of the [N]Queen's dancers. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The mermaid statue of the passage to Blester (switch $8D).
@@ -728,7 +728,7 @@ code_0F87F9 {
     RTL 
 }
 
-asciistring_0F8800 |[10]I will open a passage [N]for you- [FIN]Travel up the seabed [N]to reach the island of[N]rain, Blester- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8800 |[10]I will open a passage [N]for you. [FIN]Travel up the seabed [N]to reach the island of[N]rain, Blester. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; Hint angelfish of the creek (switch $AD).
@@ -766,7 +766,7 @@ code_0F886A {
     RTL 
 }
 
-asciistring_0F8881 |[10][0A]If█you█travel[N]the█coral█reef█you[N]will█find█a█passage█to[N]a█small█creek-[JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8881 |[10][0A]If█you█travel[N]the█coral█reef█you[N]will█find█a█passage█to[N]a█small█creek.[JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; Hint angelfish of the coral reef (switch $BE).
@@ -805,7 +805,7 @@ code_0F88F5 {
     RTL 
 }
 
-asciistring_0F88FA |[10]The coral reef [N]hides many dangerous [N]monsters- Make sure [N]to use magic there- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F88FA |[10]The coral reef [N]hides many dangerous [N]monsters. Make sure [N]to use magic there. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The Queen's maid (switch $92).
@@ -864,9 +864,9 @@ code_0F898C {
     RTL 
 }
 
-asciistring_0F8991 |[10]This used to be the [N]Queen s palace- I am [N]the Queen s maid- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8991 |[10]This used to be the [N]Queen's palace. I am [N]the Queen's maid. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F89BB |[10]I am glad you came [N]back- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F89BB |[10]I am glad you came [N]back. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; A mermaid friend of Servas (switch $95): stands (animation $06) and says 'Servas is the name of my friend the dolphin.'
@@ -895,7 +895,7 @@ code_0F89E4 {
     RTL 
 }
 
-asciistring_0F89E9 |[10]Servas is the name of [N]my friend the dolphin-[JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F89E9 |[10]Servas is the name of [N]my friend the dolphin.[JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; A dolphin telling the story of the statues (switch $9B): 'There used to be 4 mermaid statues in this place. Those statues prevented all creatures from getting lost.'
@@ -924,7 +924,7 @@ code_0F8A28 {
     RTL 
 }
 
-asciistring_0F8A2D |[10]There used to be [N]4 mermaid statues in [N]this place- [FIN]Those statues [N]prevented all [N]creatures from getting[N]lost- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8A2D |[10]There used to be [N]4 mermaid statues in [N]this place. [FIN]Those statues [N]prevented all [N]creatures from getting[N]lost. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The mermaid statue of the passage to Rockbird (switch $9D).
@@ -978,10 +978,10 @@ code_0F8ACE {
     RTL 
 }
 
-asciistring_0F8AD5 |[10]I will open a passage [N]for you- [FIN]Proceed right along [N]the seabed to the [N]shore reef, Rockbird- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8AD5 |[10]I will open a passage [N]for you. [FIN]Proceed right along [N]the seabed to the [N]shore reef, Rockbird. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
-asciistring_0F8B27 |[10][0E:3C][02:2] hears [N]a small voice- [FIN]I will open the [N]passage for you, [N]return to me- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8B27 |[10][0E:3C][02:2] hears [N]a small voice. [FIN]I will open the [N]passage for you, [N]return to me. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 ---------------------------------------------
 
 ; The Bubble Armor mermaid (switch $A1).
@@ -1055,13 +1055,13 @@ code_0F8BB5 {
     RTL 
 }
 
-asciistring_0F8BBC |[10][0E:3C]You hear a mermaid-[FIN]Is there anyone who [N]needs to use the [N]Bubble Armor? [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8BBC |[10][0E:3C]You hear a mermaid.[FIN]Is there anyone who [N]needs to use the [N]Bubble Armor? [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F8BF7 |[10]Oh! I have not had a [N]human guest in a long [N]time- [FIN]I know you can t [N]breathe under water, [N]so please take this- [FIN][02:2] received [N][03:24]Bubble Armor- [03:20][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8BF7 |[10]Oh! I have not had a [N]human guest in a long [N]time. [FIN]I know you can't [N]breathe under water, [N]so please take this. [FIN][02:2] received [N][03:24]Bubble Armor. [03:20][JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
 asciistring_0F8C60 |[10]Have you been hurt? [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
-asciistring_0F8C75 |[10]If you get hurt, [N]return to me and I [N]will heal you- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8C75 |[10]If you get hurt, [N]return to me and I [N]will heal you. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
 ---------------------------------------------
 ; Helper that opens the chest of the Mermaid's Tears.
@@ -1154,6 +1154,6 @@ code_0F8D0E {
     RTL 
 }
 
-asciistring_0F8D13 |[10]Sorry, I have orders [N]from the Queen not to [N]let anyone pass- [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
+asciistring_0F8D13 |[10]Sorry, I have orders [N]from the Queen not to [N]let anyone pass. [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|
 
 asciistring_0F8D44 |[10]How did you get here? [JMP:&w2_obj_fairy_idle_loop.asciistring_0FAA44]|

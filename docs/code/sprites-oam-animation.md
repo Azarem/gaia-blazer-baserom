@@ -49,7 +49,7 @@ The order inside one frame is fixed by `RunMainLoop` (and `RunReducedLoop` for t
 
 This document starts where [actor-system.md](actor-system.md) stops (the sorted draw list) and ends at the OAM and VRAM writes. The hero's own animation ids and poses are in [player.md](player.md); the NMI sequence around the two DMA routines is in [boot-nmi-main-loop.md](boot-nmi-main-loop.md); how a COP command reaches its handler is in [cop-dispatch.md](cop-dispatch.md).
 
-Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`rebuilt/layout.json`). WRAM addresses are the game's own. Hardware facts (the OAM layout, OBJSEL) are the standard SNES ones, see the [SFC wiki on sprites](https://wiki.superfamicom.org/sprites).
+Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`artifacts/file-layout.json`). WRAM addresses are the game's own. Hardware facts (the OAM layout, OBJSEL) are the standard SNES ones, see the [SFC wiki on sprites](https://wiki.superfamicom.org/sprites).
 
 **Related:** [actor-system.md](actor-system.md) · [player.md](player.md) · [boot-nmi-main-loop.md](boot-nmi-main-loop.md) · [wram-memory-map.md](../wram-memory-map.md) · [cop/index.md](../cop/index.md)
 

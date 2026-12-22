@@ -47,7 +47,7 @@ code_026A13 {
     RTL 
 }
 
-asciistring_026A16 |[10]The body is holding [N]something- [FIN][02:2] found [N]"[03:24]harp string-[03:20]ˮ [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026A16 |[10]The body is holding [N]something. [FIN][02:2] found [N]"[03:24]harp string.[03:20]ˮ [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The fairy of the second basement (A11S02).
@@ -77,7 +77,7 @@ code_026EA4 {
 }
 ---------------------------------------------
 
-asciistring_026EB8 |[10]The Zantetsu Sword is [N]found in Leo s [N]laboratory- [FIN]And the Spirit Sword [N]in this castle----- [FIN]try to remember where [N]the invincible [N]monsters are- [FIN][END]|
+asciistring_026EB8 |[10]The Zantetsu Sword is [N]found in Leo's [N]laboratory. [FIN]And the Spirit Sword [N]in this castle..... [FIN]try to remember where [N]the invincible [N]monsters are. [FIN][END]|
 ---------------------------------------------
 
 ; The fairy's talk handler.

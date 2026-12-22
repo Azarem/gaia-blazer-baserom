@@ -97,11 +97,11 @@ code_02005B {
     RTL 
 }
 
-asciistring_020060 |[10]My, my, it is rare to [N]see someone new- [N]Please come into my [N]room- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020060 |[10]My, my, it is rare to [N]see someone new. [N]Please come into my [N]room. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020095 |[10]Please, sit right in [N]front of me- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020095 |[10]Please, sit right in [N]front of me. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_0200B8 |[10]I have so many [N]questions about human [N]beings- [FIN]Would you like to [N]discuss them with me? [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0200B8 |[10]I have so many [N]questions about human [N]beings. [FIN]Would you like to [N]discuss them with me? [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Grandpa $D3: remembers that his wife could use magic.
@@ -138,7 +138,7 @@ code_020119 {
     RTL 
 }
 
-asciistring_02011E |[10]My wife was able to [N]use magic at one time- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_02011E |[10]My wife was able to [N]use magic at one time. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Grandma $EA: shows her magic to the hero.
@@ -194,7 +194,7 @@ code_02019A {
     COP [27] ( &code_020167 )
 }
 
-asciistring_0201A2 |[10]Oh honey, I can still [N]use magic- [FIN]Look! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0201A2 |[10]Oh honey, I can still [N]use magic. [FIN]Look! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
 asciistring_0201C8 |[10]You see? [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
@@ -232,9 +232,9 @@ code_0201F2 {
     RTL 
 }
 
-asciistring_0201F7 |[10]We were really [N]happy just gazing at [N]each other- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0201F7 |[10]We were really [N]happy just gazing at [N]each other. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_02021F |[10]Please save my [N]girlfriend- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_02021F |[10]Please save my [N]girlfriend. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Girl $EB: the girlfriend of the boy $CC.
@@ -271,7 +271,7 @@ code_02025B {
     RTL 
 }
 
-asciistring_020260 |[10]We were really [N]happy just gazing at [N]each other- [FIN]But I may get old [N]soon- [FIN]Maybe I should search [N]for someone new- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020260 |[10]We were really [N]happy just gazing at [N]each other. [FIN]But I may get old [N]soon. [FIN]Maybe I should search [N]for someone new. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Grandpa $F8: a hint for Laynole.
@@ -301,7 +301,7 @@ code_0202CF {
     RTL 
 }
 
-asciistring_0202D4 |[10]Make sure you search [N]Laynole very [N]carefully- [FIN]If you move too fast [N]you may overlook [N]things--- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0202D4 |[10]Make sure you search [N]Laynole very [N]carefully. [FIN]If you move too fast [N]you may overlook [N]things... [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Grandma $E1: the first old magician of the Phoenix call, and the only one who sets flag $0005.
@@ -388,9 +388,9 @@ code_0203C9 {
 
 asciistring_0203CE |[10]Please save the King! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_0203DF |[10]I am a magician- [FIN]If you collect the [N]Master s three [N]symbols, I will call [N]the Phoenix- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0203DF |[10]I am a magician. [FIN]If you collect the [N]Master's three [N]symbols, I will call [N]the Phoenix. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020427 |[10]Oh Phoenix, please [N]protect [02:2]- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020427 |[10]Oh Phoenix, please [N]protect [02:2]. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
 ---------------------------------------------
 ; The flame of the Phoenix call.
@@ -493,9 +493,9 @@ code_0204E7 {
 
 asciistring_0204EC |[10]Please save the King! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_0204FD |[10]I am a magician- [FIN]If you collect the [N]Master s three [N]symbols, I will call [N]the Phoenix- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0204FD |[10]I am a magician. [FIN]If you collect the [N]Master's three [N]symbols, I will call [N]the Phoenix. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020545 |[10]Oh Phoenix, please [N]protect [02:2]- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020545 |[10]Oh Phoenix, please [N]protect [02:2]. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; The King (switch $103): thanks, hints, the Phoenix call, the farewell and the epilogue.
@@ -701,29 +701,29 @@ code_02068D {
 
 asciistring_020696 |[10][0E:1E]King, are you okay? [0E:3C][JMP:&shared_actor_helpers_bank4.asciistring_02251E+M]|
 
-asciistring_0206AC |[10]You saved me? Thank [N]you very much- [FIN][JMP:&asciistring_020742]|
+asciistring_0206AC |[10]You saved me? Thank [N]you very much. [FIN][JMP:&asciistring_020742]|
 
-asciistring_0206C6 |By the way, the prison[N]guard has not yet been[N]released- [FIN]Release him and do not[N]forget to visit those [N]around him- [FIN][::]I believe you will [N]find what you are [N]looking for- [FIN][JMP:&asciistring_0207D3]|
+asciistring_0206C6 |By the way, the prison[N]guard has not yet been[N]released. [FIN]Release him and do not[N]forget to visit those [N]around him. [FIN][::]I believe you will [N]find what you are [N]looking for. [FIN][JMP:&asciistring_0207D3]|
 
-asciistring_020742 |I treated the snail, [N]Nome, very poorly- [FIN]I would not trust all [N]of the things Nome was[N]saying- [FIN]He told me monsters [N]would invade our town-[N]I put him in prison- [FIN]See Nome- [N][JMP:&asciistring_0206C6+M]|
+asciistring_020742 |I treated the snail, [N]Nome, very poorly. [FIN]I would not trust all [N]of the things Nome was[N]saying. [FIN]He told me monsters [N]would invade our town.[N]I put him in prison. [FIN]See Nome. [N][JMP:&asciistring_0206C6+M]|
 
 asciistring_0207CF |[10][JMP:&asciistring_0207D3+M]|
 
-asciistring_0207D3 |By the way, [N][::]have you heard [N]of the Phoenix? [FIN]Whoever collects the [N]Master s three [N]symbols, [FIN]The Red+Hot Mirror, [FIN]The Red+Hot Ball and [FIN]The Red+Hot Stick, [FIN]shall have the Phoenix[N]help them- [FIN]That person will [N]inherit the strongest [N]power- [FIN]If you collect them [N]all bring them to me- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0207D3 |By the way, [N][::]have you heard [N]of the Phoenix? [FIN]Whoever collects the [N]Master's three [N]symbols, [FIN]The Red+Hot Mirror, [FIN]The Red+Hot Ball and [FIN]The Red+Hot Stick, [FIN]shall have the Phoenix[N]help them. [FIN]That person will [N]inherit the strongest [N]power. [FIN]If you collect them [N]all bring them to me. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_0208B1 |[10]The power of the [N]Phoenix is tremendous-[FIN]I fear that without [N]it s power you will [N]not defeat Deathtoll- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0208B1 |[10]The power of the [N]Phoenix is tremendous.[FIN]I fear that without [N]it's power you will [N]not defeat Deathtoll. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020904 |[10]You made it! [N][02:2], I shall [N]call the Phoenix- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020904 |[10]You made it! [N][02:2], I shall [N]call the Phoenix. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_02092A |[10][0F]High above in the sky,[N]a beautiful voice [N]could be heard--- [FIN][0F]I am the Phoenix- [N]I live on the Mountain[N]of Souls- [FIN]I will help you revive[N]the world and protect [N]the peace- [FIN]As soon as I was [N]called, Deathtoll [N]moved into position- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_02092A |[10][0F]High above in the sky,[N]a beautiful voice [N]could be heard... [FIN][0F]I am the Phoenix. [N]I live on the Mountain[N]of Souls. [FIN]I will help you revive[N]the world and protect [N]the peace. [FIN]As soon as I was [N]called, Deathtoll [N]moved into position. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
 asciistring_0209D4 |[10][02:2] received [N][03:24]Magic of Phoenix!! [03:20][JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_0209F2 |[10][02:2], [N]return to the world of[N]evil with the Phoenix-[FIN]If you equip SoulBlade[N]and Soul Armor the [N]Phoenix will be able [N]to help you- [FIN]This is the final [N]battle, the battle [N]with Deathtoll- [FIN]Please come back [N]alive- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_0209F2 |[10][02:2], [N]return to the world of[N]evil with the Phoenix.[FIN]If you equip SoulBlade[N]and Soul Armor the [N]Phoenix will be able [N]to help you. [FIN]This is the final [N]battle, the battle [N]with Deathtoll. [FIN]Please come back [N]alive. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020A83 |[10]Yes, you have [N]collected the three [N]symbols, but--- [FIN]I need two very old [N]magicians to help call[N]the Phoenix- [FIN]Find them and return [N]to me- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020A83 |[10]Yes, you have [N]collected the three [N]symbols, but... [FIN]I need two very old [N]magicians to help call[N]the Phoenix. [FIN]Find them and return [N]to me. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020AF6 |[10][0F]Oh, you re back! [N][0E:5A]Well, I wasn t [N]worried, but---- [N][0E:28]Nome was really [N]worried about you- [N][0E:3C]Nome, [N]say something- [N][0E:78][10]--------- [N][0E:5A][0A]The█King█is█such█a[N]thoughtless█man-[N][0E:5A][10][0A]Dr-Leo has passed [N]away- [0E:28]I miss him very [N]much- [N][0E:5A]There are creatures [N]that only get one year[N]to live- [N][0E:5A]The value of life [N]depends on the number [N]of days spent with [N]fulfillment- [N][0E:5A]Maybe Dr-Leo s life [N]was more fulfilled [N]than many others- [N][0E:78][JMP:&shared_actor_helpers_bank4.asciistring_02251E+M]|
+asciistring_020AF6 |[10][0F]Oh, you're back! [N][0E:5A]Well, I wasn't [N]worried, but.... [N][0E:28]Nome was really [N]worried about you. [N][0E:3C]Nome, [N]say something. [N][0E:78][10]......... [N][0E:5A][0A]The█King█is█such█a[N]thoughtless█man.[N][0E:5A][10][0A]Dr.Leo has passed [N]away. [0E:28]I miss him very [N]much. [N][0E:5A]There are creatures [N]that only get one year[N]to live. [N][0E:5A]The value of life [N]depends on the number [N]of days spent with [N]fulfillment. [N][0E:5A]Maybe Dr.Leo's life [N]was more fulfilled [N]than many others. [N][0E:78][JMP:&shared_actor_helpers_bank4.asciistring_02251E+M]|
 ---------------------------------------------
 
 ; Mushroom $F6: tells the secret of the dreams.
@@ -757,7 +757,7 @@ code_020C6F {
     RTL 
 }
 
-asciistring_020C74 |[10]I ll tell you a [N]secret- [FIN]If you see a sleeping [N]mushroom, return to [N]the same place you saw[N]in it s dream- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020C74 |[10]I'll tell you a [N]secret. [FIN]If you see a sleeping [N]mushroom, return to [N]the same place you saw[N]in it's dream. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Boy $E9: gives the Mushroom Shoes.
@@ -869,13 +869,13 @@ ms_obj_boy_hooray_scene_020D65 {
     RTL 
 }
 
-asciistring_020D73 |[10][0E:28]Hooray! I am back! [N]I am back! [0E:B4][N]Thank you very much- [FIN]I will give you these [N]Mushroom Shoes if you [N]return to me- [FIN]You will be able to [N]walk on ice! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020D73 |[10][0E:28]Hooray! I am back! [N]I am back! [0E:B4][N]Thank you very much. [FIN]I will give you these [N]Mushroom Shoes if you [N]return to me. [FIN]You will be able to [N]walk on ice! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020DDC |[10]I will give you my [N]Mushroom Shoes- [FIN]There is snail goo on [N]the bottom of these [N]shoes- [FIN]If you wear these you [N]will not slip on the [N]ice- [FIN]You will still slip on[N]the slopes though- [FIN][02:2], received [N][03:24]Mushroom Shoes- [03:20][JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020DDC |[10]I will give you my [N]Mushroom Shoes. [FIN]There is snail goo on [N]the bottom of these [N]shoes. [FIN]If you wear these you [N]will not slip on the [N]ice. [FIN]You will still slip on[N]the slopes though. [FIN][02:2], received [N][03:24]Mushroom Shoes. [03:20][JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020E72 |[10]How do you like my [N]Mushroom Shoes? [FIN]My people make [N]clothing and shoes [N]from mushrooms- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020E72 |[10]How do you like my [N]Mushroom Shoes? [FIN]My people make [N]clothing and shoes [N]from mushrooms. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020EB9 |[10]This snail always [N]wants me to walk with [N]it- [FIN]Where shall we go [N]today? [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020EB9 |[10]This snail always [N]wants me to walk with [N]it. [FIN]Where shall we go [N]today? [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Snail $F7: the boy's snail.
@@ -955,9 +955,9 @@ code_020F66 {
 
 asciistring_020F6B |[10]Week, week! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020F7B |[10]Let s go! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020F7B |[10]Let's go! [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020F88 |[10]This is our vehicle- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020F88 |[10]This is our vehicle. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Mushroom $DD: the sleeping mushroom whose dream is entered with the Dream Rod.
@@ -1006,4 +1006,4 @@ code_020FDA {
 
 asciistring_020FDF |[10]Zzzzz [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_020FE9 |[10][02:2] placed [N]the Dream Rod on the [N]mushroom- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_020FE9 |[10][02:2] placed [N]the Dream Rod on the [N]mushroom. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|

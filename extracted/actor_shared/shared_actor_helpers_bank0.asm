@@ -598,23 +598,23 @@ cm_fx_master_hero_puff_007798 {
     RTL 
 }
 
-asciistring_0077B0 |[10]A voice came from [N]above- [FIN][JMP:&asciistring_0077C1+M]|
+asciistring_0077B0 |[10]A voice came from [N]above. [FIN][JMP:&asciistring_0077C1+M]|
 
 asciistring_0077C1 |[10][::][02:2], [N]how can I help you? [END]|
 
-asciistring_0077D4 |I will record all [N]you have accomplished-[N]Is this okay? [END]|
+asciistring_0077D4 |I will record all [N]you have accomplished.[N]Is this okay? [END]|
 
-asciistring_0077FA |Finished recording- [FIN]Do you wish to [N]continue? [END]|
+asciistring_0077FA |Finished recording. [FIN]Do you wish to [N]continue? [END]|
 
-asciistring_007825 |Rest well, there is [N]still much to be done-[JMP:&asciistring_007A52]|
+asciistring_007825 |Rest well, there is [N]still much to be done.[JMP:&asciistring_007A52]|
 
-asciistring_007848 |[02:2][N]you are doing well- [N]Do not give up- [JMP:&asciistring_007A52]|
+asciistring_007848 |[02:2][N]you are doing well. [N]Do not give up. [JMP:&asciistring_007A52]|
 
 asciistring_007866 |[08:448][END]|
 
-asciistring_00786A |[10]A voice came from [N]above- [FIN]"Do not rush, but be [N]patient- You must [N]continue making steady[N]progress-ˮ [JMP:&asciistring_007A52]|
+asciistring_00786A |[10]A voice came from [N]above. [FIN]"Do not rush, but be [N]patient. You must [N]continue making steady[N]progress.ˮ [JMP:&asciistring_007A52]|
 
-asciistring_0078BB |[10]A voice came from [N]above- [FIN]"The Brown Stone you [N]received is one of 6 [N]stones in this world- [FIN]When all six of these [N]stones are gathered, [FIN]the gate leading to [N]the World of Evil [N]shall be opened- [FIN]Now, you must go to [N]GreenWood where the [N]next stone awaits [N]you-ˮ [JMP:&asciistring_007A52]|
+asciistring_0078BB |[10]A voice came from [N]above. [FIN]"The Brown Stone you [N]received is one of 6 [N]stones in this world. [FIN]When all six of these [N]stones are gathered, [FIN]the gate leading to [N]the World of Evil [N]shall be opened. [FIN]Now, you must go to [N]GreenWood where the [N]next stone awaits [N]you.ˮ [JMP:&asciistring_007A52]|
 ---------------------------------------------
 
 ; The common tail of the Master's farewell strings.

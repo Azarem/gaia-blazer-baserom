@@ -57,7 +57,7 @@ ms_npc_old_man_dream_021D14 {
     RTL 
 }
 
-asciistring_021D48 |[10]I will not leave you [N]and go off to other [N]places I promise- [FIN]As proof of my [N]promise, I buried my [N]belongings in the [N]Aurora Ridge- [FIN]The Magic Armor, [N]50 GEMs, and [N]one Medical Herb- [FIN]I hope someone will [N]find them- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021D48 |[10]I will not leave you [N]and go off to other [N]places I promise. [FIN]As proof of my [N]promise, I buried my [N]belongings in the [N]Aurora Ridge. [FIN]The Magic Armor, [N]50 GEMs, and [N]one Medical Herb. [FIN]I hope someone will [N]find them. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Meta type $41: an actor whose script is only RTL.
@@ -103,9 +103,9 @@ code_021E1A {
     RTL 
 }
 
-asciistring_021E1F |[10]This is my [N]hometown- [FIN]The mountain winds [N]carried my spores and [N]now we live there- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021E1F |[10]This is my [N]hometown. [FIN]The mountain winds [N]carried my spores and [N]now we live there. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 
-asciistring_021E64 |[10]Make sure you don t [N]walk around in a dream[N]or you will get lost- [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021E64 |[10]Make sure you don't [N]walk around in a dream[N]or you will get lost. [JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; Trigger actor for the Master's Emblem F.
@@ -136,7 +136,7 @@ code_021EAC {
     RTL 
 }
 
-asciistring_021EAF |[10][02:2] found [N][03:24]Master s Emblem F- [03:20][JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
+asciistring_021EAF |[10][02:2] found [N][03:24]Master's Emblem F. [03:20][JMP:&shared_actor_helpers_bank4.asciistring_02251E]|
 ---------------------------------------------
 
 ; HDMA effect of the north slope: the lines below a fixed top part are shifted by a ramp.

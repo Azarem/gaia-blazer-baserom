@@ -214,31 +214,31 @@ LocationName00 |  Grass Valley Shrine |
 
 LocationName01 | Grass Valley highlands|
 
-LocationName02 | Child s secret passage|
+LocationName02 | Child's secret passage|
 
 LocationName03 |[14:6]Treasure room|
 
-LocationName04 |The village Chief s room|
+LocationName04 |The village Chief's room|
 
 LocationName05 |Underground Castle, west|
 
 LocationName06 |Underground Castle, east|
 
-LocationName07 |[14:5]Leo s Paintings|
+LocationName07 |[14:5]Leo's Paintings|
 
-LocationName08 |[14:5]Leo s Paintings|
+LocationName08 |[14:5]Leo's Paintings|
 
-LocationName09 |[14:5]Leo s Paintings|
+LocationName09 |[14:5]Leo's Paintings|
 
-LocationName0A |[14:6]Tulip s Dream|
+LocationName0A |[14:6]Tulip's Dream|
 
-LocationName0B |[14:5]Leo s Paintings|
+LocationName0B |[14:5]Leo's Paintings|
 
 LocationName0C |Monster in the paintings|
 
 LocationName0D |[14:7]Trial room|
 
-LocationName0E |[14:6]Lisa s dream|
+LocationName0E |[14:6]Lisa's dream|
 
 LocationName0F ||
 
@@ -254,9 +254,9 @@ LocationName14 |[14:4]GreenWood Shrine|
 
 LocationName15 |[14:3]Woods of GreenWood|
 
-LocationName16 |[14:6]A mole s hole|
+LocationName16 |[14:6]A mole's hole|
 
-LocationName17 |[14:3]A squirrel s house|
+LocationName17 |[14:3]A squirrel's house|
 
 LocationName18 | Squirrel, the Exchanger|
 
@@ -280,9 +280,9 @@ LocationName21 |[14:6]Light Shrine|
 
 LocationName22 | Tomb of a stone statue|
 
-LocationName23 |[14:6]Bird s Dream|
+LocationName23 |[14:6]Bird's Dream|
 
-LocationName24 |[14:5]Stump s Dream|
+LocationName24 |[14:5]Stump's Dream|
 
 LocationName25 ||
 
@@ -290,17 +290,17 @@ LocationName26 ||
 
 LocationName27 ||
 
-LocationName28 |[14:4]St- Elles Shrine|
+LocationName28 |[14:4]St. Elles Shrine|
 
 LocationName29 |  The Seabed Sanctuary|
 
-LocationName2A | The Seabed of St- Elles|
+LocationName2A | The Seabed of St. Elles|
 
 LocationName2B |[14:4]The Secret Cave|
 
 LocationName2C |[14:4]The Secret Cave|
 
-LocationName2D |[14:3]A dolphin s dream|
+LocationName2D |[14:3]A dolphin's dream|
 
 LocationName2E |[14:8]Southerta|
 
@@ -312,9 +312,9 @@ LocationName31 |[14:8]Blester|
 
 LocationName32 |[14:6]A ghost ship|
 
-LocationName33 |[14:6]Servas  dream|
+LocationName33 |[14:6]Servas' dream|
 
-LocationName34 | The Seabed of St- Elles|
+LocationName34 | The Seabed of St. Elles|
 
 LocationName35 ||
 
@@ -330,21 +330,21 @@ LocationName3A ||
 
 LocationName3B ||
 
-LocationName3C |  The Soul s Sanctuary|
+LocationName3C |  The Soul's Sanctuary|
 
 LocationName3D |  Soul of Mountain House|
 
 LocationName3E |  Mountain, North+slope|
 
-LocationName3F |[14:5]Aurora s Ridge|
+LocationName3F |[14:5]Aurora's Ridge|
 
-LocationName40 |[14:3]An old man s dream|
+LocationName40 |[14:3]An old man's dream|
 
 LocationName41 |[14:4]A passage to Lune|
 
 LocationName42 |  Underground lake,Lune|
 
-LocationName43 |[14:3]A mushroom s dream|
+LocationName43 |[14:3]A mushroom's dream|
 
 LocationName44 |[14:8]Poseidon|
 
@@ -372,15 +372,15 @@ LocationName4F ||
 
 LocationName50 |  The Laboratory Shrine|
 
-LocationName51 |[14:4]Leo s Laboratory|
+LocationName51 |[14:4]Leo's Laboratory|
 
-LocationName52 |[14:4]Leo s Laboratory|
+LocationName52 |[14:4]Leo's Laboratory|
 
 LocationName53 |[14:8]An attic|
 
 LocationName54 |[14:7]A mice nest|
 
-LocationName55 |[14:6]A cat s dream|
+LocationName55 |[14:6]A cat's dream|
 
 LocationName56 | Basement of Laboratory|
 
@@ -440,7 +440,7 @@ LocationName71 | The dock for an airship|
 
 LocationName72 | The deck of an airship|
 
-LocationName73 |[14:4]A soldier s dream|
+LocationName73 |[14:4]A soldier's dream|
 
 LocationName74 ||
 
@@ -458,7 +458,7 @@ LocationName7A |[14:6]World of Evil|
 
 LocationName7B |[14:5]Dazzling Space|
 
-LocationName7C |[14:3]Deathtoll s Shrine|
+LocationName7C |[14:3]Deathtoll's Shrine|
 
 LocationName7D |  Battle with Deathtoll|
 

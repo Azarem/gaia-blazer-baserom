@@ -53,7 +53,7 @@ flowchart TD
 
 The reset code is `BootGame`; there is no separate title loop. The title, the file select and the ending are scenes with actors that run inside the same loop (the title is scene `$0A` of area 0, see `gv_front_end`), and the loop variants `RunReducedLoop` and `RunReturnLoop` exist for locations that need less of the frame.
 
-Code addresses below are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`rebuilt/layout.json`). WRAM addresses are the game's own.
+Code addresses below are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`artifacts/file-layout.json`). WRAM addresses are the game's own.
 
 **Related:** [wram-memory-map.md](../wram-memory-map.md) · [areas-and-scenes.md](../areas-and-scenes.md) · [cop/index.md](../cop/index.md) · [audio/spc-engine.md](../audio/spc-engine.md)
 

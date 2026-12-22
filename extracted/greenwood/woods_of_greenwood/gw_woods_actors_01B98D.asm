@@ -158,15 +158,15 @@ code_01BA64 {
     BRL loc_01BA2C
 }
 
-asciistring_01BA6B |[10]This is a restaurant- [N][::]Would you like to see [N]the menu? [END]|
+asciistring_01BA6B |[10]This is a restaurant. [N][::]Would you like to see [N]the menu? [END]|
 
-asciistring_01BA8F |Come on! At least [N]take a look- [N][JMP:&asciistring_01BA6B+M]|
+asciistring_01BA8F |Come on! At least [N]take a look. [N][JMP:&asciistring_01BA6B+M]|
 
-asciistring_01BAAA |Great! Let me tell [N]you our special of the[N]day------- [0E:78][END]|
+asciistring_01BAAA |Great! Let me tell [N]you our special of the[N]day....... [0E:78][END]|
 
 asciistring_01BAD8 |[10]You! [0E:78][END]|
 
-asciistring_01BAE1 |I m just kidding! [N]Please don t be [N]offended- [FIN][END]|
+asciistring_01BAE1 |I'm just kidding! [N]Please don't be [N]offended. [FIN][END]|
 
 asciistring_01BB03 |[0E:8][10]This restaurant is [N]famous for delicious [N]food and fruit [N]drinks! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
@@ -294,9 +294,9 @@ code_01BC42 {
     RTL 
 }
 
-asciistring_01BC47 |[10]Hello, I am a member [N]of the famous [N]"Woodstin+Trio-ˮ [FIN]We usually have a [N]variety show at this [N]theater, [FIN]but I am missing my [N]two sidekicks- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01BC47 |[10]Hello, I am a member [N]of the famous [N]"Woodstin+Trio.ˮ [FIN]We usually have a [N]variety show at this [N]theater, [FIN]but I am missing my [N]two sidekicks. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01BCBF |[10]Hey, don t walk [N]around, you re [N]annoying me- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01BCBF |[10]Hey, don't walk [N]around, you're [N]annoying me. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The dog that guards the graveyard island.
@@ -345,9 +345,9 @@ code_01BD22 {
     RTL 
 }
 
-asciistring_01BD27 |[10]I am guarding the [N]graveyard- [FIN]I hear someone snoring[N]but can t tell from [N]which direction the [N]sound is coming- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01BD27 |[10]I am guarding the [N]graveyard. [FIN]I hear someone snoring[N]but can't tell from [N]which direction the [N]sound is coming. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01BD84 |[10]I am guarding the [N]graveyard- [FIN]I hear someone snoring[N]but can t tell which [N]direction the sound [N]is coming from- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01BD84 |[10]I am guarding the [N]graveyard. [FIN]I hear someone snoring[N]but can't tell which [N]direction the sound [N]is coming from. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The shy bird who gives the Red-Hot Mirror when approached from behind.
@@ -419,7 +419,7 @@ code_01BE4C {
     RTL 
 }
 
-asciistring_01BE56 |[10]AHHHH! [N]You scared me! Please [N]don t sneak up behind [N]me- [FIN]Well, I guess it s [N]okay- I have something[N]special for you- [FIN][02:2] received [N][03:24]the Red+Hot Mirror- [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01BE56 |[10]AHHHH! [N]You scared me! Please [N]don't sneak up behind [N]me. [FIN]Well, I guess it's [N]okay. I have something[N]special for you. [FIN][02:2] received [N][03:24]the Red+Hot Mirror. [03:20][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01BED2 |[10]AHHHH! [N]You scared me! [N][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
@@ -436,7 +436,7 @@ code_01BEF1 {
     RTL 
 }
 
-asciistring_01BEF6 |[10][0A]For█shy█birds,[N]you█better█approach[N]quietly█from█behind-[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01BEF6 |[10][0A]For█shy█birds,[N]you█better█approach[N]quietly█from█behind.[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The deer on the western island: asks for help across the river, head-butts a tree and releases the fairy gem of the Master's Emblems.
@@ -554,13 +554,13 @@ code_01C015 {
     RTL 
 }
 
-asciistring_01C01A |[10]If you help me [N]cross the river I will[N]give you something- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C01A |[10]If you help me [N]cross the river I will[N]give you something. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C043 |[10]Follow me- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C043 |[10]Follow me. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01C052 |[10]Stand back and watch! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C065 |[10]What did you think? [N]I hope this helped- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C065 |[10]What did you think? [N]I hope this helped. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 code_01C08A {
     JSL $@shared_actor_helpers_bank3.cm_npc_fairy_gem_setup_01B161
@@ -627,11 +627,11 @@ code_01C118 {
     RTL 
 }
 
-asciistring_01C11D |[10]The Master s Emblems [N]are all over the [N]world------- [FIN]They are fairly [N]difficult to find- [FIN]Collect all 8 emblems,[N]will not require GEMs [N]when casting magic- [FIN]This will make [N]fighting much easier [N]If you collect all 8, [N]bring them to me- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C11D |[10]The Master's Emblems [N]are all over the [N]world....... [FIN]They are fairly [N]difficult to find. [FIN]Collect all 8 emblems,[N]will not require GEMs [N]when casting magic. [FIN]This will make [N]fighting much easier [N]If you collect all 8, [N]bring them to me. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C1D8 |[10][02:2], [N]you collected all 8 [N]emblems- [FIN]I will now give you [N][03:24]the Magic Bell- [N][03:20]You have fought well! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C1D8 |[10][02:2], [N]you collected all 8 [N]emblems. [FIN]I will now give you [N][03:24]the Magic Bell. [N][03:20]You have fought well! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C224 |[10]The Magic Bell [N]enables you to use [N]magic without GEMs- [FIN][02:2], good luck! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C224 |[10]The Magic Bell [N]enables you to use [N]magic without GEMs. [FIN][02:2], good luck! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 code_01C261 {
     COP [17] ( &code_01C26D )
@@ -646,7 +646,7 @@ code_01C26D {
     RTL 
 }
 
-asciistring_01C272 |[10][0A]There█once█was█a█raft[N]made█from█the█bark█of[N]my█branches-[FIN]You█must█find█this[N]raft-█I█believe█it[N]might█be█able[N]help█you█in█some█way-[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C272 |[10][0A]There█once█was█a█raft[N]made█from█the█bark█of[N]my█branches.[FIN]You█must█find█this[N]raft.█I█believe█it[N]might█be█able[N]help█you█in█some█way.[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The squirrel who circles a sleeping tree stump and cannot find who is snoring.
@@ -688,7 +688,7 @@ code_01C335 {
     RTL 
 }
 
-asciistring_01C33A |[10]I hear someone [N]snoring- [N]I cannot tell who is [N]making the noise- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C33A |[10]I hear someone [N]snoring. [N]I cannot tell who is [N]making the noise. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 code_01C372 {
     COP [17] ( &code_01C37E )
@@ -714,7 +714,7 @@ code_01C397 {
 
 asciistring_01C39C |[10][0A]Zzzzz [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C3A7 |[10][02:2] placed the [N]Dream Rod upon the [N]stump- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C3A7 |[10][02:2] placed the [N]Dream Rod upon the [N]stump. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; A bird who explains how the animals and the trees help each other, next to a tree that tells of the three shrines.
@@ -768,7 +768,7 @@ code_01C41C {
     RTL 
 }
 
-asciistring_01C421 |[10]We tell the trees [N]what is taking place [N]and in turn they give [N]us seeds to eat- [FIN]So I guess you could [N]say we have sort of a [N]give+and+take [N]relationship- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C421 |[10]We tell the trees [N]what is taking place [N]and in turn they give [N]us seeds to eat. [FIN]So I guess you could [N]say we have sort of a [N]give+and+take [N]relationship. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 code_01C495 {
     COP [17] ( &code_01C4A1 )
@@ -783,7 +783,7 @@ code_01C4A1 {
     RTL 
 }
 
-asciistring_01C4A6 |[10][0A]The█birds█tell█me█many[N]stories-[FIN]I█am█thankful█for[N]them█because█I█can t[N]move█from█this█spot-[FIN]The█birds█tell█me█the[N]Lostside█Marsh█has[N]three█shrines-[FIN]One█is█called█Water,[FIN]another█is█Fire[FIN]and█the█third█is[N]Light-[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C4A6 |[10][0A]The█birds█tell█me█many[N]stories.[FIN]I█am█thankful█for[N]them█because█I█can't[N]move█from█this█spot.[FIN]The█birds█tell█me█the[N]Lostside█Marsh█has[N]three█shrines.[FIN]One█is█called█Water,[FIN]another█is█Fire[FIN]and█the█third█is[N]Light.[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The dog who asks to be taken for a walk and follows the hero.
@@ -899,23 +899,23 @@ code_01C645 {
     COP [27] ( &code_01C5D4 )
 }
 
-asciistring_01C64D |[10]Please, come [N]take a walk with me- [END]|
+asciistring_01C64D |[10]Please, come [N]take a walk with me. [END]|
 
-asciistring_01C661 |All right, let s go! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C661 |All right, let's go! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01C675 |Why not!? [N][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C683 |[10]I have as much fun [N]walking people as they[N]do walking me- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C683 |[10]I have as much fun [N]walking people as they[N]do walking me. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C6B6 |[10]The island over there [N]is a graveyard- [N]My twin brother is the[N]island guard- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C6B6 |[10]The island over there [N]is a graveyard. [N]My twin brother is the[N]island guard. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C6F6 |[10]This is Green Theater-[N]A group called the [N]"Woodstin+Trioˮ is a [N]local favorite here- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C6F6 |[10]This is Green Theater.[N]A group called the [N]"Woodstin+Trioˮ is a [N]local favorite here. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C738 |[10]This place used to be [N]the Green Theater- [FIN]A group called the [N]"Woodstin+Trioˮ used [N]to be a very popular [N]band- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C738 |[10]This place used to be [N]the Green Theater. [FIN]A group called the [N]"Woodstin+Trioˮ used [N]to be a very popular [N]band. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C782 |[10]Thank you for walking [N]with me- [N]Oh, one more thing--- [FIN]We animals communicate[N]not only with our [N]voices but also--- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C782 |[10]Thank you for walking [N]with me. [N]Oh, one more thing... [FIN]We animals communicate[N]not only with our [N]voices but also... [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01C7DF |[10]If I step like this [N]and wag my tail, it [N]means "thank youˮ- [FIN]Did you already know [N]that? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C7DF |[10]If I step like this [N]and wag my tail, it [N]means "thank youˮ. [FIN]Did you already know [N]that? [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 code_01C826 {
     COP [17] ( &code_01C832 )
@@ -930,7 +930,7 @@ code_01C832 {
     RTL 
 }
 
-asciistring_01C837 |[10][0A]If█you█find█a[N]particular█mole,█you[N]will█be█able█to[N]see█in█the█dark-[FIN]Make█sure█you█talk█to[N]all█the█moles-[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C837 |[10][0A]If█you█find█a[N]particular█mole,█you[N]will█be█able█to[N]see█in█the█dark.[FIN]Make█sure█you█talk█to[N]all█the█moles.[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; A bird who sends the hero to the stump next to him.
@@ -962,7 +962,7 @@ code_01C8C9 {
     RTL 
 }
 
-asciistring_01C8CE |[10]Talk with the stump- [N]Please listen [N]carefully- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C8CE |[10]Talk with the stump. [N]Please listen [N]carefully. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 code_01C8F5 {
     COP [17] ( &code_01C901 )
@@ -977,7 +977,7 @@ code_01C901 {
     RTL 
 }
 
-asciistring_01C906 |[10][0A]This█is█GreenWood-[N]This█land█was[N]developed█by█a█dog[N]named█Turbo-[FIN]He█created█this█town[N]so█animals█could█come[N]here█and█feel█safe-[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01C906 |[10][0A]This█is█GreenWood.[N]This█land█was[N]developed█by█a█dog[N]named█Turbo.[FIN]He█created█this█town[N]so█animals█could█come[N]here█and█feel█safe.[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The bird who sleeps at Turbo's grave: the Dream Rod enters his dream; after the ending it plays the epilogue with Turbo's ghost.
@@ -1100,19 +1100,19 @@ code_01CA7E {
     RTL 
 }
 
-asciistring_01CA85 |[10]Here lies Turbo, [N]builder of GreenWood- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CA85 |[10]Here lies Turbo, [N]builder of GreenWood. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01CAAF |[10]Zzzzz [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01CAB9 |[10][02:2] touched the [N]small bird with the [N]Dream Rod- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CAB9 |[10][02:2] touched the [N]small bird with the [N]Dream Rod. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01CADE |[10]The rafts will only [N]carry the residents of[N]GreenWood- [FIN]Maybe if you bring [N]something that used to[N]belong to Turbo, they [N]might help you- [FIN]There are some leaves [N]from GreenWood buried [N]with Turbo- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CADE |[10]The rafts will only [N]carry the residents of[N]GreenWood. [FIN]Maybe if you bring [N]something that used to[N]belong to Turbo, they [N]might help you. [FIN]There are some leaves [N]from GreenWood buried [N]with Turbo. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01CB73 |[10][0E:3C]There is a bird [N]sleeping in front of [N]Turbo s grave stone- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CB73 |[10][0E:3C]There is a bird [N]sleeping in front of [N]Turbo's grave stone. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01CBA8 |[10][0F]Turbo s grave is [N]standing alone- [N][0E:5A]When [02:2] closed [N]his eyes, he tried to [N]imagine Turbo- [0E:78][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46+M]|
+asciistring_01CBA8 |[10][0F]Turbo's grave is [N]standing alone. [N][0E:5A]When [02:2] closed [N]his eyes, he tried to [N]imagine Turbo. [0E:78][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46+M]|
 
-asciistring_01CC05 |[10][0F]Like good sleep comes [N]after hard work, good [N]rest comes after an [N]honest life- [N][0E:5A]I will rest well with [N]Dr-Leo- [0E:78][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46+M]|
+asciistring_01CC05 |[10][0F]Like good sleep comes [N]after hard work, good [N]rest comes after an [N]honest life. [N][0E:5A]I will rest well with [N]Dr.Leo. [0E:78][JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46+M]|
 ---------------------------------------------
 
 ; The crocodile who lets the hero walk over him: the stepping stone to the graveyard.
@@ -1142,8 +1142,9 @@ code_01CC68 {
 code_01CC81 {
     COP [16]
     COP [17] ( #$0000 )
+}
 
-  code_01CC87:
+code_01CC87 {
     COP [03] ( #0A )
     COP [80] ( #21 )
     COP [82]
@@ -1176,11 +1177,11 @@ code_01CCC4 {
 
 asciistring_01CCC9 |[10]Who are you? [N]Are you trying to walk[N]over me!? [END]|
 
-asciistring_01CCEE |You have some nerve! [N]Okay, but don t hurt [N]me- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CCEE |You have some nerve! [N]Okay, but don't hurt [N]me. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01CD16 |You wimp! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01CD20 |[10]Hey, you re hurting [N]me! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CD20 |[10]Hey, you're hurting [N]me! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; A silent crocodile that serves as stepping stone.
@@ -1331,17 +1332,17 @@ code_01CE06 {
     RTL 
 }
 
-asciistring_01CE0B |[10]I can tell what [N]something is just by [N]it s smell- [FIN]Allright, let me start[N]doing my job- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CE0B |[10]I can tell what [N]something is just by [N]it's smell. [FIN]Allright, let me start[N]doing my job. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01CE48 |[10]From >,[N][0E:3C]I smell fresh air- [FIN]From _, [0E:3C]I smell a [N]mole- [FIN]What is that smell!! [N][::]I smell something [N]strange coming from '-[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CE48 |[10]From >,[N][0E:3C]I smell fresh air. [FIN]From _, [0E:3C]I smell a [N]mole. [FIN]What is that smell!! [N][::]I smell something [N]strange coming from `.[JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
 asciistring_01CEA7 |[10][JMP:&asciistring_01CE48+M]|
 
-asciistring_01CEAB |[10]It s around here [N]somewhere- [N]I smell something [N]really strange! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CEAB |[10]It's around here [N]somewhere. [N]I smell something [N]really strange! [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01CED5 |[10]There is an outhouse- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CED5 |[10]There is an outhouse. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01CEE6 |[10]Oh, this is our [N]bathroom- [FIN]Thank you for walking [N]with me- [N]I will tell you a [N]secret- [FIN]I can smell some armor[N]north of here- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CEE6 |[10]Oh, this is our [N]bathroom. [FIN]Thank you for walking [N]with me. [N]I will tell you a [N]secret. [FIN]I can smell some armor[N]north of here. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 ---------------------------------------------
 
 ; The hungry squirrel: complains while the restaurant is closed and walks around once the dog has opened it.
@@ -1375,8 +1376,9 @@ code_01CF5C {
 code_01CF63 {
     COP [16]
     COP [17] ( &code_01CFAF )
+}
 
-  code_01CF69:
+code_01CF69 {
     COP [9C] ( &code_01CF6F, &code_01CF8B )
 }
 
@@ -1433,8 +1435,8 @@ code_01CFB4 {
     RTL 
 }
 
-asciistring_01CFB9 |[10]I need to take [N]a walk and work some [N]of this food off- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CFB9 |[10]I need to take [N]a walk and work some [N]of this food off. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01CFE0 |[10]"Why am I following [N]you?ˮ [N]Well it s purely [N]coincidence- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01CFE0 |[10]"Why am I following [N]you?ˮ [N]Well it's purely [N]coincidence. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
 
-asciistring_01D01B |[10]I m starving! This [N]place used to be a [N]restaurant- [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|
+asciistring_01D01B |[10]I'm starving! This [N]place used to be a [N]restaurant. [JMP:&gw_watching_over_world_return_prompt_texts.asciistring_01EC46]|

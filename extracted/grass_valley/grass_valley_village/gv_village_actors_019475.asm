@@ -129,17 +129,17 @@ code_019505 {
     RTL 
 }
 
-asciistring_01950C |[10]This was painted by [N]Dr-Leo- A strange [N]face has appeared! [FIN]It s terrifying!! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01950C |[10]This was painted by [N]Dr.Leo. A strange [N]face has appeared! [FIN]It's terrifying!! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_01954B |[10][0F][02:2] is [N]dragged into the [N]painting! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01956E |[10][0F]There is a picture of [N]the village Chief in [N]the painting, he [N]appears to be sad- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01956E |[10][0F]There is a picture of [N]the village Chief in [N]the painting, he [N]appears to be sad. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_0195A8 |[10][0F]The painting has [N]returned to normal- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0195A8 |[10][0F]The painting has [N]returned to normal. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_0195CB |[10]The face of the [N]village Chief has [N]disappeared!! What was[N]that? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_0195FE |[10][0E:3C]You hear a man [N]screaming inside the [N]house- [FIN]AHHHH!! [N]A GHOST! A GHOST! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0195FE |[10][0E:3C]You hear a man [N]screaming inside the [N]house. [FIN]AHHHH!! [N]A GHOST! A GHOST! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The first moving part of the water mill: animation $1C, started when the wheel is turned.
@@ -301,11 +301,11 @@ code_019715 {
 
 asciistring_01971A |[10]Oh! You scared me! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_019728 |[10]This is our secret [N]hut- We have hidden [N]treasure near here- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019728 |[10]This is our secret [N]hut. We have hidden [N]treasure near here. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01975F |[10]Were you following me?[N]I will not tell you [N]where our treasure is-[JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01975F |[10]Were you following me?[N]I will not tell you [N]where our treasure is.[JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_019793 |[10]Oh! That s my pass! [N]Well, okay, I ll give [N]it to you- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019793 |[10]Oh! That's my pass! [N]Well, okay, I'll give [N]it to you. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_0197C3 |[10]Was the pass helpful? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
@@ -386,11 +386,11 @@ code_01985D {
     RTL 
 }
 
-asciistring_019862 |[10]Zzzz---- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019862 |[10]Zzzz.... [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01986F |[10]There is [03:24]a pass- [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01986F |[10]There is [03:24]a pass. [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_019880 |[10][02:2] placed [N]the Dream Rod on the [N]tulip s petal- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019880 |[10][02:2] placed [N]the Dream Rod on the [N]tulip's petal. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The boy who guards the Child's secret passage and stands near the Strange Bottle.
@@ -484,15 +484,15 @@ code_019935 {
     RTL 
 }
 
-asciistring_01993A |[10]This is our secret [N]passage- I cannot let [N]you through without [N]a pass- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01993A |[10]This is our secret [N]passage. I cannot let [N]you through without [N]a pass. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01997B |[10]Oh, the pass! Where [N]did you find it? [N]You can go inside now-[JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01997B |[10]Oh, the pass! Where [N]did you find it? [N]You can go inside now.[JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_0199AE |[10]Would you please move [N]over a little so I can[N]let you pass? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_0199DC |[10]There is [03:24]a strange [N]bottle- [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0199DC |[10]There is [03:24]a strange [N]bottle. [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_0199F1 |[10]I am tired of playing [N]hide and seek- I must [N]find something else to[N]do- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_0199F1 |[10]I am tired of playing [N]hide and seek. I must [N]find something else to[N]do. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The lonely goat, who shows the hero round the village.
@@ -612,15 +612,15 @@ code_019B05 {
     RTL 
 }
 
-asciistring_019B0A |[10]You are the one who [N]set me free, right? [FIN]Come, I shall show you[N]around- Please follow [N]me- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019B0A |[10]You are the one who [N]set me free, right? [FIN]Come, I shall show you[N]around. Please follow [N]me. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_019B52 |[10]This is the home of [N]Dr-Leo the inventor [N]and his daughter, [N]Lisa- [FIN]Dr-Leo was a great [N]painter as well as an [N]inventor- [FIN]One day, many soldiers[N]came and took Dr-Leo [N]away- Lisa has not [N]been the same since- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019B52 |[10]This is the home of [N]Dr.Leo the inventor [N]and his daughter, [N]Lisa. [FIN]Dr.Leo was a great [N]painter as well as an [N]inventor. [FIN]One day, many soldiers[N]came and took Dr.Leo [N]away. Lisa has not [N]been the same since. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_019BF2 |[10]The house at the top [N]of this cliff contains[N]a painting by Dr-Leo-[FIN]I think the title of [N]the painting is [N]something like [N]"The World of Evil-ˮ [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019BF2 |[10]The house at the top [N]of this cliff contains[N]a painting by Dr.Leo.[FIN]I think the title of [N]the painting is [N]something like [N]"The World of Evil.ˮ [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_019C56 |[10]This is a house people[N]constructed for the [N]goats- I am not [N]terribly fond of it- [FIN]I did see something on[N]the ground near the [N]corner of the fence- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019C56 |[10]This is a house people[N]constructed for the [N]goats. I am not [N]terribly fond of it. [FIN]I did see something on[N]the ground near the [N]corner of the fence. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_019CC1 |[10]This is all I will [N]tell you- Please [N]follow me- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019CC1 |[10]This is all I will [N]tell you. Please [N]follow me. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The gourmet goat: it tells how to enter the painting in exchange for the tool shop's goat food.
@@ -703,11 +703,11 @@ code_019D6E {
     RTL 
 }
 
-asciistring_019D73 |[10]I am known among my [N]friends as something [N]of a Gourmet Goat- [FIN]I will only eat food [N]sold at the tool shop- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019D73 |[10]I am known among my [N]friends as something [N]of a Gourmet Goat. [FIN]I will only eat food [N]sold at the tool shop. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_019DCA |[10]Oh! You have some food[N]from the tool shop! [FIN]I promise to tell you [N]a secret if you will [N]give me the food- [END]|
+asciistring_019DCA |[10]Oh! You have some food[N]from the tool shop! [FIN]I promise to tell you [N]a secret if you will [N]give me the food. [END]|
 
-asciistring_019E0E |Thank you! I will [N]tell you a secret- [FIN]If you wish to get [N]inside the painting, [N]you must equip an item[N]which [FIN]used to belong to the [N]painter and touch the [N]painting- [FIN]Well, I have other [N]things to attend to so[N]I will see you later! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019E0E |Thank you! I will [N]tell you a secret. [FIN]If you wish to get [N]inside the painting, [N]you must equip an item[N]which [FIN]used to belong to the [N]painter and touch the [N]painting. [FIN]Well, I have other [N]things to attend to so[N]I will see you later! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
 asciistring_019EB1 |Oh come on!, [N]Please!! [END]|
 
@@ -742,7 +742,7 @@ code_019F04 {
     RTL 
 }
 
-asciistring_019F09 |[10]Since losing my wife [N]to an illness, I [N]noticed a goat hanging[N]around my place- [FIN]I was so lonely [N]I decided to keep the [N]goat as a pet- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019F09 |[10]Since losing my wife [N]to an illness, I [N]noticed a goat hanging[N]around my place. [FIN]I was so lonely [N]I decided to keep the [N]goat as a pet. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; A goat that speaks of reincarnation and its 'husband'.
@@ -774,7 +774,7 @@ code_019F94 {
     RTL 
 }
 
-asciistring_019F99 |[10]I don t know if there [N]is such a thing as [N]reincarnation- [FIN]Even though I can t [N]communicate with my [N]husband, I enjoy his [N]company- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_019F99 |[10]I don't know if there [N]is such a thing as [N]reincarnation. [FIN]Even though I can't [N]communicate with my [N]husband, I enjoy his [N]company. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; A tulip that tells where hidden items lie.
@@ -807,7 +807,7 @@ code_01A01D {
     RTL 
 }
 
-asciistring_01A022 |[10]Be sure to check [N]underneath all of the [N]tulip s- [FIN]A boy may have hidden [N]something under one- [FIN]He thought that no one[N]was watching, but I [N]saw him! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A022 |[10]Be sure to check [N]underneath all of the [N]tulip's. [FIN]A boy may have hidden [N]something under one. [FIN]He thought that no one[N]was watching, but I [N]saw him! [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The village Chief, back in his room after the Metal Mantis: he gives the Brown Stone.
@@ -902,13 +902,13 @@ code_01A139 {
     RTL 
 }
 
-asciistring_01A142 |[10][0E:3C]Welcome to my room- [N]I finally feel like [N]myself again- [FIN]I have something to [N]tell you- [N]Please come back to [N]my house- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A142 |[10][0E:3C]Welcome to my room. [N]I finally feel like [N]myself again. [FIN]I have something to [N]tell you. [N]Please come back to [N]my house. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01A191 |[10]I feel as though I [N]have been surrounded [N]by darkness- [FIN]In that darkness I [N]heard my best friend [N]Leo- [FIN]He told me to give [N]this Brown Stone to a [N]person named [02:2]-[FIN]I don t know what the [N]Brown Stone looks like[N]but this is a stone [FIN]that I received from [N]him the day before he [N]disappeared- [FIN][02:2], received [N][03:24]the Brown Stone- [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A191 |[10]I feel as though I [N]have been surrounded [N]by darkness. [FIN]In that darkness I [N]heard my best friend [N]Leo. [FIN]He told me to give [N]this Brown Stone to a [N]person named [02:2].[FIN]I don't know what the [N]Brown Stone looks like[N]but this is a stone [FIN]that I received from [N]him the day before he [N]disappeared. [FIN][02:2], received [N][03:24]the Brown Stone. [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01A272 |[10]Dr-Leo has only a [N]daughter named Lisa- [FIN]I will ask my wife to [N]look after her until [N]Dr-Leo returns- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A272 |[10]Dr.Leo has only a [N]daughter named Lisa. [FIN]I will ask my wife to [N]look after her until [N]Dr.Leo returns. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01A2C4 |[10]Suddenly the Master s [N]voice came thundering [N]down from the heavens-[FIN]"The Brown Stone you [N]have is a key to open [N]the World of Evil- [FIN]This is where [N]Deathtoll lives! [FIN]Come back to me with [N]the stone-ˮ [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A2C4 |[10]Suddenly the Master's [N]voice came thundering [N]down from the heavens.[FIN]"The Brown Stone you [N]have is a key to open [N]the World of Evil. [FIN]This is where [N]Deathtoll lives! [FIN]Come back to me with [N]the stone.ˮ [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The Chief's chair in his room.
@@ -940,7 +940,7 @@ code_01A362 {
     RTL 
 }
 
-asciistring_01A367 |[10]This is the room of [N]the village Chief- He [N]used to sit and rock [N]here for hours- [FIN]I wonder when he is [N]going to come back? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01A367 |[10]This is the room of [N]the village Chief. He [N]used to sit and rock [N]here for hours. [FIN]I wonder when he is [N]going to come back? [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The small voice at the entrance of the Underground Castle.
@@ -996,11 +996,11 @@ code_01AA65 {
     RTL 
 }
 
-asciistring_01AA6A |[10][::]There are many [N]creatures being held [N]in the Underground [N]Castle- [FIN]If you can release [N]those creatures, [N]the village will be [N]reconstructed- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01AA6A |[10][::]There are many [N]creatures being held [N]in the Underground [N]Castle. [FIN]If you can release [N]those creatures, [N]the village will be [N]reconstructed. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 
-asciistring_01AAC9 |[10][02:2] heard a [N]small voice- [FIN][JMP:&asciistring_01AA6A+M]|
+asciistring_01AAC9 |[10][02:2] heard a [N]small voice. [FIN][JMP:&asciistring_01AA6A+M]|
 
-asciistring_01AAE6 |[10]Thank you for saving [N]the villagers- [FIN]They are now taking [N]care of me- [FIN]No creature likes to [N]live alone- We have to[N]help each other- [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01AAE6 |[10]Thank you for saving [N]the villagers. [FIN]They are now taking [N]care of me. [FIN]No creature likes to [N]live alone. We have to[N]help each other. [JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; A fairy in a gem that gives the Recover Sword.
@@ -1043,7 +1043,7 @@ code_01AB7E {
     RTL 
 }
 
-asciistring_01AB83 |[10]I am watching over [N]this world- Please [N]take this sword- [FIN][02:2] received [N][03:24]the Recover Sword- [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
+asciistring_01AB83 |[10]I am watching over [N]this world. Please [N]take this sword. [FIN][02:2] received [N][03:24]the Recover Sword. [03:20][JMP:&shared_actor_helpers_bank3.asciistring_01B988]|
 ---------------------------------------------
 
 ; The fairy of the treasure room: 80 EXP, once.

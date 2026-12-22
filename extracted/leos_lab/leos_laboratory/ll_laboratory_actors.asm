@@ -101,9 +101,9 @@ code_022554 {
     RTL 
 }
 
-asciistring_022559 |[10]My back hurts because [N]I have been sitting [N]too long- [FIN]I should get up and [N]exercise- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022559 |[10]My back hurts because [N]I have been sitting [N]too long. [FIN]I should get up and [N]exercise. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_022596 |[10]It scares people when [N]we move- [N]But we are just [N]exercising- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022596 |[10]It scares people when [N]we move. [N]But we are just [N]exercising. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; A great door that cannot speak: it swings and answers with full stops.
@@ -154,7 +154,7 @@ code_0225FA {
     RTL 
 }
 
-asciistring_0225FF |[10]--------- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0225FF |[10]......... [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The locked door: it opens when the hero stands in front of it with the door key equipped.
@@ -233,9 +233,9 @@ code_022678 {
     RTL 
 }
 
-asciistring_02267D |[10]My body is locked- [FIN]There should be a key [N]somewhere in the [N]laboratory- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_02267D |[10]My body is locked. [FIN]There should be a key [N]somewhere in the [N]laboratory. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_0226AC |[10][02:2] used [N]the door key- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0226AC |[10][02:2] used [N]the door key. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The mouse of the first floor who is afraid of the two cats.
@@ -293,9 +293,9 @@ code_022708 {
     RTL 
 }
 
-asciistring_022711 |[10]Would you please take [N]the cats out of the [N]room? [FIN]I am too scared to [N]move around with them [N]in here- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022711 |[10]Would you please take [N]the cats out of the [N]room? [FIN]I am too scared to [N]move around with them [N]in here. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_022750 |[10]Thank you very much- [N]Now I can walk around [N]the room freely- [FIN]Let me give you [N]something- [N]Please come inside- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022750 |[10]Thank you very much. [N]Now I can walk around [N]the room freely. [FIN]Let me give you [N]something. [N]Please come inside. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The first cat: with the Leaves equipped he follows the hero out of the kitchen.
@@ -332,8 +332,9 @@ code_0227B7 {
 code_0227BE {
     COP [91]
     COP [17] ( &code_02282F )
+}
 
-  code_0227C4:
+code_0227C4 {
     COP [0D] ( #05, #16, #10, &code_022809 ) ; slot 5 is this cat itself: it has reached tile ($16,$10), the way out of the kitchen
     COP [9C] ( &code_0227D1, &code_0227ED )
 }
@@ -406,9 +407,9 @@ code_02282F {
     RTL 
 }
 
-asciistring_022834 |[10]We don t really [N]like to chase rats- [FIN]Cats just have to eat [N]in order to live- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022834 |[10]We don't really [N]like to chase rats. [FIN]Cats just have to eat [N]in order to live. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_02286C |[10]What a pleasant smell- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_02286C |[10]What a pleasant smell. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The second cat: the same follow script with slot $06, flag $0606 and its own texts.
@@ -447,8 +448,9 @@ code_0228AE {
     COP [80] ( #1A )
     COP [82]
     COP [17] ( &code_022928 )
+}
 
-  code_0228BB:
+code_0228BB {
     COP [91]
     COP [0D] ( #06, #16, #10, &code_022902 ) ; slot 6 is this cat: it has reached tile ($16,$10)
     COP [9C] ( &code_0228CA, &code_0228E6 )
@@ -522,9 +524,9 @@ code_022928 {
     RTL 
 }
 
-asciistring_02292D |[10]This is Dr-Leo s [N]Laboratory- [FIN]This house has a [N]second floor and an [N]attic- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_02292D |[10]This is Dr.Leo's [N]Laboratory. [FIN]This house has a [N]second floor and an [N]attic. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_02296A |[10]What a good smell- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_02296A |[10]What a good smell. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The third cat: he only talks and tells the hero to talk to the doors.
@@ -555,7 +557,7 @@ code_022994 {
     RTL 
 }
 
-asciistring_022999 |[10]Doors are usually [N]quiet, but there are [N]some talkative ones- [FIN]Try and talk to all of[N]them- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022999 |[10]Doors are usually [N]quiet, but there are [N]some talkative ones. [FIN]Try and talk to all of[N]them. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The chest of drawers of the first floor: it gives the Mystic Armor and can be pushed aside to show Master's Emblem G.
@@ -646,13 +648,13 @@ code_022A73 {
     COP [27] ( &code_022A48 )
 }
 
-asciistring_022A7B |[10]Take the Mystic Armor [N]from my drawer- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022A7B |[10]Take the Mystic Armor [N]from my drawer. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_022A9D |[10][02:2] received [N][03:24]Mystic Armor- [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022A9D |[10][02:2] received [N][03:24]Mystic Armor. [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_022AB8 |[10]My body is made from [N]the trees in [N]GreenWood- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022AB8 |[10]My body is made from [N]the trees in [N]GreenWood. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_022ADC |[10][02:2] found [N][03:24]Master s Emblem G- [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022ADC |[10][02:2] found [N][03:24]Master's Emblem G. [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; A plant that tells the hero about the soul of the Great Door.
@@ -684,7 +686,7 @@ code_022B15 {
     RTL 
 }
 
-asciistring_022B1A |[10]If the soul of the [N]Great Door joins you, [FIN]you will be able to [N]see the invisible [N]enemies in the models [N]of town- [FIN]Listen to what the cat[N]says- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022B1A |[10]If the soul of the [N]Great Door joins you, [FIN]you will be able to [N]see the invisible [N]enemies in the models [N]of town. [FIN]Listen to what the cat[N]says. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The plant of the kitchen that gives a Medical Herb whenever the hero has none.
@@ -736,11 +738,11 @@ code_022BC3 {
 
 asciistring_022BC8 |[10]Would you like [N]a Medical Herb? [END]|
 
-asciistring_022BE2 |[10]Take any leaves that [N]you want from my body-[FIN]OUCH! [FIN][02:2] received [N][03:24]a Medical Herb- [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022BE2 |[10]Take any leaves that [N]you want from my body.[FIN]OUCH! [FIN][02:2] received [N][03:24]a Medical Herb. [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_022C21 |[10]Medical Herbs are part[N]of my body- I cannot [N]give many at one time-[JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022C21 |[10]Medical Herbs are part[N]of my body. I cannot [N]give many at one time.[JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_022C55 |[10]Oh, really? Come and [N]ask me when you are in[N]trouble- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022C55 |[10]Oh, really? Come and [N]ask me when you are in[N]trouble. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; A plant that tells where Dr-Leo's models are.
@@ -773,7 +775,7 @@ code_022C9A {
     RTL 
 }
 
-asciistring_022C9F |[10]The room on the second[N]floor is Dr-Leo s- [FIN]There were two models [N]of town in his room- [FIN]Many creatures were [N]swallowed into the [N]models- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022C9F |[10]The room on the second[N]floor is Dr.Leo's. [FIN]There were two models [N]of town in his room. [FIN]Many creatures were [N]swallowed into the [N]models. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The devout mouse: standing on his tile and pressing Up heals the hero.
@@ -843,9 +845,9 @@ code_022D63 {
     RTL 
 }
 
-asciistring_022D6C |[10]I am a devout mouse, [N]stand here and you [N]will be purified- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022D6C |[10]I am a devout mouse, [N]stand here and you [N]will be purified. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_022D98 |[10][02:2], [N]felt his body and mind[N]become purified- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022D98 |[10][02:2], [N]felt his body and mind[N]become purified. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The second silent great door (laboratory 2): swings, answers with full stops.
@@ -896,7 +898,7 @@ code_022DFC {
     RTL 
 }
 
-asciistring_022E01 |[10]---------- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022E01 |[10].......... [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The speaking door that gives the Soul of Detection and then vanishes.
@@ -981,9 +983,9 @@ ll_npc_door_arrival_text_022E7E {
     RTL 
 }
 
-asciistring_022E85 |[10][0E:3C][02:2] hears [N]the door [N]speaking to itself- [FIN]I can see------ [FIN]I can see machines [N]throwing bombs inside [N]the model towns- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022E85 |[10][0E:3C][02:2] hears [N]the door [N]speaking to itself. [FIN]I can see...... [FIN]I can see machines [N]throwing bombs inside [N]the model towns. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_022EEE |[10]Even though I don t [N]look like it, I am [N]from the sky just like[N]you- [FIN]Let me join you- [FIN]The soul that enables [N]you to see invisible [N]enemies in model towns[N]joins you- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022EEE |[10]Even though I don't [N]look like it, I am [N]from the sky just like[N]you. [FIN]Let me join you. [FIN]The soul that enables [N]you to see invisible [N]enemies in model towns[N]joins you. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The sleeping cat: the Dream Rod sends the hero into the cat's dream, the key follows.
@@ -1076,15 +1078,15 @@ ll_npc_cat_arrival_text_022FF3 {
     RTL 
 }
 
-asciistring_022FFA |[10][0E:3C]The cat is sleeping- [N]He looks as though he [N]is suffering- [FIN]Uh, uh, Dr-Leo? [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_022FFA |[10][0E:3C]The cat is sleeping. [N]He looks as though he [N]is suffering. [FIN]Uh, uh, Dr.Leo? [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
 asciistring_02303F |[10]Zzzzz [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023049 |[10][02:2] places [N]the Dream Rod on the [N]cat s head- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023049 |[10][02:2] places [N]the Dream Rod on the [N]cat's head. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_02306C |[10]Lately, I always see [N]Dr-Leo in my dreams- [FIN]I was scared when he [N]was taken away- [N]I had been hiding [N]under the table- [FIN]Oh yes, I will give [N]you this- [N]Dr-Leo left this- [FIN][02:2] received [N][03:24]a door key- [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_02306C |[10]Lately, I always see [N]Dr.Leo in my dreams. [FIN]I was scared when he [N]was taken away. [N]I had been hiding [N]under the table. [FIN]Oh yes, I will give [N]you this. [N]Dr.Leo left this. [FIN][02:2] received [N][03:24]a door key. [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_0230FA |[10]There are invisible [N]enemies in the models [N]town- [N]Please be careful- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0230FA |[10]There are invisible [N]enemies in the models [N]town. [N]Please be careful. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; A mouse that tells the hero to use magic against unreachable enemies.
@@ -1114,7 +1116,7 @@ code_023144 {
     RTL 
 }
 
-asciistring_023149 |[10]Use magic to defeat [N]the enemies which you [N]cannot reach- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023149 |[10]Use magic to defeat [N]the enemies which you [N]cannot reach. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The Actinidia plant: it gives the Leaves that make the cats follow.
@@ -1154,9 +1156,9 @@ code_0231A3 {
     RTL 
 }
 
-asciistring_0231AD |[10]I am an Actinidia- [N]Take some of my leaves[N]if you want- [FIN]OUCH! [FIN][02:2] received [N][03:24]Actinidia leaves- [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0231AD |[10]I am an Actinidia. [N]Take some of my leaves[N]if you want. [FIN]OUCH! [FIN][02:2] received [N][03:24]Actinidia leaves. [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023200 |[10]I am happy to help [N]you- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023200 |[10]I am happy to help [N]you. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; A doll that tells what the machines of the basement were.
@@ -1188,7 +1190,7 @@ code_02322E {
     RTL 
 }
 
-asciistring_023233 |[10]The large machines in [N]the basement were the [N]machines which [N]summoned evil- [FIN]They were made by [N]Dr-Leo- [FIN]When those machines [N]started to move, the [N]cities were destroyed-[JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023233 |[10]The large machines in [N]the basement were the [N]machines which [N]summoned evil. [FIN]They were made by [N]Dr.Leo. [FIN]When those machines [N]started to move, the [N]cities were destroyed.[JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The attic drawers that keep a Medical Herb for the hero.
@@ -1252,17 +1254,17 @@ code_023309 {
     RTL 
 }
 
-asciistring_023317 |[10]If there s nothing in[N]a chest then the chest[N]is good for nothing- [FIN]Would you store your [N]Medical Herbs in my [N]drawer? [END]|
+asciistring_023317 |[10]If there's nothing in[N]a chest then the chest[N]is good for nothing. [FIN]Would you store your [N]Medical Herbs in my [N]drawer? [END]|
 
-asciistring_023374 |[10]If there s nothing [N]in a chest, [N]a chest doesn t mean [N]anything- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023374 |[10]If there's nothing [N]in a chest, [N]a chest doesn't mean [N]anything. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_0233B1 |I am the happiest [N]chest in the world- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0233B1 |I am the happiest [N]chest in the world. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_0233D0 |[02:2] put [N]his Medical Herbs [N]in the drawer- [FIN]I am satisfied- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0233D0 |[02:2] put [N]his Medical Herbs [N]in the drawer. [FIN]I am satisfied. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023403 |[10]Are you taking them [N]out? Well, it s okay- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023403 |[10]Are you taking them [N]out? Well, it's okay. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_02342E |[10]You have a Medical [N]Herb- I will give [N]them back to you when [N]you have run out- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_02342E |[10]You have a Medical [N]Herb. I will give [N]them back to you when [N]you have run out. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The cat of Marie's room.
@@ -1294,7 +1296,7 @@ code_023477 {
     RTL 
 }
 
-asciistring_02347C |[10]This room belongs to a[N]doll named Marie- [FIN]She told me many [N]things about foreign [N]towns- [FIN]A girl named Lisa took[N]care of Marie- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_02347C |[10]This room belongs to a[N]doll named Marie. [FIN]She told me many [N]things about foreign [N]towns. [FIN]A girl named Lisa took[N]care of Marie. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The doll Marie: she gives the Purple Stone, and after the ending she closes the epilogue.
@@ -1381,13 +1383,13 @@ ll_npc_marie_arrival_text_023558 {
     RTL 
 }
 
-asciistring_023561 |[10][0E:3C]I am Marie, the doll- [N]I have [03:24]a Purple Stone [N][03:20]in my pocket- [FIN]Take this with you and[N]save Dr-Leo- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023561 |[10][0E:3C]I am Marie, the doll. [N]I have [03:24]a Purple Stone [N][03:20]in my pocket. [FIN]Take this with you and[N]save Dr.Leo. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_0235AC |[10]Nobody can break a [N]promise that is made [N]with Evil- [FIN]There will be no [N]revival of the world [N]unless Deathtoll is [N]defeated- [FIN]Dr-Leo must be [N]somewhere in the [N]Magridd Castle- [FIN]Here, take this stone [N]from my pocket and go [N]to the Magridd Castle- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0235AC |[10]Nobody can break a [N]promise that is made [N]with Evil. [FIN]There will be no [N]revival of the world [N]unless Deathtoll is [N]defeated. [FIN]Dr.Leo must be [N]somewhere in the [N]Magridd Castle. [FIN]Here, take this stone [N]from my pocket and go [N]to the Magridd Castle. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023644 |[10]I wonder how Lisa is, [N]I want to see her [N]after the world is [N]revived- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023644 |[10]I wonder how Lisa is, [N]I want to see her [N]after the world is [N]revived. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023675 |[10][0F][02:2], [N]you made it- [N][0E:3C]Dr-Leo can pass away [N]peacefully- [N][0E:5A]We tools, exist to be [N]used by human beings- [N][0E:5A]We are happy if we re [N]helpful to the humans-[N][0E:3C]And we hurt if they [N]use us in the wrong [N]way- [N][0E:5A]Even though we would [N]like to tell them not [N]to use us the wrong [N]way, we cannot- [N][0E:3C]This is very painful- [N][0E:5A]But Dr-Leo understood[N]our feelings- [N][0E:5A]The tools Dr-Leo used[N]must have been happy- [0E:78][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3+M]|
+asciistring_023675 |[10][0F][02:2], [N]you made it. [N][0E:3C]Dr.Leo can pass away [N]peacefully. [N][0E:5A]We tools, exist to be [N]used by human beings. [N][0E:5A]We are happy if we're [N]helpful to the humans.[N][0E:3C]And we hurt if they [N]use us in the wrong [N]way. [N][0E:5A]Even though we would [N]like to tell them not [N]to use us the wrong [N]way, we cannot. [N][0E:3C]This is very painful. [N][0E:5A]But Dr.Leo understood[N]our feelings. [N][0E:5A]The tools Dr.Leo used[N]must have been happy. [0E:78][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3+M]|
 ---------------------------------------------
 
 ; A dancing mouse of the nest: 'We are weak and timid animals'.
@@ -1429,7 +1431,7 @@ code_0237DB {
     RTL 
 }
 
-asciistring_0237E0 |[10]We are weak and timid [N]animals- [FIN]Don t you think it s [N]unfair the weaker [N]creatures are defeated[N]first? [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0237E0 |[10]We are weak and timid [N]animals. [FIN]Don't you think it's [N]unfair the weaker [N]creatures are defeated[N]first? [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The second dancing mouse: 'I would have liked to have been born a plant'.
@@ -1471,7 +1473,7 @@ code_023861 {
     RTL 
 }
 
-asciistring_023866 |[10]I would have liked to [N]have been born a [N]plant- [FIN]I would not fear [N]anything- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023866 |[10]I would have liked to [N]have been born a [N]plant. [FIN]I would not fear [N]anything. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The mouse that gives the Spark Bomb once both cats are out of the laboratory.
@@ -1530,11 +1532,11 @@ code_0238EE {
     RTL 
 }
 
-asciistring_0238F8 |[10]We cannot walk [N]around outside because[N]of the cats- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0238F8 |[10]We cannot walk [N]around outside because[N]of the cats. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023921 |[10]Thank you for getting [N]rid of the cats- [FIN]Take this magic, the [N]Magic of Spark Bomb- [FIN][02:2] received [N][03:24]Spark Bomb- [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023921 |[10]Thank you for getting [N]rid of the cats. [FIN]Take this magic, the [N]Magic of Spark Bomb. [FIN][02:2] received [N][03:24]Spark Bomb. [03:20][JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023976 |[10]It is not easy to hit [N]the enemies with Spark[N]Bomb, but if you do, [N]it works very well- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023976 |[10]It is not easy to hit [N]the enemies with Spark[N]Bomb, but if you do, [N]it works very well. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; Model of town 1 (laboratory 2): talking to it swallows the hero.
@@ -1563,7 +1565,7 @@ code_0239C8 {
     RTL 
 }
 
-asciistring_0239D6 |[10][0F][02:2] is [N]swallowed into the [N]model- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_0239D6 |[10][0F][02:2] is [N]swallowed into the [N]model. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; Model of town 2 (laboratory 2): the same, for the second model.
@@ -1592,7 +1594,7 @@ code_023A06 {
     RTL 
 }
 
-asciistring_023A14 |[10][0F][02:2] is [N]swallowed into the [N]model- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023A14 |[10][0F][02:2] is [N]swallowed into the [N]model. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The door at the entrance of laboratory 1: it blocks until the hero has talked to it once.
@@ -1645,7 +1647,7 @@ code_023A68 {
     COP [27] ( &code_023A4C )
 }
 
-asciistring_023A7A |[10]This is Dr-Leo s [N]laboratory- [FIN]There are machines [N]lurking around here [N]which only the [N]powerful [FIN]Zantetsu Sword can [N]defeat- [FIN]First of all, talk to [N]a certain door to get [N]you into the room- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023A7A |[10]This is Dr.Leo's [N]laboratory. [FIN]There are machines [N]lurking around here [N]which only the [N]powerful [FIN]Zantetsu Sword can [N]defeat. [FIN]First of all, talk to [N]a certain door to get [N]you into the room. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; The script of the cat's dream: it shows the four texts and hands over to the two walking actors.
@@ -1688,13 +1690,13 @@ ll_dream_scene_023B0B {
     RTL 
 }
 
-asciistring_023B65 |[10]Dr-Leo, King Magridd [N]wishes to see you at [N]once! [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023B65 |[10]Dr.Leo, King Magridd [N]wishes to see you at [N]once! [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023B88 |[10]Are you going to allow[N]him to make a deal [N]with Deathtoll? [FIN]King Magridd knows [N]nothing about the [N]value of human lives! [FIN]No matter how small, [N]all creatures have a [N]right to exist in this[N]world- [FIN]If the trees in this [N]world were cut in [N]half, [FIN]the oxygen would [N]decrease and many of [N]us would die- [FIN][10]We do what King [N]Magridd tells us to [N]do- [FIN]King Magridd makes all[N]of the decisions for [N]us- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023B88 |[10]Are you going to allow[N]him to make a deal [N]with Deathtoll? [FIN]King Magridd knows [N]nothing about the [N]value of human lives! [FIN]No matter how small, [N]all creatures have a [N]right to exist in this[N]world. [FIN]If the trees in this [N]world were cut in [N]half, [FIN]the oxygen would [N]decrease and many of [N]us would die. [FIN][10]We do what King [N]Magridd tells us to [N]do. [FIN]King Magridd makes all[N]of the decisions for [N]us. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023C8F |[10]Dr-Leo, you love your[N]daughter Lisa don t [N]you? [FIN]If you obey, she will [N]remain safe- [FIN]We will be waiting for[N]you outside in the [N]airship- [FIN]Come out when you are [N]ready- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023C8F |[10]Dr.Leo, you love your[N]daughter Lisa don't [N]you? [FIN]If you obey, she will [N]remain safe. [FIN]We will be waiting for[N]you outside in the [N]airship. [FIN]Come out when you are [N]ready. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 
-asciistring_023D13 |[10]Please forgive me! [FIN]The world will go to [N]ruin sooner or later- [FIN]But I can do nothing [N]more- [FIN]Oh, Master! Please [N]help me- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023D13 |[10]Please forgive me! [FIN]The world will go to [N]ruin sooner or later. [FIN]But I can do nothing [N]more. [FIN]Oh, Master! Please [N]help me. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
 ---------------------------------------------
 
 ; A walker of the dream: leaves after text C.
@@ -1751,4 +1753,4 @@ ll_dream_actor_b_023D84 {
     RTL 
 }
 
-asciistring_023DBC |[10]Hey, it s time to go- [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|
+asciistring_023DBC |[10]Hey, it's time to go. [JMP:&ll_watching_over_world_return_prompt_texts.asciistring_023FA3]|

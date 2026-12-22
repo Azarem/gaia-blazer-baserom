@@ -7,6 +7,9 @@
     "main": "dist/index.cjs",
     "types": "dist/index.d.cts",
     "module": "dist/index.mjs",
+    "engines": {
+        "node": ">=24"
+    },
     "publishConfig": {
         "access": "public"
     },
@@ -27,16 +30,17 @@
         "extract:lt": "node --env-file-if-exists=.env.local src/index.ts extract --linetracking",
         "extract-jp": "node --env-file-if-exists=.env.local src/index.ts extract-jp",
         "extract-strings": "node src/extractStrings.ts",
-        "rebuild": "node src/index.ts rebuild",
+        "rebuild": "node src/index.ts rebuild --artifacts",
         "merge": "node src/index.ts merge",
         "names": "node src/index.ts names",
         "audit": "node src/index.ts audit",
         "blocks": "node src/index.ts blocks"
     },
     "dependencies": {
-        "@gaialabs/core": "1.0.11"
+        "@gaialabs/core": "1.0.12"
     },
     "devDependencies": {
+        "@types/node": "^24.0.0",
         "tsdown": "^0.23.0",
         "typescript": "^6.0.3"
     },

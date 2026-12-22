@@ -142,15 +142,15 @@ code_025BAE {
     RTL 
 }
 
-asciistring_025BB3 |[10][0E:3C]Please save Dr-Leo- [N]He must be in the [N]prison of the left [N]tower!! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025BB3 |[10][0E:3C]Please save Dr.Leo. [N]He must be in the [N]prison of the left [N]tower!! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025BEB |[10][0E:3C]Please save my friend![N]He must be in the same[N]prison that Dr-Leo [N]is in- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025BEB |[10][0E:3C]Please save my friend![N]He must be in the same[N]prison that Dr.Leo [N]is in. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025C22 |[10][0E:3C]Please come to the [N]airship dock as soon [N]as possible- [FIN]Dr-Leo is waiting for [N]you- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025C22 |[10][0E:3C]Please come to the [N]airship dock as soon [N]as possible. [FIN]Dr.Leo is waiting for [N]you. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025C65 |[10]Are you [02:2]? [FIN]Please see to Dr-Leo- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025C65 |[10]Are you [02:2]? [FIN]Please see to Dr.Leo. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025C7E |[10]Doctor, we can finally[N]start our ship- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025C7E |[10]Doctor, we can finally[N]start our ship. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; The second dock soldier who shouts and brings in the intruders (switch $181).
@@ -214,7 +214,7 @@ code_025D40 {
 
 asciistring_025D43 |[10]Dok!! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_025D4D |[10]You are Queen Magridd![FIN]You destroyed the [N]world! [N]Didn t you realize?! [FIN][10]Shut up wimp! [FIN]Defeat him! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_025D4D |[10]You are Queen Magridd![FIN]You destroyed the [N]world! [N]Didn't you realize?! [FIN][10]Shut up wimp! [FIN]Defeat him! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
 ---------------------------------------------
 ; One of the four intruders (a).
@@ -606,40 +606,40 @@ code_026032 {
     RTL 
 }
 
-asciistring_026039 |[10][0E:3C]I am Dr-Leo- [N]I have been watching [N]from the darkness- [FIN]I am going to retrieve[N]the Black Stone, go [N]to the World of Evil [N]and defeat Deathtoll- [FIN]I hope you will come [N]with me- [FIN]The airship dock is at[N]the top floor of the [N]right tower- [FIN]I will be waiting for [N]you- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026039 |[10][0E:3C]I am Dr.Leo. [N]I have been watching [N]from the darkness. [FIN]I am going to retrieve[N]the Black Stone, go [N]to the World of Evil [N]and defeat Deathtoll. [FIN]I hope you will come [N]with me. [FIN]The airship dock is at[N]the top floor of the [N]right tower. [FIN]I will be waiting for [N]you. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
 asciistring_0260F0 |[10][0E:3C][JMP:&asciistring_0260F6+M]|
 
-asciistring_0260F6 |[10][::]I am Dr-Leo- [N]I will save the story [N]for later- [FIN]Please save the two [N]soldiers who promised [N]to come with me- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0260F6 |[10][::]I am Dr.Leo. [N]I will save the story [N]for later. [FIN]Please save the two [N]soldiers who promised [N]to come with me. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_026144 |[10]You are [02:2]- [N]Birds from GreenWood [N]told me of you- [FIN]The stones you have [N]collected are keys to [N]open the gate to the [N]World of Evil- [FIN]They are the Origins [N]of Power for machines [N]that beckon evil- [FIN]King Magridd holds the[N]last stone- [FIN]We have to free him to[N]get the last stone- [FIN]Go then to the World [N]of Evil and defeat [N]Deathtoll- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026144 |[10]You are [02:2]. [N]Birds from GreenWood [N]told me of you. [FIN]The stones you have [N]collected are keys to [N]open the gate to the [N]World of Evil. [FIN]They are the Origins [N]of Power for machines [N]that beckon evil. [FIN]King Magridd holds the[N]last stone. [FIN]We have to free him to[N]get the last stone. [FIN]Go then to the World [N]of Evil and defeat [N]Deathtoll. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
-asciistring_026240 |[10]You took everything [N]away from me- [FIN]You are dirtier than [N]evil! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026240 |[10]You took everything [N]away from me. [FIN]You are dirtier than [N]evil! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_02626D |[10]Dr-Leo, you talk too [N]much- [FIN]Life is never easy- [N]Look! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_02626D |[10]Dr.Leo, you talk too [N]much. [FIN]Life is never easy. [N]Look! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0262A0 |[10]Hey, keep walking- [0E:28][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF+M]|
+asciistring_0262A0 |[10]Hey, keep walking. [0E:28][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF+M]|
 
-asciistring_0262B9 |[10]Daddy! [FIN]Daddy! I knew [N]I would see you, [N]but not like this---- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0262B9 |[10]Daddy! [FIN]Daddy! I knew [N]I would see you, [N]but not like this.... [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0262ED |[10]Dr-Leo, [N]you will still do what[N]I say? [FIN][10]You-------- [FIN]As you said, I made a [N]machine to call [N]Deathtoll! [FIN]Lisa has nothing to do[N]with this- [FIN][10]Shut up! [FIN]Dr-Leo, you still [N]have to work for us- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0262ED |[10]Dr.Leo, [N]you will still do what[N]I say? [FIN][10]You........ [FIN]As you said, I made a [N]machine to call [N]Deathtoll! [FIN]Lisa has nothing to do[N]with this. [FIN][10]Shut up! [FIN]Dr.Leo, you still [N]have to work for us. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_026382 |[10]All right- [FIN]I cannot sacrifice [N]peoples  lives [N]anymore- [FIN]But please, release [N]Lisa- [FIN]She is the most [N]precious thing in this[N]world- [FIN]Even if I could not [N]see her, she would [N]still be my [N]motivation- [FIN]I can endure anything [N]by just imagining her [N]face- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026382 |[10]All right. [FIN]I cannot sacrifice [N]peoples' lives [N]anymore. [FIN]But please, release [N]Lisa. [FIN]She is the most [N]precious thing in this[N]world. [FIN]Even if I could not [N]see her, she would [N]still be my [N]motivation. [FIN]I can endure anything [N]by just imagining her [N]face. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_026458 |[10]You are an honest man-[FIN]All right, Dr-Leo- [N]Leave Lisa alone- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026458 |[10]You are an honest man.[FIN]All right, Dr.Leo. [N]Leave Lisa alone. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_02648E |[10][0F]Leo whispered in [N][02:2] s ears- [0F][FIN][0A][02:2],[N]stay█behind█me----[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_02648E |[10][0F]Leo whispered in [N][02:2]'s ears. [0F][FIN][0A][02:2],[N]stay█behind█me....[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0264C3 |[10][0A]Here,█take█this█and[N]get█on█the█airship-[FIN]Please█take█care█of[N]Lisa-[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0264C3 |[10][0A]Here,█take█this█and[N]get█on█the█airship.[FIN]Please█take█care█of[N]Lisa.[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_026509 |[10]I will not run away- [N]Just take me wherever [N]you want- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026509 |[10]I will not run away. [N]Just take me wherever [N]you want. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_026533 |[10][0F]Lisa, [N][0E:3C]please forgive me- [N][0E:50][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF+M]|
+asciistring_026533 |[10][0F]Lisa, [N][0E:3C]please forgive me. [N][0E:50][JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF+M]|
 
-asciistring_026551 |[10][02:2], I think [N]I was born in the [N]wrong generation- [FIN]Scientists are [N]supposed to invent [N]machines in order to [N]make people happy- [FIN]But an unexpected [N]scientist may ruin the[N]culture- [FIN]Some people believe [N]happiness comes [N]quickly, [FIN]I think it comes with [N]patientce- [FIN]Lisa, I am sorry for [N]leaving you- [FIN]I am not passing away,[N]rather, [N]I am going to sleep- [FIN]When a scientist with [N]my knowledge is [N]needed, I will be [N]back- [FIN][0A]Lisa,█be█happy-[N]But█don t█rush[N]yourself-[N][0E:28]Yes,█gradually--------[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026551 |[10][02:2], I think [N]I was born in the [N]wrong generation. [FIN]Scientists are [N]supposed to invent [N]machines in order to [N]make people happy. [FIN]But an unexpected [N]scientist may ruin the[N]culture. [FIN]Some people believe [N]happiness comes [N]quickly, [FIN]I think it comes with [N]patientce. [FIN]Lisa, I am sorry for [N]leaving you. [FIN]I am not passing away,[N]rather, [N]I am going to sleep. [FIN]When a scientist with [N]my knowledge is [N]needed, I will be [N]back. [FIN][0A]Lisa,█be█happy.[N]But█don't█rush[N]yourself.[N][0E:28]Yes,█gradually........[JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_0266DB |[10]-------- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_0266DB |[10]........ [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
 ---------------------------------------------
 ; Lisa as she is brought into the dock scene.
@@ -734,13 +734,13 @@ code_026753 {
     RTL 
 }
 
-asciistring_026758 |[10][0F]Lisa just keeps [N]crying- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026758 |[10][0F]Lisa just keeps [N]crying. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_026772 |[10]Hello- Thank you for [N]staying with me while [N]my father passed away-[FIN]I didn t think I would[N]see him again- [FIN]But because of you I [N]was finally able to [N]see him again- [FIN]Ever since you saved [N]me at Grass Valley, [N]I imagined you [N]fighting monsters [N]whenever I closed my [N]eyes- [FIN]By the way, [N]I would like you to [N]answer my questions- [FIN]Are you a real human [N]being like me? [END]|
+asciistring_026772 |[10]Hello. Thank you for [N]staying with me while [N]my father passed away.[FIN]I didn't think I would[N]see him again. [FIN]But because of you I [N]was finally able to [N]see him again. [FIN]Ever since you saved [N]me at Grass Valley, [N]I imagined you [N]fighting monsters [N]whenever I closed my [N]eyes. [FIN]By the way, [N]I would like you to [N]answer my questions. [FIN]Are you a real human [N]being like me? [END]|
 
-asciistring_026874 |I see --------- [FIN]I feel like you are [N]far away even though [N]you are right in front[N]of me- [FIN]I feel like you are [N]watching us from the [N]sky- [FIN]I don t know how to [N]express the way I [N]feel- [FIN]But that is okay, [N]I, I love--- [FIN]You are going to fight[N]Deathtoll, right? [FIN][JMP:&asciistring_026921+M]|
+asciistring_026874 |I see ......... [FIN]I feel like you are [N]far away even though [N]you are right in front[N]of me. [FIN]I feel like you are [N]watching us from the [N]sky. [FIN]I don't know how to [N]express the way I [N]feel. [FIN]But that is okay, [N]I, I love... [FIN]You are going to fight[N]Deathtoll, right? [FIN][JMP:&asciistring_026921+M]|
 
-asciistring_026921 |[10][::]I would say goodbye, [N]but I know I am going [N]to cry- [FIN]Please leave while my [N]back is turned- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026921 |[10][::]I would say goodbye, [N]but I know I am going [N]to cry. [FIN]Please leave while my [N]back is turned. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
 ---------------------------------------------
 ; The walker behind Lisa (spawned with her).
@@ -893,11 +893,11 @@ mc_dream_soldier_dialogue_026A4E {
     RTL 
 }
 
-asciistring_026AA6 |[10]I have been haunted by[N]a monster called [N]"research-ˮ [FIN]I would not pay [N]attention to my wife [N]and daughter- [FIN]Still I didn t [N]understand- [FIN]I was praised as a [N]genius, scientist and [N]even the King often [N]gave me orders- [FIN]I kept inventing [N]things, Water Mill, [N]Elevator, and even [N]this Airship- [FIN]Finally I invented [N]a machine to call upon[N]evil, only to [N]realize something- [FIN]Tools are there to [N]make peoples  lives [N]easier- [FIN]But when tools start [N]to use people, [FIN]their culture will [N]decline and they will [N]become unhappy- [FIN]When I get to the [N]World of Evil, [N]Deathtoll will be [N]called- [FIN]I don t want to [N]believe this beautiful[N]world will be [N]destroyed- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026AA6 |[10]I have been haunted by[N]a monster called [N]"research.ˮ [FIN]I would not pay [N]attention to my wife [N]and daughter. [FIN]Still I didn't [N]understand. [FIN]I was praised as a [N]genius, scientist and [N]even the King often [N]gave me orders. [FIN]I kept inventing [N]things, Water Mill, [N]Elevator, and even [N]this Airship. [FIN]Finally I invented [N]a machine to call upon[N]evil, only to [N]realize something. [FIN]Tools are there to [N]make peoples' lives [N]easier. [FIN]But when tools start [N]to use people, [FIN]their culture will [N]decline and they will [N]become unhappy. [FIN]When I get to the [N]World of Evil, [N]Deathtoll will be [N]called. [FIN]I don't want to [N]believe this beautiful[N]world will be [N]destroyed. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
 asciistring_026C9D |[10]Please, let me off [N]somewhere! [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 
-asciistring_026CBE |[10]Dr-Leo, [N]you may be right- [FIN]But I must take you to[N]Magridd castle and [N]make sure you do not [N]escape- [FIN]I have to worry about [N]the present, [N]not tomorrow- [FIN]I must do my job or be[N]punished- [FIN]Please try to [N]understand this- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026CBE |[10]Dr.Leo, [N]you may be right. [FIN]But I must take you to[N]Magridd castle and [N]make sure you do not [N]escape. [FIN]I have to worry about [N]the present, [N]not tomorrow. [FIN]I must do my job or be[N]punished. [FIN]Please try to [N]understand this. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; A dream actor that answers the first text.
@@ -974,7 +974,7 @@ code_026D9F {
     RTL 
 }
 
-asciistring_026DB6 |[10][02:2] drove [N]the Airship back to [N]the dock- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026DB6 |[10][02:2] drove [N]the Airship back to [N]the dock. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; Scrolls the deck's second background by -8 px per frame.
@@ -1124,7 +1124,7 @@ mc_dock_takeoff_zoom_026FA1 {
     RTL 
 }
 
-asciistring_026FF9 |[10][02:2] plugged [N]in the starting key- [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
+asciistring_026FF9 |[10][02:2] plugged [N]in the starting key. [JMP:&mc_return_prompt_and_chest_hint_texts.asciistring_0270DF]|
 ---------------------------------------------
 
 ; Picks the push zone table of the airship deck.

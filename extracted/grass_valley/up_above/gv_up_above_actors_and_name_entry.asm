@@ -93,8 +93,9 @@ code_006E34 {
     BEQ code_006EA0
     BRK #$98
     COP [10] ( #$0100, #00, #$0070, #$0050 )
+}
 
-  code_006EA0:
+code_006EA0 {
     COP [80] ( #10 )
     COP [82]
     BRA loc_006E88
@@ -120,8 +121,9 @@ code_006E34 {
     BEQ code_006EDE
     BRK #$98
     COP [10] ( #$0200, #00, #$0070, #$0050 )
+}
 
-  code_006EDE:
+code_006EDE {
     COP [80] ( #02 )
     COP [82]
     BRA loc_006EC1
@@ -157,8 +159,9 @@ code_006E34 {
     BEQ code_006F30
     BRK #$98
     COP [10] ( #$0300, #00, #$0070, #$0050 )
+}
 
-  code_006F30:
+code_006F30 {
     COP [80] ( #02 )
     COP [82]
     BRA loc_006F13
@@ -194,8 +197,9 @@ code_006E34 {
     BEQ code_006F82
     BRK #$98
     COP [10] ( #$0400, #00, #$0070, #$0050 )
+}
 
-  code_006F82:
+code_006F82 {
     COP [80] ( #10 )
     COP [82]
     BRA loc_006F65
@@ -231,8 +235,9 @@ code_006E34 {
     BEQ code_006FD4
     BRK #$98
     COP [10] ( #$0500, #00, #$0070, #$0050 )
+}
 
-  code_006FD4:
+code_006FD4 {
     COP [80] ( #02 )
     COP [82]
     BRA loc_006FB7
@@ -268,8 +273,9 @@ code_006E34 {
     BEQ code_007026
     BRK #$98
     COP [10] ( #$0600, #00, #$0070, #$0050 )
+}
 
-  code_007026:
+code_007026 {
     COP [80] ( #10 )
     COP [82]
     BRA loc_007009
@@ -1033,6 +1039,6 @@ code_007995 {
     RTL 
 }
 
-asciistring_007998 |[10]A voice came from [N]above- [FIN]"My follower, since [N]you will be able to [N]speak with all living [N]things, [FIN]you should have a [N]name- Please choose a [N]name for yourself- [JMP:&shared_actor_helpers_bank0.asciistring_007A52]|
+asciistring_007998 |[10]A voice came from [N]above. [FIN]"My follower, since [N]you will be able to [N]speak with all living [N]things, [FIN]you should have a [N]name. Please choose a [N]name for yourself. [JMP:&shared_actor_helpers_bank0.asciistring_007A52]|
 
-asciistring_007A06 |[10][02:2],------- [N]What an interesting [N]name- [FIN]Allright, go and save [N]the world for all [N]creatures- [JMP:&shared_actor_helpers_bank0.asciistring_007A52]|
+asciistring_007A06 |[10][02:2],....... [N]What an interesting [N]name. [FIN]Allright, go and save [N]the world for all [N]creatures. [JMP:&shared_actor_helpers_bank0.asciistring_007A52]|

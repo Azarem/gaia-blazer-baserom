@@ -42,7 +42,7 @@ flowchart TD
 
 Coordinates follow the actor convention: `$00` is the x of the **left** edge, `$02` the y of the **bottom** edge, so an actor standing on tile row n has y = (n + 1) × 16 and its feet are in the row of the byte at y − 16. All positions are pixels; `$04` and `$06` are signed pixels per frame.
 
-Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`rebuilt/layout.json`). The walkthrough is the source of truth for game names (Mushroom Shoes, conveyor belt, current, the ship's wind); the ROM text is not needed for the terms used here.
+Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`); the rebuilt ROM places blocks elsewhere (`artifacts/file-layout.json`). The walkthrough is the source of truth for game names (Mushroom Shoes, conveyor belt, current, the ship's wind); the ROM text is not needed for the terms used here.
 
 **Related:** [wram-memory-map.md](../wram-memory-map.md) · [cop/index.md](../cop/index.md) · [actor-system.md](actor-system.md) · [cop-dispatch.md](cop-dispatch.md) · [scene-area-warp-loading.md](scene-area-warp-loading.md)
 

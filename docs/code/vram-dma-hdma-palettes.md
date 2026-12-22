@@ -45,7 +45,7 @@ flowchart LR
 
 Three families of writers share VRAM: the **loaders** (screen blanked, NMI off, no timing limit: `LoadSceneAssets`, the menu loaders), the **NMI** (a fixed budget per vblank: BG3 page, strips, hero tiles, one animated strip, the write queue) and **HDMA** (no VRAM at all: it rewrites PPU registers line by line). Colours have one staging area, the CGRAM buffer at `$7F:0000`, which the NMI sends whole every frame, so any code can change a colour by storing a word.
 
-Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`rebuilt/layout.json`). VRAM addresses are word addresses. Hardware facts (DMA and HDMA modes, window and colour-math registers) are the standard SNES ones: [SFC wiki registers](https://wiki.superfamicom.org/registers) and [fullsnes](https://problemkaputt.de/fullsnes.htm).
+Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`artifacts/file-layout.json`). VRAM addresses are word addresses. Hardware facts (DMA and HDMA modes, window and colour-math registers) are the standard SNES ones: [SFC wiki registers](https://wiki.superfamicom.org/registers) and [fullsnes](https://problemkaputt.de/fullsnes.htm).
 
 **Related:** [boot-nmi-main-loop.md](boot-nmi-main-loop.md) · [scene-area-warp-loading.md](scene-area-warp-loading.md) · [sprites-oam-animation.md](sprites-oam-animation.md) · [wram-memory-map.md](../wram-memory-map.md)
 

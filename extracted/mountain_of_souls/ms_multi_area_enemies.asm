@@ -336,8 +336,9 @@ ms_enemy_yeti_0FC8FE {
     LDA $0016, X
     BIT #$8000
     BEQ loc_0FC90C
+}
 
-  code_0FC906:
+code_0FC906 {
     COP [1B] ( &ms_enemy_yeti_0FC8FE, #$0004 )
 
   loc_0FC90C:
@@ -378,8 +379,9 @@ code_0FC94B {
     COP [80] ( #08 )
     COP [82]
     BRA code_0FC95C
+}
 
-  code_0FC95C:
+code_0FC95C {
     LDA $0016, X
     BIT #$8000
     BEQ loc_0FC96A

@@ -56,7 +56,7 @@ The 108 handlers sit in six files, one per family:
 
 More than half of all command sites (5,964 of 11,025) are the animation family; `Cop80_SetAnimation` plus `Cop82_WaitAnimationDone` alone are 3,237 sites.
 
-Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`rebuilt/layout.json`). WRAM addresses are the game's own.
+Code addresses are source-ROM addresses (LoROM: bank = file offset ÷ `$8000`, address = `$8000` + the offset inside that bank); the rebuilt ROM places the blocks elsewhere (`artifacts/file-layout.json`). WRAM addresses are the game's own.
 
 **Related:** [cop/index.md](../cop/index.md) · [actor-system.md](actor-system.md) · [boot-nmi-main-loop.md](boot-nmi-main-loop.md) · [wram-memory-map.md](../wram-memory-map.md)
 
