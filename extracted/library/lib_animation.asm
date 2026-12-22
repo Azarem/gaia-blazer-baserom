@@ -9,8 +9,6 @@
 ; - The block move runs through a RAM stub at $1C5C built by the scene init (lib_boot_and_scene_init): PHB, MVN, PLB, RTS. CopyFrameData patches its two bank operands (wram_copy_stub+2): destination $7F, source = the actor's data bank.
 ---------------------------------------------
 
-?INCLUDE 'WorldMetaPointers'
-
 !wram_copy_stub                 1C5C
 
 ---------------------------------------------
