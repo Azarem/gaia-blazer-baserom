@@ -2344,8 +2344,8 @@ WaitFrameReadButtons {
 TextListPointers [
   &ListHudBarLabelTiles   ;00
   &ListEnemyBarLabelTiles   ;01
-  $#1B92   ;02
-  $#0447   ;03
+  #$1B92   ;02
+  #$0447   ;03
   &ListTileBlockRow1   ;04
   &ListTileBlockRow2   ;05
   &ListTileBlockRow3   ;06
