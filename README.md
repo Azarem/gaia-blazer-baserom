@@ -78,3 +78,9 @@ Commit the artifacts with any change that moves code: a diff of `crc.json` shows
 | `artifacts/` | Build artifacts of the last rebuild |
 
 From code, the package exports `db`, `jp`, `extract(romPath, outPath)` and `rebuild(inPath, outPath, baseRomPath, modulePaths?, options?, settings?)`.
+
+## License
+
+Licensed under the GNU General Public License, version 3 or (at your option) any later version (`GPL-3.0-or-later`); see [LICENSE](LICENSE).
+
+Game data, and disassembly derived from the ROMs, belong to their respective rights holders and are not covered by this license.
