@@ -320,7 +320,7 @@
                 "EndingPage6Text": { "start": 82657, "end": 82745, "type": "ASCIIString" },
                 "EndingPage7Text": { "start": 82745, "end": 82852, "type": "ASCIIString" },
                 "TheEndText": { "start": 82852, "end": 82864, "type": "ASCIIString" },
-                "StaffRollText": { "start": 90724, "end": 92321, "type": "ASCIIString" }
+                "StaffRollText": { "start": 90724, "end": 92321, "type": "ASCIIString!" }
             }
         },
         "gv_village_actors_018000": {

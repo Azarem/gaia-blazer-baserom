@@ -31,6 +31,7 @@
         "extract-jp": "node --env-file-if-exists=.env.local src/index.ts extract-jp",
         "extract-strings": "node src/extractStrings.ts",
         "rebuild": "node src/index.ts rebuild --artifacts",
+        "test": "node --env-file-if-exists=.env.local src/index.ts test",
         "merge": "node src/index.ts merge",
         "names": "node src/index.ts names",
         "audit": "node src/index.ts audit",

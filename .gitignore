@@ -4,6 +4,12 @@ extracted/**/*.bin
 extracted/**/*.bgm
 extracted/**/*.sfx
 extracted/**/*.pal
+extracted/**/*.map
+extracted/**/*.set
+extracted/**/*.spm
+extracted/**/*.unk
+extracted/**/*.fill
+extracted/**/*.packed
 extracted-jp
 rebuilt
 package-lock.json

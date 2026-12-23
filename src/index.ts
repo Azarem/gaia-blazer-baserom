@@ -188,6 +188,32 @@ export async function rebuild(inPath: string, outPath: string, baseRomPath: stri
     }
 }
 
+/**
+ * Byte-exact test: rebuilds the extract alone, without the baserom patches or any module, with pinnedLayout on,
+ * and compares the result with the original ROM. pinnedLayout keeps every file and block of unchanged size at its
+ * original location; it is meant for this test only, the normal rebuild is not pinned.
+ */
+export async function testPinned(inPath?: string, romPath?: string, outPath?: string): Promise<boolean> {
+    if (!inPath) inPath = './extracted';
+    if (!romPath) romPath = process.env.ROM_PATH ?? './rebuilt/Soul Blazer (USA).sfc';
+    if (!outPath) outPath = './rebuilt/pinned-test.smc';
+
+    assertExtractComplete(inPath, 'npm run extract');
+    if (!existsSync(romPath)) throw new Error(`Original ROM not found: ${romPath} (set ROM_PATH in .env.local)`);
+
+    const dbRoot = DbRootUtils.fromGameModule(db);
+    dbRoot.config.pinnedLayout = true;
+
+    const outData = await DbRootUtils.rebuildAllContent(dbRoot, [inPath], outPath);
+    const sha1 = createHash('sha1').update(outData.romData).digest('hex');
+    const expected = createHash('sha1').update(readFileSync(romPath)).digest('hex');
+    console.log(`ROM: ${resolve(outPath)}`);
+    console.log(`SHA-1: ${sha1}`);
+    console.log(`Original: ${expected} (${resolve(romPath)})`);
+    console.log(sha1 === expected ? 'PASS: byte-identical to the original ROM' : 'FAIL: the pinned rebuild differs from the original ROM');
+    return sha1 === expected;
+}
+
 // CLI handler - only execute when run directly (not when imported as a module)
 const isMainModule = resolve(process.argv[1] || '') === fileURLToPath(import.meta.url);
 
@@ -238,6 +264,10 @@ if (isMainModule) {
                         mode: values['mode'],
                     });
                     console.log('ROM rebuild completed successfully!');
+                    break;
+                case 'test':
+                    console.log('Starting pinned rebuild test...');
+                    if (!await testPinned(args[0], values['rom'] ?? args[1], values['out'])) process.exit(1);
                     break;
                 case 'merge': {
                     if (flags.includes('check')) {

@@ -30,6 +30,11 @@
         "extension": "unk",
         "type": "Unknown"
     },
+    "Filler": {
+        "extension": "fill",
+        "type": "Unknown",
+        "pinnedOnly": true
+    },
     "Patch": {
         "extension": "patch.asm",
         "type": "Patch",

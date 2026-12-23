@@ -4,7 +4,8 @@
   "sfxCount": 33,
   "sfxType": "Sequential",
   "uncompress": false,
-  "pinnedLayout": true,
+  "keepPacked": true,
+  "pinnedLayout": false,
   "memoryMode": "Lo",
   "cpuMode": "Slow",
   "chipset": 2,
@@ -17,5 +18,9 @@
   "nativeBrk": "HandleBrk",
   "nativeNmi": "HandleVBlank",
   "nativeIrq": "HandleIrq",
-  "emulationReset": "BootGame"
+  "emulationNmi": 21,
+  "emulationReset": "BootGame",
+  "emulationBrk": 53265,
+  "vectorFFE2": 128,
+  "vectorFFF6": 35072
 }

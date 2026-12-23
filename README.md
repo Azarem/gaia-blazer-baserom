@@ -17,11 +17,18 @@ npm install
 echo ROM_PATH=path/to/soul-blazer-usa.sfc > .env.local
 npm run extract              # ROM -> extracted/ (assembly and assets)
 npm run rebuild              # extracted/ (+ baserom/) -> rebuilt/, writes artifacts/
+npm test                     # pinned rebuild of extracted/ alone, compared with the original ROM
 ```
 
 Without `ROM_PATH`, `extract` reads `./rebuilt/Soul Blazer (USA).sfc`. `npm run extract:lt` adds `; {n}` line-tracking tags to the assembly.
 
-`rebuild` prints the ROM path, its SHA-1, size, build mode and header checksum. The rebuild relocates blocks, so the rebuilt ROM is not byte-identical to the original; an unchanged extract must reproduce the SHA-1 in `artifacts/crc.json`.
+`rebuild` prints the ROM path, its SHA-1, size, build mode and header checksum. It lays the ROM out freely (no `pinnedLayout`), so blocks can be grouped by what they do; `artifacts/crc.json` records its SHA-1.
+
+`npm test` checks the extract against the original ROM (`ROM_PATH`, or `./rebuilt/Soul Blazer (USA).sfc`). It rebuilds `extracted/` alone, without `baserom/` patches or modules, to `rebuilt/pinned-test.smc` with `pinnedLayout` on, and fails unless the result is **byte-identical** (SHA-1 `f2832eb02547c39cae3bdaab5c2a53e4f8b31810`):
+
+- `pinnedLayout`: every file and block that keeps its size keeps its place; what changed size is packed into the space left. A block that groups parts from several places in the ROM is placed run by run, each run of adjacent parts at its original place.
+- `keepPacked`: extraction writes each QuintetLZ asset twice, unpacked (`.bin`, `.map`, `.set`, `.spm`) and as the ROM stores it (`.packed`). The rebuild writes the original packed bytes back while the unpacked file is unchanged, and packs only assets you edited. The gaia-core packer does not reproduce Quintet's packer byte for byte, so an edited asset changes size and moves.
+- The unmapped space at the end of banks is declared as `filler_*` files (`us/files.json`, group `system/filler`) of type `Filler` (`.fill`). The type is `pinnedOnly`, so a rebuild without `pinnedLayout` leaves the filler out.
 
 Rebuild options (after `npm run rebuild --`):
 
@@ -66,7 +73,7 @@ Notes and comments are changed only with `npm run merge`, names only with `npm r
 | `src/` | `db` / `jp` modules, `extract` / `rebuild` and the CLI (`src/index.ts`) |
 | `docs/` | ROM documentation: start at [docs/README.md](docs/README.md) |
 | `plans/` | Work records of the mapping and documentation passes |
-| `extracted/` | The committed extract (binary assets are not committed) |
+| `extracted/` | The committed extract (binary assets, packed or not, and the filler are not committed) |
 | `artifacts/` | Build artifacts of the last rebuild |
 
 From code, the package exports `db`, `jp`, `extract(romPath, outPath)` and `rebuild(inPath, outPath, baseRomPath, modulePaths?, options?, settings?)`.

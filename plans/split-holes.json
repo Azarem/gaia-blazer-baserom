@@ -1,0 +1,1800 @@
+[
+  {
+    "op": "move-part",
+    "from": "engine_unreferenced_code",
+    "parts": [
+      "UnusedAnimWaitStep4"
+    ],
+    "to": "engine_unreferenced_code_0074B1",
+    "create": {
+      "group": "system"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "engine_spawn_lairs_death_drops",
+    "parts": [
+      "RunLairRespawn",
+      "RunLairSpawnAll",
+      "RunLairFormation",
+      "RunLairSpawnAllFlipping",
+      "RunLairProximity",
+      "RunMonsterAppearPuff",
+      "LoadMonsterFromMeta"
+    ],
+    "to": "engine_spawn_lairs_death_drops_0026F3",
+    "create": {
+      "group": "system"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "engine_spawn_lairs_death_drops",
+    "parts": [
+      "RunHazardPuff",
+      "RunEnemyDeath",
+      "ExpDigitTiles",
+      "FinishEnemyDeath",
+      "NotifyLairOfDeath",
+      "MusicLoadSendFade",
+      "MusicLoadSendStop",
+      "MusicLoadUpload"
+    ],
+    "to": "engine_spawn_lairs_death_drops_0029EC",
+    "create": {
+      "group": "system"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "engine_spawn_lairs_death_drops",
+    "parts": [
+      "RunFixedGemPickup"
+    ],
+    "to": "engine_spawn_lairs_death_drops_002EC0",
+    "create": {
+      "group": "system"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "engine_spawn_lairs_death_drops",
+    "parts": [
+      "RunEnding"
+    ],
+    "to": "engine_spawn_lairs_death_drops_005354",
+    "create": {
+      "group": "system"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "player_core",
+    "parts": [
+      "PhoenixProjectileUp"
+    ],
+    "to": "player_core_002678",
+    "create": {
+      "group": "system"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "player_spells_level_up",
+    "parts": [
+      "EndSpellActor"
+    ],
+    "to": "player_spells_level_up_0026E7",
+    "create": {
+      "group": "system"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "player_spells_level_up",
+    "parts": [
+      "WatchForLevelUp"
+    ],
+    "to": "player_spells_level_up_002F56",
+    "create": {
+      "group": "system"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "data_iris_and_icon_tiles",
+    "parts": [
+      "IconTileRecords"
+    ],
+    "to": "data_iris_and_icon_tiles_048800",
+    "create": {
+      "group": "system",
+      "movable": true
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "unreferenced_stubs_bank1f",
+    "parts": [
+      "KillSelfStubB"
+    ],
+    "to": "unreferenced_stubs_bank1f_0FE769",
+    "create": {
+      "group": "system"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_front_end",
+    "parts": [
+      "gv_obj_ending_sequence_00729D"
+    ],
+    "to": "gv_front_end_00729D",
+    "create": {
+      "group": "grass_valley",
+      "scene": "front_end"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_front_end",
+    "parts": [
+      "gv_obj_ending_scroll_0074D3"
+    ],
+    "to": "gv_front_end_0074D3",
+    "create": {
+      "group": "grass_valley",
+      "scene": "front_end"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_up_above_actors_and_name_entry",
+    "parts": [
+      "gv_obj_name_entry_voice_00797B"
+    ],
+    "to": "gv_up_above_actors_and_name_entry_00797B",
+    "create": {
+      "group": "grass_valley",
+      "scene": "up_above"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_title_texts",
+    "parts": [
+      "TileBlockText"
+    ],
+    "to": "gv_title_texts_014176",
+    "create": {
+      "group": "grass_valley",
+      "scene": "front_end"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_title_texts",
+    "parts": [
+      "SaveSlotMenuText",
+      "SaveSlotLineTemplates"
+    ],
+    "to": "gv_title_texts_0143B0",
+    "create": {
+      "group": "grass_valley",
+      "scene": "front_end"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_epilogue_texts",
+    "parts": [
+      "StaffRollText"
+    ],
+    "to": "gv_epilogue_texts_016264",
+    "create": {
+      "group": "grass_valley",
+      "scene": "front_end"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_village_actors_019475",
+    "parts": [
+      "gv_npc_castle_entrance_voice_01AA26",
+      "gv_npc_fairy_recover_sword_01AB4F"
+    ],
+    "to": "gv_village_actors_019475_01AA26",
+    "create": {
+      "group": "grass_valley",
+      "scene": "grass_valley_village"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_village_actors_019475",
+    "parts": [
+      "gv_npc_fairy_exp_80_01AC06"
+    ],
+    "to": "gv_village_actors_019475_01AC06",
+    "create": {
+      "group": "grass_valley",
+      "scene": "grass_valley_village"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_leos_paintings_actors",
+    "parts": [
+      "gv_npc_fairy_metal_hint_01AD42"
+    ],
+    "to": "gv_leos_paintings_actors_01AD42",
+    "create": {
+      "group": "grass_valley",
+      "scene": "leos_paintings"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_leos_paintings_actors",
+    "parts": [
+      "gv_obj_bg2_scroll_drift_01B21A"
+    ],
+    "to": "gv_leos_paintings_actors_01B21A",
+    "create": {
+      "group": "grass_valley",
+      "scene": "leos_paintings"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_leos_paintings_actors",
+    "parts": [
+      "gv_fx_hdma_gradient_01B273",
+      "gv_hdma_gradient_table_01B284"
+    ],
+    "to": "gv_leos_paintings_actors_01B273",
+    "create": {
+      "group": "grass_valley",
+      "scene": "leos_paintings"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_underground_castle_actors",
+    "parts": [
+      "asciistring_01A50A"
+    ],
+    "to": "gv_underground_castle_actors_01A50A",
+    "create": {
+      "group": "grass_valley",
+      "scene": "underground_castle"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_underground_castle_actors",
+    "parts": [
+      "gv_npc_fairy_exp_30_01AC32",
+      "ReturnToGrassValleyPrompt"
+    ],
+    "to": "gv_underground_castle_actors_01AC32",
+    "create": {
+      "group": "grass_valley",
+      "scene": "underground_castle"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_underground_castle_actors",
+    "parts": [
+      "gv_npc_fairy_heart_of_castle_01ADF8",
+      "gv_obj_elevator_01AE99",
+      "gv_obj_elevator_platform_01AF5C"
+    ],
+    "to": "gv_underground_castle_actors_01ADF8",
+    "create": {
+      "group": "grass_valley",
+      "scene": "underground_castle"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_underground_castle_actors",
+    "parts": [
+      "gv_fx_hdma_gradient_01B23D",
+      "gv_hdma_gradient_table_01B24E"
+    ],
+    "to": "gv_underground_castle_actors_01B23D",
+    "create": {
+      "group": "grass_valley",
+      "scene": "underground_castle"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_underground_castle_actors",
+    "parts": [
+      "asciistring_01B2AB"
+    ],
+    "to": "gv_underground_castle_actors_01B2AB",
+    "create": {
+      "group": "grass_valley",
+      "scene": "underground_castle"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_up_above_trial_room_and_lisa_turbo_actors",
+    "parts": [
+      "gv_npc_lisa_epilogue_01B33A",
+      "gv_npc_turbo_01B967"
+    ],
+    "to": "gv_up_above_trial_room_and_lisa_turbo_actors_01B33A",
+    "create": {
+      "group": "grass_valley",
+      "scene": "up_above"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gv_multi_area_actors",
+    "parts": [
+      "gv_obj_bg2_scroll_drift_01B1F7"
+    ],
+    "to": "gv_multi_area_actors_01B1F7",
+    "create": {
+      "group": "grass_valley"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gw_woods_actors_01D045",
+    "parts": [
+      "gw_effect_wave_hdma_01E9D3",
+      "gw_wave_offsets_01EA7B"
+    ],
+    "to": "gw_woods_actors_01D045_01E9D3",
+    "create": {
+      "group": "greenwood",
+      "scene": "woods_of_greenwood"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gw_lostside_marsh_actors",
+    "parts": [
+      "gw_npc_fairy_gem_exp_150_01E4C3",
+      "gw_fairy_gem_return_prompt_01E4E9",
+      "gw_npc_fairy_gem_exp_180_01E510",
+      "gw_npc_fairy_gem_light_arrow_01E540",
+      "gw_npc_fairy_gem_return_only_01E594",
+      "gw_raft_placer_01E5BA",
+      "gw_raft_leaves_check_01E62A",
+      "gw_raft_north_entry_01E759",
+      "gw_raft_north_01E75C",
+      "gw_raft_south_entry_01E7D5",
+      "gw_raft_south_01E7D8",
+      "gw_raft_west_entry_01E851",
+      "gw_raft_west_01E854",
+      "gw_raft_east_entry_01E8ED",
+      "gw_raft_east_01E8F0",
+      "gw_effect_fire_bridge_heat_01E98D",
+      "gw_effect_bg2_scroll_01E9C1"
+    ],
+    "to": "gw_lostside_marsh_actors_01E4C3",
+    "create": {
+      "group": "greenwood",
+      "scene": "lostside_marsh"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gw_lostside_marsh_actors",
+    "parts": [
+      "gw_effect_water_ripple_hdma_01EAFB",
+      "gw_ripple_offsets_01EB82"
+    ],
+    "to": "gw_lostside_marsh_actors_01EAFB",
+    "create": {
+      "group": "greenwood",
+      "scene": "lostside_marsh"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gw_lostside_marsh_enemies",
+    "parts": [
+      "gw_enemy_ghost_head_0FB695"
+    ],
+    "to": "gw_lostside_marsh_enemies_0FB695",
+    "create": {
+      "group": "greenwood",
+      "scene": "lostside_marsh"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gw_lostside_marsh_enemies",
+    "parts": [
+      "gw_enemy_lizard_man_chaser_0FB898",
+      "gw_enemy_lizard_man_wanderer_0FB8DE",
+      "gw_enemy_fire_man_0FB9D6",
+      "gw_enemy_metal_scorpion_0FBABC"
+    ],
+    "to": "gw_lostside_marsh_enemies_0FB898",
+    "create": {
+      "group": "greenwood",
+      "scene": "lostside_marsh"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "gw_enemies_without_placement",
+    "parts": [
+      "gw_unused_enemy_turret_0FB6F8"
+    ],
+    "to": "gw_enemies_without_placement_0FB6F8",
+    "create": {
+      "group": "greenwood"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_seabed_sanctuary_actors_0F8D58",
+    "parts": [
+      "se_npc_statue_arrival_hint_0FA014"
+    ],
+    "to": "se_seabed_sanctuary_actors_0F8D58_0FA014",
+    "create": {
+      "group": "st_elles",
+      "scene": "seabed_sanctuary"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_seabed_sanctuary_actors_0F8D58",
+    "parts": [
+      "se_effect_sanctuary_wave_hdma_0FA7C4",
+      "word_0FA834"
+    ],
+    "to": "se_seabed_sanctuary_actors_0F8D58_0FA7C4",
+    "create": {
+      "group": "st_elles",
+      "scene": "seabed_sanctuary"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_seabed_of_st_elles_actors",
+    "parts": [
+      "se_npc_dolphin_big_pearl_0FA106"
+    ],
+    "to": "se_seabed_of_st_elles_actors_0FA106",
+    "create": {
+      "group": "st_elles",
+      "scene": "seabed_of_st_elles"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_seabed_of_st_elles_actors",
+    "parts": [
+      "se_npc_fairy_exp_300_0FA494",
+      "se_npc_fairy_exp_250_0FA4C4"
+    ],
+    "to": "se_seabed_of_st_elles_actors_0FA494",
+    "create": {
+      "group": "st_elles",
+      "scene": "seabed_of_st_elles"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_seabed_of_st_elles_actors",
+    "parts": [
+      "se_obj_water_current_0FA59C",
+      "unk16_0FA5AE"
+    ],
+    "to": "se_seabed_of_st_elles_actors_0FA59C",
+    "create": {
+      "group": "st_elles",
+      "scene": "seabed_of_st_elles"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_seabed_of_st_elles_actors",
+    "parts": [
+      "se_effect_underwater_breath_0FA64B"
+    ],
+    "to": "se_seabed_of_st_elles_actors_0FA64B",
+    "create": {
+      "group": "st_elles",
+      "scene": "seabed_of_st_elles"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_seabed_of_st_elles_actors",
+    "parts": [
+      "se_effect_seabed_wave_hdma_0FA874",
+      "word_0FA905"
+    ],
+    "to": "se_seabed_of_st_elles_actors_0FA874",
+    "create": {
+      "group": "st_elles",
+      "scene": "seabed_of_st_elles"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_st_elles_coast_actors",
+    "parts": [
+      "se_npc_fairy_pyramid_hint_0FA4F4"
+    ],
+    "to": "se_st_elles_coast_actors_0FA4F4",
+    "create": {
+      "group": "st_elles",
+      "scene": "st_elles_coast"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_st_elles_coast_actors",
+    "parts": [
+      "se_obj_durean_hot_coals_0FA5BF",
+      "se_obj_durean_volcano_0FA5D6"
+    ],
+    "to": "se_st_elles_coast_actors_0FA5BF",
+    "create": {
+      "group": "st_elles",
+      "scene": "st_elles_coast"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_st_elles_coast_actors",
+    "parts": [
+      "se_effect_bg2_scroll_follow_0FA7A1"
+    ],
+    "to": "se_st_elles_coast_actors_0FA7A1",
+    "create": {
+      "group": "st_elles",
+      "scene": "st_elles_coast"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "se_seabed_of_st_elles_enemies",
+    "parts": [
+      "se_enemy_jellyfish_0FBBA3",
+      "se_enemy_hermit_crab_0FBC22",
+      "se_enemy_manta_ray_0FBD12",
+      "se_enemy_yellow_seahorse_0FBE81"
+    ],
+    "to": "se_seabed_of_st_elles_enemies_0FBBA3",
+    "create": {
+      "group": "st_elles",
+      "scene": "seabed_of_st_elles"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "ms_dungeon_actors",
+    "parts": [
+      "ms_effect_hdma_bg2_shear_02230A",
+      "ms_effect_hdma_bg2_wave_02237E",
+      "ms_hdma_wave_offsets_0223D7",
+      "ms_effect_hdma_coldata_gradient_022457",
+      "ms_hdma_coldata_table_022471"
+    ],
+    "to": "ms_dungeon_actors_02230A",
+    "create": {
+      "group": "mountain_of_souls",
+      "scene": "mountain_of_souls_dungeon"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "ms_multi_area_actors",
+    "parts": [
+      "ms_obj_push_zone_setup_02220D",
+      "ms_push_zones_north_slope_02223D"
+    ],
+    "to": "ms_multi_area_actors_02220D",
+    "create": {
+      "group": "mountain_of_souls"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "ms_multi_area_enemies",
+    "parts": [
+      "ms_enemy_cave_bat_0FD11B",
+      "ms_enemy_green_blob_0FD1E5"
+    ],
+    "to": "ms_multi_area_enemies_0FD11B",
+    "create": {
+      "group": "mountain_of_souls"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "ll_laboratory_dungeon_actors",
+    "parts": [
+      "ll_npc_fairy_exp_300_023E57"
+    ],
+    "to": "ll_laboratory_dungeon_actors_023E57",
+    "create": {
+      "group": "leos_lab",
+      "scene": "laboratory_dungeon"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "ll_laboratory_dungeon_actors",
+    "parts": [
+      "ll_obj_fire_pit_023F17"
+    ],
+    "to": "ll_laboratory_dungeon_actors_023F17",
+    "create": {
+      "group": "leos_lab",
+      "scene": "laboratory_dungeon"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "ll_town_models_actors",
+    "parts": [
+      "ll_effect_model_release_023E87"
+    ],
+    "to": "ll_town_models_actors_023E87",
+    "create": {
+      "group": "leos_lab",
+      "scene": "town_models"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "mc_airship_dock_actors",
+    "parts": [
+      "asciistring_026240"
+    ],
+    "to": "mc_airship_dock_actors_026240",
+    "create": {
+      "group": "magridds_castle",
+      "scene": "airship_dock"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "mc_airship_dock_actors",
+    "parts": [
+      "mc_dream_soldier_dialogue_026A4E",
+      "mc_dream_actor_a_026D61",
+      "mc_dream_actor_b_026D76",
+      "mc_deck_airship_return_026D80"
+    ],
+    "to": "mc_airship_dock_actors_026A4E",
+    "create": {
+      "group": "magridds_castle",
+      "scene": "airship_dock"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "mc_airship_dock_actors",
+    "parts": [
+      "mc_deck_bg2_scroll_y_fast_026F48",
+      "mc_dream_bg2_scroll_y_026F53",
+      "mc_dock_key_wheel_026F57",
+      "mc_deck_push_zones_027019",
+      "mc_deck_push_zone_records_02702B"
+    ],
+    "to": "mc_airship_dock_actors_026F48",
+    "create": {
+      "group": "magridds_castle",
+      "scene": "airship_dock"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "mc_castle_dungeon_actors",
+    "parts": [
+      "mc_npc_fairy_dungeon_hint_026E9D",
+      "asciistring_026EB8",
+      "mc_npc_fairy_dungeon_hint_text_026F29",
+      "mc_obj_floor_spikes_026F30"
+    ],
+    "to": "mc_castle_dungeon_actors_026E9D",
+    "create": {
+      "group": "magridds_castle",
+      "scene": "castle_dungeon"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "mc_castle_towers_actors",
+    "parts": [
+      "mc_towers_bg2_scroll_x_026F44"
+    ],
+    "to": "mc_castle_towers_actors_026F44",
+    "create": {
+      "group": "magridds_castle",
+      "scene": "castle_towers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "mc_return_prompt_and_chest_hint_texts",
+    "parts": [
+      "asciistring_02706C"
+    ],
+    "to": "mc_return_prompt_and_chest_hint_texts_02706C",
+    "create": {
+      "group": "magridds_castle"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "mc_castle_dungeon_enemies",
+    "parts": [
+      "mc_enemy_bouncing_ball_0FDFC3",
+      "mc_enemy_wraithe_0FE045",
+      "mc_enemy_green_snake_0FE14E",
+      "mc_obj_wall_prop_0FE22C",
+      "mc_enemy_skeleton_soldier_0FE236"
+    ],
+    "to": "mc_castle_dungeon_enemies_0FDFC3",
+    "create": {
+      "group": "magridds_castle",
+      "scene": "castle_dungeon"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "mc_castle_towers_enemies",
+    "parts": [
+      "mc_enemy_mimic_0FE76C",
+      "mc_enemy_bronze_robot_0FE83E",
+      "mc_enemy_chess_knight_0FE88E"
+    ],
+    "to": "mc_castle_towers_enemies_0FE76C",
+    "create": {
+      "group": "magridds_castle",
+      "scene": "castle_towers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "we_deathtolls_shrine_actors",
+    "parts": [
+      "we_fx_ending_tm_curtain_0055C6",
+      "we_data_ending_tm_curtain_hdma_0055F5"
+    ],
+    "to": "we_deathtolls_shrine_actors_0055C6",
+    "create": {
+      "group": "world_of_evil",
+      "scene": "deathtolls_shrine"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "we_obj_master_shrine_event",
+    "parts": [
+      "asciistring_01EEC5"
+    ],
+    "to": "we_obj_master_shrine_event_01EEC5",
+    "create": {
+      "group": "world_of_evil",
+      "scene": "up_above"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "we_evil_world_actors",
+    "parts": [
+      "we_obj_dazzling_space_hazard_01EECA",
+      "we_fx_bg2_hofs_wave_01EEF3",
+      "we_data_bg2_hofs_wave_table_01EF63",
+      "we_fx_bg2_vofs_wobble_01F063",
+      "we_data_bg2_vofs_wobble_table_01F0CF"
+    ],
+    "to": "we_evil_world_actors_01EECA",
+    "create": {
+      "group": "world_of_evil",
+      "scene": "evil_world"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop03_LoopStart",
+      "Cop04_LoopNext",
+      "Cop05_WaitWhileFlagEquals",
+      "Cop06_Jump",
+      "Cop07_JumpIfFlagEquals",
+      "Cop09_SetOrClearFlag"
+    ],
+    "to": "cop_script_flow_flags_0057F5",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop10_SetNextScene"
+    ],
+    "to": "cop_script_flow_flags_005946",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop14_JumpIfSwitchSet"
+    ],
+    "to": "cop_script_flow_flags_0059CC",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop1B_DelayThenGoto"
+    ],
+    "to": "cop_script_flow_flags_005A88",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop1F_StepRandom"
+    ],
+    "to": "cop_script_flow_flags_005AD6",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop27_YieldThenGoto"
+    ],
+    "to": "cop_script_flow_flags_005BB1",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop31_FadeAndLoadMusic",
+      "Cop32_StopAndLoadMusic"
+    ],
+    "to": "cop_script_flow_flags_005CF0",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop35_RandomMod"
+    ],
+    "to": "cop_script_flow_flags_005D76",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop3B_JumpIfSwitchSetElseHold",
+      "Cop3C_SetTransitionType"
+    ],
+    "to": "cop_script_flow_flags_005E0D",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_script_flow_flags",
+    "parts": [
+      "Cop91_SetEntryHere"
+    ],
+    "to": "cop_script_flow_flags_006063",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_items_stats_text",
+    "parts": [
+      "Cop0A_GiveItemIfNotOwned",
+      "Cop0B_RemoveItem"
+    ],
+    "to": "cop_items_stats_text_005874",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_items_stats_text",
+    "parts": [
+      "Cop18_JumpIfItemMissing",
+      "Cop19_JumpUnlessItemEquipped",
+      "Cop1A_ChoiceMenu"
+    ],
+    "to": "cop_items_stats_text_005A0F",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_items_stats_text",
+    "parts": [
+      "Cop25_AddGems",
+      "Cop26_PayGemsOrJump"
+    ],
+    "to": "cop_items_stats_text_005B65",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_items_stats_text",
+    "parts": [
+      "Cop36_AddExp",
+      "Cop37_HealPlayerToFull",
+      "Cop38_QueueExp",
+      "Cop39_DamagePlayer",
+      "Cop3A_EnterPlayerName"
+    ],
+    "to": "cop_items_stats_text_005D94",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_conditions",
+    "parts": [
+      "Cop1C_JumpIfActorFlags"
+    ],
+    "to": "cop_conditions_005A9E",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_conditions",
+    "parts": [
+      "Cop20_JumpIfPlayerOffGrid"
+    ],
+    "to": "cop_conditions_005AFD",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_conditions",
+    "parts": [
+      "Cop2E_JumpIfActorInBoxWord"
+    ],
+    "to": "cop_conditions_005C81",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_conditions",
+    "parts": [
+      "Cop89_JumpIfPlayerWithinX",
+      "Cop8A_JumpIfPlayerWithinY",
+      "Cop8B_JumpIfPlayerBeyondX",
+      "Cop8C_JumpIfPlayerBeyondY",
+      "Cop8D_JumpIfOnScreen",
+      "Cop8E_JumpIfOffScreen"
+    ],
+    "to": "cop_conditions_005F5F",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_conditions",
+    "parts": [
+      "Cop9A_JumpByPlayerDeltaX",
+      "Cop9B_JumpByPlayerDeltaY",
+      "Cop9C_JumpByPlayerAxis"
+    ],
+    "to": "cop_conditions_006136",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_conditions",
+    "parts": [
+      "CopAD_WaitUntilOnScreen"
+    ],
+    "to": "cop_conditions_006373",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_actor_fields_animation",
+    "parts": [
+      "Cop17_SetOwnParam"
+    ],
+    "to": "cop_actor_fields_animation_005A02",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_actor_fields_animation",
+    "parts": [
+      "Cop1D_SetActorFlags",
+      "Cop1E_MaskActorFlags"
+    ],
+    "to": "cop_actor_fields_animation_005AB6",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_actor_fields_animation",
+    "parts": [
+      "Cop2F_ShiftPlayerActors"
+    ],
+    "to": "cop_actor_fields_animation_005C97",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_actor_fields_animation",
+    "parts": [
+      "Cop33_ShowPlayerActors",
+      "Cop34_HidePlayerActors"
+    ],
+    "to": "cop_actor_fields_animation_005D30",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_actor_fields_animation",
+    "parts": [
+      "Cop80_SetAnimation",
+      "Cop81_SetAnimationRepeat",
+      "Cop82_WaitAnimationDone",
+      "Cop83_WaitAnimationRepeat"
+    ],
+    "to": "cop_actor_fields_animation_005E7A",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_actor_fields_animation",
+    "parts": [
+      "Cop87_ToggleFlipX",
+      "Cop88_ToggleFlipY"
+    ],
+    "to": "cop_actor_fields_animation_005F45",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_actor_fields_animation",
+    "parts": [
+      "Cop8F_FacePlayerX",
+      "Cop90_FacePlayerY"
+    ],
+    "to": "cop_actor_fields_animation_006021",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_actor_fields_animation",
+    "parts": [
+      "Cop92_StartAnimation",
+      "Cop93_StartAnimationCount",
+      "Cop94_AnimTick",
+      "Cop95_AnimTickRepeat",
+      "Cop96_SetFlipX",
+      "Cop97_ClearFlipX",
+      "Cop98_SetFlipY",
+      "Cop99_ClearFlipY"
+    ],
+    "to": "cop_actor_fields_animation_006075",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_actor_fields_animation",
+    "parts": [
+      "Cop9D_SetAnimationClearBlocked",
+      "Cop9E_WaitAnimationDoneOrJumpIfBlocked",
+      "Cop9F_AddX",
+      "CopA0_AddY",
+      "CopA1_AddXY",
+      "CopA2_SetPriority",
+      "CopA3_DrawInFront",
+      "CopA4_DrawBehind",
+      "CopA5_JumpByFlipState",
+      "CopA6_ClearDrawInFront",
+      "CopA7_ClearDrawBehind",
+      "CopA8_SetAnimationTable",
+      "CopA9_SetDynamicTileSource",
+      "CopAA_SetPalette"
+    ],
+    "to": "cop_actor_fields_animation_0061B2",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_tiles_spawn_kill",
+    "parts": [
+      "Cop21_JumpIfTileAbove",
+      "Cop22_JumpIfTileBelow",
+      "Cop23_JumpIfTileLeft",
+      "Cop24_JumpIfTileRight"
+    ],
+    "to": "cop_tiles_spawn_kill_005B15",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_tiles_spawn_kill",
+    "parts": [
+      "Cop28_JumpIfTileHere",
+      "Cop29_JumpIfTileIdDiffers",
+      "Cop2A_BlockTileAt",
+      "Cop2B_UnblockTileAt"
+    ],
+    "to": "cop_tiles_spawn_kill_005BC1",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_tiles_spawn_kill",
+    "parts": [
+      "Cop30_SpawnIfEnteredViaRecord"
+    ],
+    "to": "cop_tiles_spawn_kill_005CD6",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_tiles_spawn_kill",
+    "parts": [
+      "Cop84_SpawnActorAfter",
+      "Cop85_SpawnActorBefore",
+      "Cop86_KillSelf"
+    ],
+    "to": "cop_tiles_spawn_kill_005ECF",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_tiles_spawn_kill",
+    "parts": [
+      "CopAB_SpawnAfterAbsolute",
+      "CopAC_SpawnBeforeAbsolute"
+    ],
+    "to": "cop_tiles_spawn_kill_0062FF",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "cop_tiles_spawn_kill",
+    "parts": [
+      "CopAE_JumpIfTileTypeNonZero",
+      "CopAF_SpawnAfterWithFlags",
+      "CopB0_SpawnBeforeWithFlags",
+      "CopB1_SpawnAfterRelative"
+    ],
+    "to": "cop_tiles_spawn_kill_0063A9",
+    "create": {
+      "group": "cop_handlers"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_map_scroll_and_redraw",
+    "parts": [
+      "StepSweepRedraw"
+    ],
+    "to": "lib_map_scroll_and_redraw_010EEA",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_map_scroll_and_redraw",
+    "parts": [
+      "SweepStepTable"
+    ],
+    "to": "lib_map_scroll_and_redraw_016E2D",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_map_tile_patches",
+    "parts": [
+      "CopyMapRectFromSlab",
+      "ApplyReleasedLairRects",
+      "SetHeldLairTileType",
+      "InitExitListOffset",
+      "ShowOpenedChests",
+      "ApplyLairStatesToScene"
+    ],
+    "to": "lib_map_tile_patches_01112A",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_map_tile_patches",
+    "parts": [
+      "FlagMapPatchTable",
+      "MapPatchRectsAndMapSizes"
+    ],
+    "to": "lib_map_tile_patches_01728D",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_tile_triggers_and_lair_return",
+    "parts": [
+      "NpcNameStrings"
+    ],
+    "to": "lib_tile_triggers_and_lair_return_0152E6",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_tile_triggers_and_lair_return",
+    "parts": [
+      "LairNpcNotRecalledText",
+      "ChestItemReceivedText",
+      "ChestGemsFoundText"
+    ],
+    "to": "lib_tile_triggers_and_lair_return_0161DE",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_tile_triggers_and_lair_return",
+    "parts": [
+      "LocationAreaScene"
+    ],
+    "to": "lib_tile_triggers_and_lair_return_01762C",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_system_helpers",
+    "parts": [
+      "EnableDisplayAndNmi",
+      "ForceBlankNmiOff",
+      "EnableNmi",
+      "WaitVBlank"
+    ],
+    "to": "lib_system_helpers_013176",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_system_helpers",
+    "parts": [
+      "ApplyBootPpuLayout"
+    ],
+    "to": "lib_system_helpers_013ADA",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_menus",
+    "parts": [
+      "OpenEquipmentMenu"
+    ],
+    "to": "lib_menus_011B97",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_menus",
+    "parts": [
+      "ClearBg3Page"
+    ],
+    "to": "lib_menus_012350",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_menus",
+    "parts": [
+      "SaveCgramBuffer"
+    ],
+    "to": "lib_menus_0123EA",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_menus",
+    "parts": [
+      "StatusScreenText",
+      "SoulOfLightText",
+      "SoulOfShieldText",
+      "SoulOfDetectionText",
+      "SoulOfRealityText",
+      "EquipMenuFrameText"
+    ],
+    "to": "lib_menus_014571",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_menus",
+    "parts": [
+      "ItemNameList"
+    ],
+    "to": "lib_menus_014F74",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_menus",
+    "parts": [
+      "WeaponDescHeaderText",
+      "DescriptionTextList",
+      "NameIndexCells",
+      "GearStatTable",
+      "WeaponMinLevelBcd"
+    ],
+    "to": "lib_menus_01553E",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_menu_screen_setup",
+    "parts": [
+      "ExpandMenuTileGroups"
+    ],
+    "to": "lib_menu_screen_setup_012390",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_menu_screen_setup",
+    "parts": [
+      "LoadMenuBg2Graphics",
+      "LoadItemPagePalette"
+    ],
+    "to": "lib_menu_screen_setup_012416",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_name_entry_and_staff_roll",
+    "parts": [
+      "ScrollStaffRollText"
+    ],
+    "to": "lib_name_entry_and_staff_roll_0126CF",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_name_entry_and_staff_roll",
+    "parts": [
+      "NameEntryFrameText"
+    ],
+    "to": "lib_name_entry_and_staff_roll_01445D",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_hud",
+    "parts": [
+      "HudRepeatCounts",
+      "HudFrameText"
+    ],
+    "to": "lib_hud_01470C",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_text_render",
+    "parts": [
+      "TextListPointers"
+    ],
+    "to": "lib_text_render_014789",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_scene_asset_loader",
+    "parts": [
+      "DecompressQuintetLz"
+    ],
+    "to": "lib_scene_asset_loader_013272",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_banner_texts",
+    "parts": [
+      "LocationNameList"
+    ],
+    "to": "lib_banner_texts_0147C2",
+    "create": {
+      "group": "library",
+      "order": -1
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_boot_and_scene_init",
+    "parts": [
+      "ResetSortBuckets"
+    ],
+    "to": "lib_boot_and_scene_init_027260",
+    "create": {
+      "group": "library"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_boot_and_scene_init",
+    "parts": [
+      "ClearBg3Buffer",
+      "InitFixedState",
+      "InitSceneState"
+    ],
+    "to": "lib_boot_and_scene_init_0276EE",
+    "create": {
+      "group": "library"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_main_loop_helpers",
+    "parts": [
+      "HandlePauseBanner"
+    ],
+    "to": "lib_main_loop_helpers_027572",
+    "create": {
+      "group": "library"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_map_index_helpers",
+    "parts": [
+      "IsPlayerOnMetatile"
+    ],
+    "to": "lib_map_index_helpers_027462",
+    "create": {
+      "group": "library"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "lib_player_helpers",
+    "parts": [
+      "DrainPendingHeal",
+      "DrainPendingExp",
+      "AddGems",
+      "SubtractGems"
+    ],
+    "to": "lib_player_helpers_0275ED",
+    "create": {
+      "group": "library"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "shared_actor_helpers_bank0",
+    "parts": [
+      "cm_enemy_aimed_shot_body_002D67"
+    ],
+    "to": "shared_actor_helpers_bank0_002D67",
+    "create": {
+      "group": "actor_shared"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "shared_actor_helpers_bank0",
+    "parts": [
+      "cm_npc_master_shrine_menu_00766C",
+      "cm_data_master_move_hub_positions_0076D3",
+      "cm_npc_master_record_0076EF"
+    ],
+    "to": "shared_actor_helpers_bank0_00766C",
+    "create": {
+      "group": "actor_shared"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "shared_actor_helpers_bank0",
+    "parts": [
+      "asciistring_007A52"
+    ],
+    "to": "shared_actor_helpers_bank0_007A52",
+    "create": {
+      "group": "actor_shared"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "shared_actor_helpers_bank3",
+    "parts": [
+      "asciistring_01B988"
+    ],
+    "to": "shared_actor_helpers_bank3_01B988",
+    "create": {
+      "group": "actor_shared"
+    },
+    "row": "split at hole for pinnedLayout"
+  },
+  {
+    "op": "move-part",
+    "from": "shared_actor_helpers_bank4",
+    "parts": [
+      "asciistring_02249A"
+    ],
+    "to": "shared_actor_helpers_bank4_02249A",
+    "create": {
+      "group": "actor_shared"
+    },
+    "row": "split at hole for pinnedLayout"
+  }
+]

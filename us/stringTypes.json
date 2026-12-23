@@ -39,6 +39,7 @@
       "JMP": { "id": 19, "types": [ "Offset" ], "halt": true },
       "14": { "id": 20, "types": [ "Byte" ] }
     },
+    "dictionaryWordStart": true,
     "dictionaries": {
       "lookup_108000": {
         "base": 128,
