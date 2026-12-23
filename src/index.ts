@@ -3,7 +3,7 @@ import { dirname, join, resolve } from 'path';
 import { existsSync, readdirSync, readFileSync } from 'fs';
 import { createHash } from 'crypto';
 import { DbBlock, DbFile, DbGroup, DbStringType, DbStruct, CopDef, DbFileType, saveFileAsText, RomProcessingConstants, crc32_buffer } from '@gaialabs/core';
-import { DbRootUtils } from '@gaialabs/core';
+import { DbRootUtils, testByteExact } from '@gaialabs/core';
 import type { DbAddressingMode, DbConfig, DbGameRomModule } from '@gaialabs/core';
 import { snes } from '@gaialabs/core';
 import { merge } from './merge.ts';
@@ -188,30 +188,10 @@ export async function rebuild(inPath: string, outPath: string, baseRomPath: stri
     }
 }
 
-/**
- * Byte-exact test: rebuilds the extract alone, without the baserom patches or any module, with pinnedLayout on,
- * and compares the result with the original ROM. pinnedLayout keeps every file and block of unchanged size at its
- * original location; it is meant for this test only, the normal rebuild is not pinned.
- */
-export async function testPinned(inPath?: string, romPath?: string, outPath?: string): Promise<boolean> {
-    if (!inPath) inPath = './extracted';
-    if (!romPath) romPath = process.env.ROM_PATH ?? './rebuilt/Soul Blazer (USA).sfc';
-    if (!outPath) outPath = './rebuilt/pinned-test.smc';
-
-    assertExtractComplete(inPath, 'npm run extract');
-    if (!existsSync(romPath)) throw new Error(`Original ROM not found: ${romPath} (set ROM_PATH in .env.local)`);
-
-    const dbRoot = DbRootUtils.fromGameModule(db);
-    dbRoot.config.pinnedLayout = true;
-
-    const outData = await DbRootUtils.rebuildAllContent(dbRoot, [inPath], outPath);
-    const sha1 = createHash('sha1').update(outData.romData).digest('hex');
-    const expected = createHash('sha1').update(readFileSync(romPath)).digest('hex');
-    console.log(`ROM: ${resolve(outPath)}`);
-    console.log(`SHA-1: ${sha1}`);
-    console.log(`Original: ${expected} (${resolve(romPath)})`);
-    console.log(sha1 === expected ? 'PASS: byte-identical to the original ROM' : 'FAIL: the pinned rebuild differs from the original ROM');
-    return sha1 === expected;
+/** Byte-exact test, for automated tests only: rebuilds the extract alone, pinned, and compares it with the original ROM */
+export async function testPinned(extractedPath = './extracted', romPath?: string, outPath?: string): Promise<boolean> {
+    romPath ??= process.env.ROM_PATH ?? './rebuilt/Soul Blazer (USA).sfc';
+    return (await testByteExact(db, { romPath, outPath, extractedPath })).passed;
 }
 
 // CLI handler - only execute when run directly (not when imported as a module)
