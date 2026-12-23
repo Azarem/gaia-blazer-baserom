@@ -4,6 +4,8 @@
 ; ItemPagePalette and MenuBgPalette are 256-byte palettes (CGRAM colours 0-127) copied into cgram_buffer for the item page and the rest of the menus. MenuTileGroupMap is a 16 x 16 map of group numbers (x 8 indexes IconTileRecords) used by ExpandMenuTileGroups (lib_menu_screen_setup). MenuSpellPalettes holds the palettes 11-15 (160 bytes, cgram_buffer + $160) restored after a menu closes.
 ---------------------------------------------
 
+?BANK 09
+
 ---------------------------------------------
 
 ; The item page palette: 256 bytes, colours 0-127.

@@ -32,15 +32,16 @@
         "extract-strings": "node src/extractStrings.ts",
         "rebuild": "node src/index.ts rebuild --artifacts",
         "test": "node --env-file-if-exists=.env.local src/index.ts test",
-        "merge": "node src/index.ts merge",
-        "names": "node src/index.ts names",
-        "audit": "node src/index.ts audit",
-        "blocks": "node src/index.ts blocks"
+        "merge": "gaia-analysis merge",
+        "names": "gaia-analysis names",
+        "audit": "gaia-analysis audit",
+        "blocks": "gaia-analysis blocks"
     },
     "dependencies": {
         "@gaialabs/core": "1.0.14"
     },
     "devDependencies": {
+        "@gaialabs/analysis": "file:../gaia-analysis",
         "@types/node": "^24.0.0",
         "tsdown": "^0.23.0",
         "typescript": "^6.0.3"

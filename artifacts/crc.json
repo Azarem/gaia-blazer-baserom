@@ -1,7 +1,7 @@
 {
-  "checksum": 5637,
-  "crc": 90592059,
+  "checksum": 10200,
+  "crc": 2092793267,
   "totalSize": 1036601,
-  "mode": "plain",
-  "sha1": "5a3a5133eaf078a3d9ffa169ec7435679cf72235"
+  "mode": "tagged",
+  "sha1": "50ff86411ab8132250c2d4a90113e815a748e67d"
 }

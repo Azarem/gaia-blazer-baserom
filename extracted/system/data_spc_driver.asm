@@ -4,6 +4,8 @@
 ; engine_spc_ipl_upload (UploadSpcDriver) first uploads SpcEngineBlock, writes $FF to APUIO0 and then uploads this block through the same upload routine (UploadSpcStream) with $0320 = $3000. The song data of MusicPointerTable is uploaded by the same routine later, one song at a time (MusicLoadUpload). The block is an IPL transfer stream: it starts with the length word $004E and the destination word $2E00 and continues with the data; it holds five records (78 bytes of instrument definitions for ARAM $2E00, 24 bytes for $2F00, 1616 bytes of sound effect table and sequences for $2400, 52 bytes of sample directory for $2C00 and the byte $0D for $0FFF), then the count 13 and the sample indices $00 $01 $02 $03 $04 $05 $0C $06 $0B $1C $0D $07 $1D (docs/code/spc-interface.md).
 ---------------------------------------------
 
+?BANK 06
+
 ---------------------------------------------
 
 ; The block uploaded to the sound chip at boot after the loader.

@@ -5,6 +5,8 @@
 ; ROM spelling against the walkthrough: entry $06 reads 'Deathtole' (OQ-I010-2) and the walkthrough writes 'Deathtoll'; entry $0C reads 'Liesa' and the walkthrough writes 'Lisa' (OQ-I033-7).
 ---------------------------------------------
 
+?BANK 10
+
 ---------------------------------------------
 
 ; The dictionary of 128 common words, 12 bytes each.

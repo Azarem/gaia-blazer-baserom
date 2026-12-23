@@ -55,13 +55,14 @@ Commit the artifacts with any change that moves code: a diff of `crc.json` shows
 | Script | Purpose |
 | --- | --- |
 | `npm run extract-jp` | Extract the Japanese ROM (`ROM_PATH_JP`) to `extracted-jp/` |
+| `npm run audit` | Coverage, references between files, findings (read-only) |
 | `npm run merge` | Apply notes and comments (`notes/`); `merge -- --check` validates them |
 | `npm run names` | Apply label renames (`us/names/`); `names -- --check` validates them |
-| `npm run blocks` | Apply a block layout spec (split, move, regroup) |
+| `npm run blocks` | Apply a block layout spec (group, cut, retype, rename) |
 | `npm run build` | Build the package (`dist/`) with tsdown |
 | `npm run type-check` | `tsc --noEmit` |
 
-Notes and comments are changed only with `npm run merge`, names only with `npm run names` (see `gaia-core/docs/notes-and-comments.md`).
+`audit`, `merge`, `names` and `blocks` are the `gaia-analysis` command of `@gaialabs/analysis`, set up in `gaia.config.ts`. Until it is on npm, `package.json` links it as `file:../gaia-analysis`: clone and build [gaia-analysis](https://github.com/Azarem/gaia-analysis) next to this repository, then run `npm install` here. `npx gaia-analysis help <command>` prints the options and the spec format. Notes, comments, names and blocks are changed only with these commands; the rules for AI agents are in [AGENTS.md](AGENTS.md).
 
 ## Layout
 

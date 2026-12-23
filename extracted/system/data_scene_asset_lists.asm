@@ -5,6 +5,8 @@
 ; Counts over the whole list: 47 spritemap, 65 music, 200 asset8, 135 tilemap, 62 tileset, 109 palette and 107 graphics commands, none of meta4. The first record (area $53, scene $59) is a dummy without commands; the other 97 are exactly the 97 scenes of ScenePlacementIndex. The list has no end sentinel (OQ-I011-3).
 ---------------------------------------------
 
+?BANK 05
+
 ---------------------------------------------
 
 ; The asset list: 98 records of area, scene, commands and a 00 end.

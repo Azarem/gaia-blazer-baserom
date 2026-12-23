@@ -164,13 +164,11 @@
             }
         },
         "data_scene_asset_lists": {
-            "movable": true,
             "parts": {
                 "SceneAssetLists": { "start": 163840, "end": 167938, "type": "asset_list" }
             }
         },
         "data_spc_driver": {
-            "movable": true,
             "parts": {
                 "SpcDriverBlock": { "start": 196608, "end": 198415, "type": "Binary(10)" }
             }
@@ -183,7 +181,6 @@
             }
         },
         "data_menu_palettes_and_groups": {
-            "movable": true,
             "parts": {
                 "ItemPagePalette": { "start": 323584, "end": 323840, "type": "Binary(10)" },
                 "MenuBgPalette": { "start": 323840, "end": 324096, "type": "Binary(10)" },
@@ -222,7 +219,6 @@
             }
         },
         "data_dictionary": {
-            "movable": true,
             "parts": {
                 "Dictionary": { "start": 524288, "end": 525824, "type": "ASCIIString(C)" }
             }

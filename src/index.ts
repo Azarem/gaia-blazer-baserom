@@ -6,12 +6,7 @@ import { DbBlock, DbFile, DbGroup, DbStringType, DbStruct, CopDef, DbFileType, s
 import { DbRootUtils, testByteExact } from '@gaialabs/core';
 import type { DbAddressingMode, DbConfig, DbGameRomModule } from '@gaialabs/core';
 import { snes } from '@gaialabs/core';
-import { merge } from './merge.ts';
-import { mergeCheckCli, pruneNotes } from './merge-check.ts';
-import { applyNames, checkNames } from './names-merge.ts';
-import { assertExtractComplete, extractWithSweep, readExtractState } from './extract-state.ts';
-import { runAudit } from './audit.ts';
-import { applyBlocks } from './blocks-edit.ts';
+import { assertExtractComplete, extractWithSweep, readExtractState } from '@gaialabs/core';
 
 const __pkgRoot = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -115,7 +110,7 @@ export async function extract(romPath: string, outPath: string, options?: string
     if (tagged) dbRoot.config.emitLineTracking = true;
 
     // No `rm -rf` of the output folder: every file is overwritten, files this run did not write are swept afterwards
-    // and `.extract-state.json` tells `rebuild` whether the tree is complete (src/extract-state.ts).
+    // and `.extract-state.json` tells `rebuild` whether the tree is complete (extract-state in @gaialabs/core).
     await extractWithSweep(outPath, tagged ? 'tagged' : 'plain', () => DbRootUtils.extractAllContent(dbRoot, romPath, outPath));
 }
 
@@ -225,14 +220,14 @@ if (isMainModule) {
             switch (command) {
                 case 'extract':
                     console.log('Starting ROM extraction...');
-                    console.log('ROM Path:', args[0]);
+                    console.log('ROM Path:', args[0] || process.env.ROM_PATH || './rebuilt/Soul Blazer (USA).sfc');
                     console.log('Output Path:', args[1] || './extracted');
                     await extract(args[0], args[1], flags);
                     console.log('ROM extraction completed successfully!');
                     break;
                 case 'extract-jp':
                     console.log('Starting ROM extraction...');
-                    console.log('ROM Path:', args[0]);
+                    console.log('ROM Path:', args[0] || process.env.ROM_PATH_JP);
                     console.log('Output Path:', args[1] || './extracted-jp');
                     await extractJP(args[0], args[1]);
                     console.log('ROM extraction completed successfully!');
@@ -249,80 +244,9 @@ if (isMainModule) {
                     console.log('Starting pinned rebuild test...');
                     if (!await testPinned(args[0], values['rom'] ?? args[1], values['out'])) process.exit(1);
                     break;
-                case 'merge': {
-                    if (flags.includes('check')) {
-                        // `--bank NN` (the number is left in args) or `--bank=NN`
-                        const bankArg = values['bank'] ?? (flags.includes('bank') ? args[0] : undefined);
-                        if (!mergeCheckCli(__pkgRoot, bankArg)) process.exit(1);
-                        break;
-                    }
-                    if (flags.includes('prune')) {
-                        if (args.length === 0) {
-                            console.error('Usage: merge --prune <orphans.json> [--dry-run]');
-                            process.exit(1);
-                        }
-                        const pruneResult = pruneNotes(__pkgRoot, args[0], {
-                            dryRun: flags.includes('dry-run') || flags.includes('dryrun'),
-                        });
-                        if (!pruneResult.ok) process.exit(1);
-                        break;
-                    }
-                    if (args.length === 0) {
-                        console.error('Usage: merge <spec.json> [--dry-run] | merge --check [--bank NN] | merge --prune <orphans.json> [--dry-run]');
-                        process.exit(1);
-                    }
-                    const mergeResult = merge(__pkgRoot, args[0], {
-                        dryRun: flags.includes('dry-run') || flags.includes('dryrun'),
-                    });
-                    if (!mergeResult.ok) process.exit(1);
-                    break;
-                }
-                case 'names': {
-                    if (flags.includes('check')) {
-                        if (!checkNames(__pkgRoot)) process.exit(1);
-                        break;
-                    }
-                    if (args.length === 0) {
-                        console.error('Usage: names <spec.json> [--dry-run] | names --check');
-                        process.exit(1);
-                    }
-                    const namesResult = applyNames(__pkgRoot, args[0], {
-                        dryRun: flags.includes('dry-run') || flags.includes('dryrun'),
-                    });
-                    if (!namesResult.ok) process.exit(1);
-                    break;
-                }
-                case 'audit': {
-                    const top = values['top'] !== undefined ? parseInt(values['top'], 10) : undefined;
-                    if (top !== undefined && (!Number.isInteger(top) || top < 1)) {
-                        console.error('Usage: audit [--blocks] [--group=<name>] [--block=<name>] [--matrix] [--top=N] [--json=<path>]');
-                        process.exit(1);
-                    }
-                    const ok = runAudit(__pkgRoot, {
-                        group: values['group'],
-                        block: values['block'],
-                        blocks: flags.includes('blocks'),
-                        matrix: flags.includes('matrix'),
-                        top,
-                        json: values['json'],
-                    });
-                    if (!ok) process.exit(1);
-                    break;
-                }
-                case 'blocks': {
-                    if (args.length === 0) {
-                        console.error('Usage: blocks <spec.json> [--dry-run]');
-                        process.exit(1);
-                    }
-                    const blocksResult = await applyBlocks(__pkgRoot, args[0], {
-                        dryRun: flags.includes('dry-run') || flags.includes('dryrun'),
-                    }, db);
-                    if (!blocksResult.ok) process.exit(1);
-                    break;
-                }
                 default:
                     console.error('Unknown command:', command);
-                    console.log('Available commands: extract, extract-jp, rebuild, merge, names, audit, blocks');
+                    console.log('Available commands: extract, extract-jp, rebuild, test (audit, names, merge, blocks: npx gaia-analysis)');
                     process.exit(1);
             }
         } catch (error) {
