@@ -102,7 +102,7 @@ Code addresses below are source-ROM addresses (LoROM: bank = file offset ÷ `$80
 |---------|------|-------------|
 | `$01:FB49` | `MusicPointerTable` | 21 long pointers (3 bytes) to the songs; the index is the track number. |
 | `$05:8000` | `SceneAssetLists` | Holds the 65 `music < start, variant, %file >` records. |
-| `$07:8000` | the sample table | 33 samples, `extracted/sfx/sfx00.sfx`-`sfx20.sfx` (`sfxLocation` 229376, `sfxCount` 33 in `us/config.json`). |
+| `$07:8000` | the sample table | 33 samples, `extracted/sfx/sfx00.sfx`-`sfx20.sfx` (files.json entries with `chain: "sfx"`; the walk takes the start as `#$&sfx00` / `#$^sfx00`). |
 | `*.bgm` | 21 songs | One file per `MusicPointerTable` entry (`music_0F6D31.bgm` ...); the format is in the section "The songs". |
 | `$04:C5B3` | `mc_npc_singer_theater_play_0245B3` | The only script that starts track `$12`. |
 | `$03:B98D` | `gw_npc_dog_restaurant_01B98D` | The restaurant dog (writes 0 and 1 to `APUIO0`). |

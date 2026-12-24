@@ -1,8 +1,5 @@
 {
   "compression": "QuintetLZ",
-  "sfxLocation": 229376,
-  "sfxCount": 33,
-  "sfxType": "Sequential",
   "uncompress": false,
   "keepPacked": true,
   "pinnedLayout": false,

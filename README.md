@@ -10,6 +10,8 @@ This package supplies the game-specific database that [gaia-core](https://github
 | Mapping | LoROM, 32 banks of `$8000` (file offset = bank × `$8000` + address − `$8000`) |
 | Engine | `@gaialabs/core` (see `package.json` for the pinned version) |
 
+Questions, ideas or bug reports? Join the [GaiaLabs Discord](https://discord.com/invite/TbeN7YA2F7).
+
 ## Usage
 
 ```sh

@@ -1,8 +1,5 @@
 {
   "compression": "QuintetLZ",
-  "sfxLocation": 327680,
-  "sfxCount": 60,
-  "sfxType": "Sequential",
   "uncompress": false,
   "memoryMode": "Lo",
   "cpuMode": "Slow",

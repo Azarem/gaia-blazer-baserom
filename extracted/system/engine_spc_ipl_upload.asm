@@ -400,10 +400,10 @@ UploadSpcStream {
 
   loc_0FF02A:
     REP #$20
-    LDX #$8000
+    LDX #$&sfx00
     STX $2C
     SEP #$20
-    LDA #$07
+    LDA #$^sfx00
     STA $2E
     REP #$20
     LDY $06

@@ -5,5 +5,42 @@
             "bmp_02B673": {"start":177779,"end":194163,"type":"Bitmap"},
             "music_02F673": {"start":194163,"end":196584,"type":"Music"}
         }
+    },
+    "sfx": {
+        "": {
+            "sfx00": { "start": 229376, "end": 232195, "type": "Sound", "chain": "sfx" },
+            "sfx01": { "start": 232195, "end": 234735, "type": "Sound", "chain": "sfx" },
+            "sfx02": { "start": 234735, "end": 234827, "type": "Sound", "chain": "sfx" },
+            "sfx03": { "start": 234827, "end": 237367, "type": "Sound", "chain": "sfx" },
+            "sfx04": { "start": 237367, "end": 239646, "type": "Sound", "chain": "sfx" },
+            "sfx05": { "start": 239646, "end": 241088, "type": "Sound", "chain": "sfx" },
+            "sfx06": { "start": 241088, "end": 243952, "type": "Sound", "chain": "sfx" },
+            "sfx07": { "start": 243952, "end": 244089, "type": "Sound", "chain": "sfx" },
+            "sfx08": { "start": 244089, "end": 245504, "type": "Sound", "chain": "sfx" },
+            "sfx09": { "start": 245504, "end": 248890, "type": "Sound", "chain": "sfx" },
+            "sfx0A": { "start": 248890, "end": 250350, "type": "Sound", "chain": "sfx" },
+            "sfx0B": { "start": 250350, "end": 251531, "type": "Sound", "chain": "sfx" },
+            "sfx0C": { "start": 251531, "end": 251569, "type": "Sound", "chain": "sfx" },
+            "sfx0D": { "start": 251569, "end": 251661, "type": "Sound", "chain": "sfx" },
+            "sfx0E": { "start": 251661, "end": 251726, "type": "Sound", "chain": "sfx" },
+            "sfx0F": { "start": 251726, "end": 253987, "type": "Sound", "chain": "sfx" },
+            "sfx10": { "start": 253987, "end": 255744, "type": "Sound", "chain": "sfx" },
+            "sfx11": { "start": 255744, "end": 260606, "type": "Sound", "chain": "sfx" },
+            "sfx12": { "start": 260606, "end": 261544, "type": "Sound", "chain": "sfx" },
+            "sfx13": { "start": 261544, "end": 262149, "type": "Sound", "chain": "sfx" },
+            "sfx14": { "start": 262149, "end": 262232, "type": "Sound", "chain": "sfx" },
+            "sfx15": { "start": 262232, "end": 262315, "type": "Sound", "chain": "sfx" },
+            "sfx16": { "start": 262315, "end": 265701, "type": "Sound", "chain": "sfx" },
+            "sfx17": { "start": 265701, "end": 270770, "type": "Sound", "chain": "sfx" },
+            "sfx18": { "start": 270770, "end": 271897, "type": "Sound", "chain": "sfx" },
+            "sfx19": { "start": 271897, "end": 274437, "type": "Sound", "chain": "sfx" },
+            "sfx1A": { "start": 274437, "end": 275177, "type": "Sound", "chain": "sfx" },
+            "sfx1B": { "start": 275177, "end": 276097, "type": "Sound", "chain": "sfx" },
+            "sfx1C": { "start": 276097, "end": 276180, "type": "Sound", "chain": "sfx" },
+            "sfx1D": { "start": 276180, "end": 277334, "type": "Sound", "chain": "sfx" },
+            "sfx1E": { "start": 277334, "end": 278533, "type": "Sound", "chain": "sfx" },
+            "sfx1F": { "start": 278533, "end": 284187, "type": "Sound", "chain": "sfx" },
+            "sfx20": { "start": 284187, "end": 284270, "type": "Sound", "chain": "sfx" }
+        }
     }
 }
